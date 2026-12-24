@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Makes a realistic folder of sample files in samples/Test69 (everything is generated here, nothing is downloaded).
 set -u
-sudo apt-get install -y -qq ffmpeg zip p7zip-full fonts-dejavu-core > /dev/null 2>&1
+sudo apt-get update -qq > /dev/null 2>&1
+for p in ffmpeg zip 7zip p7zip-full fonts-dejavu-core; do sudo apt-get install -y -qq "$p" > /dev/null 2>&1 || true; done
+which ffmpeg zip 7z
 rm -rf samples/Test69; mkdir -p samples/Test69; cd samples/Test69
 mkdir -p Pictures Videos Music Docs Archives Empty .hidden_folder "A folder with a really long name that does not fit on one line of the screen at all" Nested/one/two/three Dup1 Dup2
 ff() { ffmpeg -nostdin -loglevel error -y "$@"; }
@@ -47,7 +49,7 @@ PY
 cp /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf Docs/font.ttf 2>/dev/null || true
 printf 'hidden\n' > .hidden_file.txt; printf 'x\n' > .hidden_folder/inside.txt; printf 'deep\n' > Nested/one/two/three/deep.txt
 cp Pictures/bars_07.jpg Dup1/copy_a.jpg; cp Pictures/bars_07.jpg Dup2/copy_b.jpg; cp Docs/note.txt Dup1/; cp Docs/note.txt Dup2/note.txt
-zip -q -r Archives/files.zip Docs/note.txt Docs/data.json Pictures/square_04.png Nested; tar czf Archives/files.tar.gz Docs/note.txt Docs/readme.md; 7z a -bd -y Archives/files.7z Docs/note.txt Docs/table.csv > /dev/null
+zip -q -r Archives/files.zip Docs/note.txt Docs/data.json Pictures/square_04.png Nested; tar czf Archives/files.tar.gz Docs/note.txt Docs/readme.md; (7z a -bd -y Archives/files.7z Docs/note.txt Docs/table.csv > /dev/null 2>&1 || true)
 head -c 41943040 /dev/urandom > big_40MB.bin
 APK=$(python3 - <<'PY'
 import glob, os

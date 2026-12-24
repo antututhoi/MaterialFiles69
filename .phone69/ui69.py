@@ -99,6 +99,17 @@ class Phone:
     def focus(self):
         try: return self.d.app_current().get("package", "")
         except Exception: return ""
+    def first_run(self):
+        """opens the app once and answers the welcome questions"""
+        self.restart(6)
+        for _ in range(8):
+            r = self.tree(); hit = None
+            for n in r.iter("node"):
+                t = (n.get("text") or "").strip().lower()
+                if t in ("agree", "allow", "ok", "got it", "continue", "grant", "accept", "while using the app", "allow access to manage all files", "next", "done", "skip"): hit = n; break
+            if hit is None: break
+            self.L("first run:", hit.get("text")); self.tap(*self.center(hit), wait=2.0)
+        self.shot("first_run")
     def restart(self, wait=4):
         self.adb("shell", "am", "force-stop", self.pkg); time.sleep(.5)
         self.adb("shell", "monkey", "-p", self.pkg, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(wait); self.size()

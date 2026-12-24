@@ -88,6 +88,7 @@ def s_copy():
     test = P.find("Task.*|Paste.*|Clipboard.*")
     L("task button:", None if test is None else test.attrib.get("content-desc"))
     if test is not None: P.hold(*P.center(test)); shot("tasks_long_press"); back()
+P.first_run()
 s = P.step
 s("views", s_views); s("views pictures", s_views_pics); s("other folders", s_views_other); s("view options", s_view_options); s("sort", s_sort)
 s("action menus", s_menus); s("select menu", s_select_menu); s("action sub menus", s_action_submenus); s("properties", s_props); s("rename", s_rename); s("delete", s_delete); s("copy", s_copy)

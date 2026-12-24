@@ -92,6 +92,7 @@ def s_bottom_bars():
     for t in ("Bottom bar", "Split action bar"):
         n = P.scroll_to(t, 6); n is not None and P.tap(*P.center(n))
     shot("bars_ticked"); test_folder("Pictures"); shot("bottom_bars"); n = P.scroll_to("bars_07.jpg"); P.hold(*P.center(n)); shot("bottom_bars_selected"); tap("Menu"); shot("bottom_bars_menu"); back()
+P.first_run()
 s = P.step
 s("tasks", s_tasks); s("archive", s_archive); s("viewers", s_viewers); s("open with", s_openwith); s("breadcrumb", s_breadcrumb); s("tabs", s_tabs); s("search", s_search); s("drawer", s_drawer); s("home", s_home)
 s("tools", s_tools); s("skins", s_skins); s("more settings", s_more_settings); s("landscape", s_dual); s("bottom bars", s_bottom_bars)

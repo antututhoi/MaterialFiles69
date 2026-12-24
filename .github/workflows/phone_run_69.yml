@@ -73,12 +73,7 @@ jobs:
         env:
           TOKEN: ${{ github.token }}
         run: |
-          d=out69; mkdir -p "$d/shots"
-          for p in "$d"/crawl/*.png; do
-            [ -f "$p" ] || continue
-            ffmpeg -nostdin -loglevel error -y -i "$p" -vf "scale='if(gt(iw,ih),1000,480)':-1" -q:v 4 "$d/shots/$(basename "$p" .png).jpg" || true
-          done
-          rm -f "$d"/crawl/*.png
+          python3 .phone69/shrink.py out69
           mkdir -p /tmp/res && rsync -a out69/ /tmp/res/
           B="phone69-run-${{ inputs.script }}"
           cd /tmp/res && git init -q && git checkout -q -b "$B"
