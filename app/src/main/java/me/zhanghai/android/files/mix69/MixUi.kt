@@ -181,7 +181,7 @@ object MixPopup {
         close()
         if (items.isEmpty() && header == null) return null
         val context = anchor.context
-        val hasIcons = items.any { it.icon != 0 || it.checked != null || it.radio != null }
+        val hasIcons = items.any { it.icon != 0 || it.radio != null }
         val list = LinearLayout(context).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(0, dp(4), 0, dp(4))

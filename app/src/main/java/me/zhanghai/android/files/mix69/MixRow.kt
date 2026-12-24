@@ -31,6 +31,13 @@ class MixRow(context: Context) : ViewGroup(context) {
     /** small picture at the corner of a folder */
     val badge = ImageView(context).apply { scaleType = ImageView.ScaleType.FIT_CENTER }
 
+    /** the sign on a video is smaller than the picture on a folder */
+    var smallBadge = false
+        set(v) {
+            if (field != v) requestLayout()
+            field = v
+        }
+
     /** link arrow */
     val mark = ImageView(context).apply { scaleType = ImageView.ScaleType.FIT_CENTER }
     /** small flag: this folder is in the bookmarks */
@@ -164,7 +171,8 @@ class MixRow(context: Context) : ViewGroup(context) {
         )
         exact(thumb, b, b)
         val small = (b * .5f).toInt()
-        exact(badge, small, small)
+        val sign = if (smallBadge) (b * .36f).toInt().coerceAtMost(dp(24)) else small
+        exact(badge, sign, sign)
         exact(mark, small, small)
         val fl = (b * .36f).toInt().coerceAtMost(dp(20))
         exact(flag, fl, fl)

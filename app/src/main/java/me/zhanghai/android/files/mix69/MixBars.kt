@@ -62,7 +62,7 @@ class MixBars(private val s: MixFragment) {
         val texts = LinearLayout(context).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER_VERTICAL
-            addView(title)
+            addView(title, lp(WRAP, WRAP))
             addView(LinearLayout(context).apply {
                 gravity = Gravity.CENTER_VERTICAL
                 addView(mark, lp(context.dp(10), context.dp(10)).apply { marginEnd = context.dp(4) })

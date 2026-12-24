@@ -224,7 +224,7 @@ object MixWindows {
                 addView(case, lp(0, WRAP, 1.6f).apply { marginStart = context.dp(12) })
             }, top = 6f)
             var regex = false
-            val preview = context.mixText("", 11.5f, mc(C.DIM), false, 0).apply { ellipsize = null }
+            val example = context.mixText("", 11.5f, mc(C.DIM), false, 0).apply { ellipsize = null }
             fun result(): List<String> {
                 val from = start.value.toIntOrNull() ?: 1
                 val date = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US)
@@ -251,20 +251,20 @@ object MixWindows {
                 }
             }
 
-            fun show() {
+            fun preview() {
                 val r = result()
-                preview.text = list.indices.take(6).joinToString("\n") { "${list[it].name}  →  ${r[it]}" } + if (list.size > 6) "\n…" else ""
+                example.text = list.indices.take(6).joinToString("\n") { "${list[it].name}  →  ${r[it]}" } + if (list.size > 6) "\n…" else ""
             }
-            check("Find is a pattern (regex)", false, left = true) { regex = it; show() }
+            check("Find is a pattern (regex)", false, left = true) { regex = it; preview() }
             text("Preview", bold = true)
-            add(preview)
+            add(example)
             val watch = object : android.text.TextWatcher {
                 override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) = Unit
                 override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) = Unit
-                override fun afterTextChanged(s: android.text.Editable?) = show()
+                override fun afterTextChanged(s: android.text.Editable?) = preview()
             }
             listOf(pattern, find, rep, start).forEach { it.edit.addTextChangedListener(watch) }
-            show()
+            preview()
             button("Cancel")
             button("Rename", keep = true) {
                 val r = result()

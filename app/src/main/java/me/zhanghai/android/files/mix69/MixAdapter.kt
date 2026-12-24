@@ -266,6 +266,7 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
         row.badge.setImageDrawable(null)
         row.badge.visibility = View.GONE
         row.play.visibility = View.GONE
+        row.smallBadge = f.mimeType.isVideo && !dir
         val link = f.attributesNoFollowLinks.isSymbolicLink
         val locked = f.attributesNoFollowLinks.isEncrypted()
         row.mark.visibility = if (link || locked) View.VISIBLE else View.GONE
@@ -278,19 +279,26 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
         }
         // ---- a file
         val size = MixFormat.size(f.attributes.size())
+        fun lines(more: String?) {
+            // what is known about the file goes between the place and the date
+            val t = listOfNotNull(if (showsPlaces && mode == MixMode.DETAILED) folderOf(f) else null, more?.ifEmpty { null }, if (mode == MixMode.WRAPPED) "$date | $size" else date)
+            row.detail.isSingleLine = false
+            row.detail.maxLines = 5
+            row.detail.text = t.joinToString("\n")
+        }
+        row.setTag(R.id.mix_tag, f)
+        if (mode == MixMode.DETAILED || mode == MixMode.WRAPPED) {
+            val known = MixMore.cached(f)
+            lines(known)
+            if (known == null) MixMore.load(f) { if (row.getTag(R.id.mix_tag) === f) lines(it) }
+        }
         when (mode) {
-            MixMode.DETAILED -> {
-                row.detail.maxLines = if (showsPlaces) 2 else 1
-                row.detail.isSingleLine = !showsPlaces
-                row.detail.text = if (showsPlaces) folderOf(f) + "\n" + date else date
-                row.side.text = size
-            }
+            MixMode.DETAILED -> row.side.text = size
             MixMode.COMPACT -> row.side.text = size
             MixMode.COLUMNED -> {
                 row.middle.text = date
                 row.side.text = size
             }
-            MixMode.WRAPPED -> row.detail.text = "$date | $size"
             else -> {}
         }
         if (!MixPrefs.showThumbs || noThumbs || pauseThumbs || mode == MixMode.MINIMAL || !f.supportsThumbnail) return
