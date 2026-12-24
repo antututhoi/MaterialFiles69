@@ -1,0 +1,105 @@
+shot 001_first_run
+== step home (8s)
+shot 002_home
+shot 003_home_Detailed
+shot 004_home_Grid
+shot 005_home_Compact
+shot 006_home_hold
+== step views (37s)
+shot 007_test69
+shot 008_view_Compact
+shot 009_view_Columned
+shot 010_view_Detailed
+shot 011_view_Wrapped
+shot 012_view_Minimal
+shot 013_view_Grid
+shot 014_view_Gallery
+== step folders (95s)
+shot 015_folder_Pictures
+shot 016_folder_Videos
+shot 017_folder_Music
+shot 018_folder_Docs
+shot 019_folder_Archives
+shot 020_folder_Empty
+== step menus (213s)
+shot 021_menu_main
+shot 022_menu_View
+shot 023_menu_Sort
+shot 024_menu_Add
+shot 025_menu_Servers
+shot 026_menu_title
+shot 027_view_options_p0
+shot 028_view_options_p1
+shot 029_sort_options
+shot 030_tools
+shot 031_filter
+shot 032_filter_image
+shot 033_tab_menu
+== step marks (265s)
+shot 034_marked
+shot 035_menu_action
+shot 036_menu_select
+shot 037_marked_all
+shot 038_menu_action_all
+shot 039_rename_many
+   (not on screen: Properties )
+shot 040_props_many
+   (not on screen: Delete )
+shot 041_delete_many
+== step one (311s)
+shot 042_props_one_p0
+shot 043_props_one_p1
+shot 044_rename_one
+shot 045_archive_window
+== step tasks (367s)
+shot 046_copied
+shot 047_task_list
+shot 048_task_open
+shot 049_task_running
+shot 050_task_done
+shot 051_task_notification
+== step side (404s)
+shot 052_side
+shot 053_side_menu
+shot 054_side_options
+shot 055_history
+== step cats (419s)
+shot 056_cat_Image
+shot 057_cat_Video
+shot 058_cat_Audio
+shot 059_cat_Document
+shot 060_cat_App
+shot 061_cat_Recent
+== step search (498s)
+shot 062_search_bar
+shot 063_search_typed
+shot 064_search_window
+shot 065_search_options
+shot 066_search_results
+== step settings (529s)
+shot 067_settings
+shot 068_set_SKINS_p0
+shot 069_set_BUTTONS_p0
+shot 070_set_MORE_SETTINGS_p0
+shot 071_set_MORE_SETTINGS_p1
+shot 072_set_MORE_SETTINGS_p2
+shot 073_set_AUTO_TASKS_p0
+   (not on screen: COMPONENTS )
+shot 074_set_COMPONENTS_p0
+== step archive (570s)
+shot 075_inside_archive
+== step add (590s)
+shot 076_add_Folder
+   (not on screen: File )
+shot 077_add_File
+shot 078_add_Shortcut
+   (not on screen: Dot file )
+shot 079_add_Dot_file
+shot 080_add_Storage
+== step tabs (647s)
+shot 081_two_tabs
+shot 082_after_swipe
+shot 083_tab_hold
+shot 084_landscape
+shot 085_portrait_again
+done 85 screenshots

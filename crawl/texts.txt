@@ -1,0 +1,3601 @@
+## 001_first_run
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Menu
+11:31
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 002_home
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Menu
+11:31
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 003_home_Detailed
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+942.7 MiB / 7.73 GiB
+CATEGORIES
+App
+App
+2.1 GiB | 224
+Audio
+Audio
+585.2 KiB | 4
+Document
+Document
+76.66 KiB | 12
+Image
+Image
+936.8 KiB | 12
+Recent
+Recent
+55.11 MiB | 38
+Video
+Video
+9.26 MiB | 3
+SHORTCUT
+DCIM
+DCIM
+/storage/emulated/0/DCIM
+Download
+Download
+/storage/emulated/0/Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Home
+9 folders
+Menu
+11:31
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 004_home_Grid
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+946.5 MiB / 7.73 GiB
+CATEGORIES
+App
+App
+2.1 GiB | 224
+Audio
+Audio
+585.2 KiB | 4
+Document
+Document
+76.66 KiB | 12
+Image
+Image
+936.8 KiB | 12
+Recent
+Recent
+55.11 MiB | 38
+Video
+Video
+9.26 MiB | 3
+SHORTCUT
+DCIM
+DCIM
+/storage/emulated/0/DCIM
+Download
+Download
+/storage/emulated/0/Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Home
+9 folders
+Menu
+11:31
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 005_home_Compact
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Home
+9 folders
+Menu
+11:31
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 006_home_hold
+Open in new tab
+Remove
+Properties
+11:32
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 007_test69
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+2 minutes ago
+(0)
+Archives
+Archives
+2 minutes ago | 2.52 KiB | 3
+(3)
+Docs
+Docs
+2 minutes ago | 830.5 KiB | 11
+(11)
+Dup1
+Dup1
+2 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+2 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+2 minutes ago
+(0)
+Music
+Music
+2 minutes ago | 585.2 KiB | 4
+(4)
+Nested
+Nested
+2 minutes ago | 5 B | 1
+(1)
+Pictures
+Pictures
+2 minutes ago | 916.4 KiB | 10
+(10)
+Videos
+Videos
+2 minutes ago | 9.26 MiB | 3
+(3)
+big_40MB.bin
+big_40MB.bin
+2 minutes ago
+40 MiB
+sample_app.apk
+sample_app.apk
+2 minutes ago
+3.55 MiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:32
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 008_view_Compact
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+(0)
+Archives
+Archives
+(3)
+Docs
+Docs
+(11)
+Dup1
+Dup1
+(2)
+Dup2
+Dup2
+(2)
+Empty
+Empty
+(0)
+Music
+Music
+(4)
+Nested
+Nested
+(1)
+Pictures
+Pictures
+(10)
+Videos
+Videos
+(3)
+big_40MB.bin
+big_40MB.bin
+40 MiB
+sample_app.apk
+sample_app.apk
+3.55 MiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:32
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 009_view_Columned
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+Dec 24, 2026
+(0)
+Archives
+Archives
+Dec 24, 2026
+(3)
+Docs
+Docs
+Dec 24, 2026
+(11)
+Dup1
+Dup1
+Dec 24, 2026
+(2)
+Dup2
+Dup2
+Dec 24, 2026
+(2)
+Empty
+Empty
+Dec 24, 2026
+(0)
+Music
+Music
+Dec 24, 2026
+(4)
+Nested
+Nested
+Dec 24, 2026
+(1)
+Pictures
+Pictures
+Dec 24, 2026
+(10)
+Videos
+Videos
+Dec 24, 2026
+(3)
+big_40MB.bin
+big_40MB.bin
+Dec 24, 2026
+40 MiB
+sample_app.apk
+sample_app.apk
+Dec 24, 2026
+3.55 MiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:32
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 010_view_Detailed
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+3 minutes ago
+(0)
+Archives
+Archives
+3 minutes ago | 2.52 KiB | 3
+(3)
+Docs
+Docs
+3 minutes ago | 830.5 KiB | 11
+(11)
+Dup1
+Dup1
+3 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+3 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+3 minutes ago
+(0)
+Music
+Music
+3 minutes ago | 585.2 KiB | 4
+(4)
+Nested
+Nested
+3 minutes ago | 5 B | 1
+(1)
+Pictures
+Pictures
+3 minutes ago | 916.4 KiB | 10
+(10)
+Videos
+Videos
+3 minutes ago | 9.26 MiB | 3
+(3)
+big_40MB.bin
+big_40MB.bin
+3 minutes ago
+40 MiB
+sample_app.apk
+sample_app.apk
+3 minutes ago
+3.55 MiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:32
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 011_view_Wrapped
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+3 minutes ago | (0)
+Archives
+Archives
+3 minutes ago | (3)
+Docs
+Docs
+3 minutes ago | (11)
+Dup1
+Dup1
+3 minutes ago | (2)
+Dup2
+Dup2
+3 minutes ago | (2)
+Empty
+Empty
+3 minutes ago | (0)
+Music
+Music
+3 minutes ago | (4)
+Nested
+Nested
+3 minutes ago | (1)
+Pictures
+Pictures
+3 minutes ago | (10)
+Videos
+Videos
+3 minutes ago | (3)
+big_40MB.bin
+big_40MB.bin
+3 minutes ago | 40 MiB
+sample_app.apk
+sample_app.apk
+3 minutes ago | 3.55 MiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:32
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 012_view_Minimal
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+Archives
+Archives
+Docs
+Docs
+Dup1
+Dup1
+Dup2
+Dup2
+Empty
+Empty
+Music
+Music
+Nested
+Nested
+Pictures
+Pictures
+Videos
+Videos
+big_40MB.bin
+big_40MB.bin
+sample_app.apk
+sample_app.apk
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:32
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 013_view_Grid
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+Archives
+Archives
+Docs
+Docs
+Dup1
+Dup1
+Dup2
+Dup2
+Empty
+Empty
+Music
+Music
+Nested
+Nested
+Pictures
+Pictures
+Videos
+Videos
+big_40MB.bin
+big_40MB.bin
+sample_app.apk
+sample_app.apk
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:32
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 014_view_Gallery
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+Archives
+Archives
+Docs
+Docs
+Dup1
+Dup1
+Dup2
+Dup2
+Empty
+Empty
+Music
+Music
+Nested
+Nested
+Pictures
+Pictures
+Videos
+Videos
+big_40MB.bin
+big_40MB.bin
+sample_app.apk
+sample_app.apk
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:32
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 015_folder_Pictures
+Tab menu
+Pictures (open tab)
+Pictures
+Back
+Home
+»
+TEST69
+»
+PICTURES
+Breadcrumb
+animated_08.gif
+animated_08.gif
+3 minutes ago
+97.44 KiB
+bars_07.jpg
+bars_07.jpg
+Jan 2, 03:04
+10.19 KiB
+cell_09.png
+cell_09.png
+3 minutes ago
+24.26 KiB
+gradient_05.webp
+gradient_05.webp
+3 minutes ago
+8.42 KiB
+gradient_06.jpg
+gradient_06.jpg
+3 minutes ago
+35.49 KiB
+landscape_01.jpg
+landscape_01.jpg
+3 minutes ago
+77.04 KiB
+life_10.png
+life_10.png
+3 minutes ago
+63.63 KiB
+mandelbrot_03.png
+mandelbrot_03.png
+3 minutes ago
+530.2 KiB
+portrait_02.jpg
+portrait_02.jpg
+3 minutes ago
+63.52 KiB
+square_04.png
+square_04.png
+3 minutes ago
+6.23 KiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Pictures
+10 files
+Menu
+11:33
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 016_folder_Videos
+11:33
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Tab menu
+Videos (open tab)
+Videos
+Back
+Home
+»
+TEST69
+»
+VIDEOS
+Breadcrumb
+clip_landscape.mp4
+clip_landscape.mp4
+4 minutes ago
+8.15 MiB
+clip_portrait.mp4
+clip_portrait.mp4
+4 minutes ago
+233.2 KiB
+fractal.mp4
+fractal.mp4
+4 minutes ago
+897.6 KiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Videos
+3 files
+Menu
+
+## 017_folder_Music
+Tab menu
+Music (open tab)
+Music
+Back
+Home
+»
+TEST69
+»
+MUSIC
+Breadcrumb
+01 - Song 1.mp3
+01 - Song 1.mp3
+4 minutes ago
+133.4 KiB
+02 - Song 2.mp3
+02 - Song 2.mp3
+4 minutes ago
+188.1 KiB
+03 - Song 3.mp3
+03 - Song 3.mp3
+4 minutes ago
+242.7 KiB
+tone.ogg
+tone.ogg
+4 minutes ago
+21.05 KiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Music
+4 files
+Menu
+11:33
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 018_folder_Docs
+Tab menu
+Docs (open tab)
+Docs
+Back
+Home
+»
+TEST69
+»
+DOCS
+Breadcrumb
+code.kt
+code.kt
+4 minutes ago
+116 B
+data.json
+data.json
+Wednesday, 11:29
+107 B
+document.pdf
+document.pdf
+4 minutes ago
+844 B
+font.ttf
+font.ttf
+4 minutes ago
+741.9 KiB
+long_text.txt
+long_text.txt
+4 minutes ago
+74.66 KiB
+note.txt
+note.txt
+4 minutes ago
+100 B
+page.html
+page.html
+4 minutes ago
+166 B
+readme.md
+readme.md
+Feb 3, 2024, 10:11
+38 B
+sample.db
+sample.db
+4 minutes ago
+12 KiB
+script.sh
+script.sh
+4 minutes ago
+39 B
+table.csv
+table.csv
+Jun 7, 2025, 08:09
+587 B
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Docs
+11 files
+Menu
+11:34
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 019_folder_Archives
+Tab menu
+Archives (open tab)
+Archives
+Back
+Home
+»
+TEST69
+»
+ARCHIVES
+Breadcrumb
+files.7z
+files.7z
+5 minutes ago
+523 B
+files.tar.gz
+files.tar.gz
+5 minutes ago
+294 B
+files.zip
+files.zip
+5 minutes ago
+1.73 KiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Archives
+3 files
+Menu
+11:34
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 020_folder_Empty
+Tab menu
+Empty (open tab)
+Empty
+Back
+Home
+»
+TEST69
+»
+EMPTY
+Breadcrumb
+No item
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Empty
+No item
+Menu
+11:34
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 021_menu_main
+Undo
+Lock
+Tools
+Filter
+Search
+View
+Add
+Select all
+Sort
+Servers
+Execute
+Send log
+Show hidden globally
+Open in terminal
+Two panels
+Settings
+Exit
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 022_menu_View
+Compact
+Columned
+Detailed
+Wrapped
+Minimal
+Grid
+Gallery
+Options…
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 023_menu_Sort
+Name (A - Z)
+Name (Z - A)
+Size (Smaller)
+Size (Larger)
+Date (Older)
+Date (Newer)
+Type (Ascending)
+Type (Descending)
+Shuffled
+Options…
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 024_menu_Add
+Folder
+File
+Database
+Shortcut
+Dot file
+Document
+Storage
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 025_menu_Servers
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Start FTP Server
+Start HTTP/WebDav Server
+
+## 026_menu_title
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Internal storage
+Total: 7.73 GiB
+Free: 6.81 GiB
+Mount point: /storage/emulated
+Device: /dev/fuse
+Type: fuse
+Test69
+
+## 027_view_options_p0
+Options
+Close
+Thumbnail Quality…
+Show hidden globally
+Swipe down to refresh
+Swipe down to show/hide hidden files
+Load thumbnails while scrolling
+Change view mode globally
+Crop thumbnails
+Show thumbnails
+Show extensions
+Show full long names
+Auto folder preview
+Folder media symbols
+Highlight visited folders
+Pinch to zoom
+Reset grid size on view change
+Drag and Drop
+Show-hide bars by scrolling
+Dual panel in landscape
+More details
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 028_view_options_p1
+Options
+Close
+Thumbnail Quality…
+Show hidden globally
+Swipe down to refresh
+Swipe down to show/hide hidden files
+Load thumbnails while scrolling
+Change view mode globally
+Crop thumbnails
+Show thumbnails
+Show extensions
+Show full long names
+Auto folder preview
+Folder media symbols
+Highlight visited folders
+Pinch to zoom
+Reset grid size on view change
+Drag and Drop
+Show-hide bars by scrolling
+Dual panel in landscape
+More details
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 029_sort_options
+Options
+Close
+Folders first
+Files first
+Dot files first
+Recursive
+Folders inside use the same order
+Alphanumeric
+2 comes before 10
+Sections
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 030_tools
+Tools
+Close
+Duplicates
+…/Android/data/
+Recycle bin
+Empty the recycle bin
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 031_filter
+Filter
+Close
+Document
+Image
+Audio
+Video
+Archive
+APK
+RESET
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 032_filter_image
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+6 minutes ago
+(0)
+Archives
+Archives
+6 minutes ago | 2.52 KiB | 3
+(3)
+Docs
+Docs
+6 minutes ago | 830.5 KiB | 11
+(11)
+Dup1
+Dup1
+6 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+6 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+6 minutes ago
+(0)
+Music
+Music
+6 minutes ago | 585.2 KiB | 4
+(4)
+Nested
+Nested
+6 minutes ago | 5 B | 1
+(1)
+Pictures
+Pictures
+6 minutes ago | 916.4 KiB | 10
+(10)
+Videos
+Videos
+6 minutes ago | 9.26 MiB | 3
+(3)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders  (filter)
+Menu
+Only Image files and folders
+
+## 033_tab_menu
+Add new tab
+Reset tabs
+Save tabs…
+11:35
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 034_marked
+11:36
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+Tab menu
+Docs (open tab)
+Docs
+Back
+Home
+»
+TEST69
+»
+DOCS
+Breadcrumb
+code.kt
+code.kt
+6 minutes ago
+116 B
+data.json
+data.json
+Wednesday, 11:29
+107 B
+document.pdf
+document.pdf
+6 minutes ago
+844 B
+font.ttf
+font.ttf
+6 minutes ago
+741.9 KiB
+long_text.txt
+long_text.txt
+6 minutes ago
+74.66 KiB
+note.txt
+note.txt
+6 minutes ago
+100 B
+page.html
+page.html
+6 minutes ago
+166 B
+readme.md
+readme.md
+Feb 3, 2024, 10:11
+38 B
+sample.db
+sample.db
+6 minutes ago
+12 KiB
+script.sh
+script.sh
+6 minutes ago
+39 B
+table.csv
+table.csv
+Jun 7, 2025, 08:09
+587 B
+Delete
+Copy
+Move
+Rename
+Properties
+Share
+Cancel the selection
+Path menu
+1 item selected
+107 B
+Menu
+
+## 035_menu_action
+Send to…
+Open
+Open with…
+Archive…
+Add to…
+Pin to top
+Hide
+Checksum
+Edit
+Copy to…
+Move to…
+Share local link
+Copy path
+Copy name
+11:36
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 036_menu_select
+Between
+Alternate
+Inverse
+Previous
+Next
+Only files
+Same extension
+Same type
+None
+All
+11:36
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 037_marked_all
+11:36
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+Tab menu
+Docs (open tab)
+Docs
+Back
+Home
+»
+TEST69
+»
+DOCS
+Breadcrumb
+code.kt
+code.kt
+6 minutes ago
+116 B
+data.json
+data.json
+Wednesday, 11:29
+107 B
+document.pdf
+document.pdf
+6 minutes ago
+844 B
+font.ttf
+font.ttf
+6 minutes ago
+741.9 KiB
+long_text.txt
+long_text.txt
+6 minutes ago
+74.66 KiB
+note.txt
+note.txt
+6 minutes ago
+100 B
+page.html
+page.html
+6 minutes ago
+166 B
+readme.md
+readme.md
+Feb 3, 2024, 10:11
+38 B
+sample.db
+sample.db
+6 minutes ago
+12 KiB
+script.sh
+script.sh
+6 minutes ago
+39 B
+table.csv
+table.csv
+Jun 7, 2025, 08:09
+587 B
+Delete
+Copy
+Move
+Rename
+Properties
+Share
+Cancel the selection
+Path menu
+11 items selected
+830.5 KiB
+Menu
+
+## 038_menu_action_all
+Send to…
+Archive…
+Add to…
+Pin to top
+Hide
+Copy to…
+Move to…
+Share local link
+Copy path
+Copy name
+11:36
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 039_rename_many
+11:36
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+Tab menu
+Docs (open tab)
+Docs
+Back
+Home
+»
+TEST69
+»
+DOCS
+Breadcrumb
+code.kt
+code.kt
+6 minutes ago
+116 B
+data.json
+data.json
+Wednesday, 11:29
+107 B
+document.pdf
+document.pdf
+6 minutes ago
+844 B
+font.ttf
+font.ttf
+6 minutes ago
+741.9 KiB
+long_text.txt
+long_text.txt
+6 minutes ago
+74.66 KiB
+note.txt
+note.txt
+6 minutes ago
+100 B
+page.html
+page.html
+6 minutes ago
+166 B
+readme.md
+readme.md
+Feb 3, 2024, 10:11
+38 B
+sample.db
+sample.db
+6 minutes ago
+12 KiB
+script.sh
+script.sh
+6 minutes ago
+39 B
+table.csv
+table.csv
+Jun 7, 2025, 08:09
+587 B
+Delete
+Copy
+Move
+Rename
+Properties
+Share
+Cancel the selection
+Path menu
+11 items selected
+830.5 KiB
+Menu
+
+## 040_props_many
+11:36
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+Tab menu
+Docs (open tab)
+Docs
+Back
+Home
+»
+TEST69
+»
+DOCS
+Breadcrumb
+code.kt
+code.kt
+6 minutes ago
+116 B
+data.json
+data.json
+Wednesday, 11:29
+107 B
+document.pdf
+document.pdf
+6 minutes ago
+844 B
+font.ttf
+font.ttf
+6 minutes ago
+741.9 KiB
+long_text.txt
+long_text.txt
+6 minutes ago
+74.66 KiB
+note.txt
+note.txt
+6 minutes ago
+100 B
+page.html
+page.html
+6 minutes ago
+166 B
+readme.md
+readme.md
+Feb 3, 2024, 10:11
+38 B
+sample.db
+sample.db
+6 minutes ago
+12 KiB
+script.sh
+script.sh
+6 minutes ago
+39 B
+table.csv
+table.csv
+Jun 7, 2025, 08:09
+587 B
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Docs
+11 files
+Menu
+
+## 041_delete_many
+11:36
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+7 minutes ago
+(0)
+Archives
+Archives
+7 minutes ago | 2.52 KiB | 3
+(3)
+Docs
+Docs
+7 minutes ago | 830.5 KiB | 11
+(11)
+Dup1
+Dup1
+7 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+7 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+7 minutes ago
+(0)
+Music
+Music
+7 minutes ago | 585.2 KiB | 4
+(4)
+Nested
+Nested
+7 minutes ago | 5 B | 1
+(1)
+Pictures
+Pictures
+7 minutes ago | 916.4 KiB | 10
+(10)
+Videos
+Videos
+7 minutes ago | 9.26 MiB | 3
+(3)
+big_40MB.bin
+big_40MB.bin
+7 minutes ago
+40 MiB
+sample_app.apk
+sample_app.apk
+7 minutes ago
+3.55 MiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+
+## 042_props_one_p0
+bars_07.jpg
+Close
+Path:
+/storage/emulated/0/Test69/Pictures/bars_07.jpg
+Content URI:
+content://me.zhanghai.android.files.mod69.file_provider/file%253A%252F%252F%252Fstorage%252Femulated%252F0%252FTest69%252FPictures%252Fbars_07.jpg
+Size:
+10.19 KiB  (10,434 B)
+Used:
+16 KiB
+Modified:
+Jan 2, 2026 03:04
+11 months ago
+Changed:
+Dec 24, 2026 11:31
+Accessed:
+Jan 2, 2026 03:04
+Type:
+JPG image
+image/jpeg
+Hidden:
+No
+Permissions:
+rw-rw----  (660)
+Owner:
+u0_a188 : media_rw
+Checksum:
+Calculate
+Metadata:
+Size: 1280 x 720  (0.9 MP)
+Comment: Lavc60.31.102
+Comment
+11:36
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 043_props_one_p1
+bars_07.jpg
+Close
+Path:
+/storage/emulated/0/Test69/Pictures/bars_07.jpg
+Content URI:
+content://me.zhanghai.android.files.mod69.file_provider/file%253A%252F%252F%252Fstorage%252Femulated%252F0%252FTest69%252FPictures%252Fbars_07.jpg
+Size:
+10.19 KiB  (10,434 B)
+Used:
+16 KiB
+Modified:
+Jan 2, 2026 03:04
+11 months ago
+Changed:
+Dec 24, 2026 11:31
+Accessed:
+Jan 2, 2026 03:04
+Type:
+JPG image
+image/jpeg
+Hidden:
+No
+Permissions:
+rw-rw----  (660)
+Owner:
+u0_a188 : media_rw
+Checksum:
+Calculate
+Metadata:
+Size: 1280 x 720  (0.9 MP)
+Comment: Lavc60.31.102
+Comment
+11:37
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 044_rename_one
+Rename
+Close
+Enter The Name
+bars_07.jpg
+CANCEL
+RENAME
+11:37
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Back
+Switch input method
+
+## 045_archive_window
+11:37
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Back
+Switch input method
+Archive
+Close
+bars_07.jpg
+Name
+bars_07
+Type
+ZIP
+Password (empty = none)
+Delete the files afterwards
+They go to the recycle bin when the archive is ready
+To: Internal storage/Test69/Pictures
+CANCEL
+ARCHIVE
+
+## 046_copied
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+8 minutes ago
+(0)
+Archives
+Archives
+8 minutes ago | 2.52 KiB | 3
+(3)
+Docs
+Docs
+8 minutes ago | 830.5 KiB | 11
+(11)
+Dup1
+Dup1
+8 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+8 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+8 minutes ago
+(0)
+Music
+Music
+8 minutes ago | 585.2 KiB | 4
+(4)
+Nested
+Nested
+8 minutes ago | 5 B | 1
+(1)
+Pictures
+Pictures
+8 minutes ago | 916.4 KiB | 10
+(10)
+Videos
+Videos
+8 minutes ago | 9.26 MiB | 3
+(3)
+big_40MB.bin
+big_40MB.bin
+8 minutes ago
+40 MiB
+sample_app.apk
+sample_app.apk
+8 minutes ago
+3.55 MiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Tasks
+Menu
+Added to the task list.
+11:37
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 047_task_list
+COPY
+One folder
+#1  NOT STARTED
+Long press to expand/collapse
+Remove
+CLEAR
+11:37
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 048_task_open
+COPY
+One folder
+#1  NOT STARTED
+Long press to expand/collapse
+Remove
+Pictures
+/storage/emulated/0/Test69
+CLEAR
+11:37
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 049_task_running
+Tab menu
+Empty (open tab)
+Empty
+Back
+Home
+»
+TEST69
+»
+EMPTY
+Breadcrumb
+Pictures
+Pictures
+Just now | 916.4 KiB | 10
+(10)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Empty
+One folder
+Menu
+11:38
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 050_task_done
+Tab menu
+Empty (open tab)
+Empty
+Back
+Home
+»
+TEST69
+»
+EMPTY
+Breadcrumb
+Pictures
+Pictures
+Just now | 916.4 KiB | 10
+(10)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Empty
+One folder
+Menu
+11:38
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 051_task_notification
+Internet, T-Mobile, 3G
+Internet
+Bluetooth, On
+Bluetooth
+Flashlight, Camera in use
+Flashlight
+Do Not Disturb, Off
+Do Not Disturb
+Silent
+Android System
+Expand
+2
+Serial console enabled
+Performance is impacted. To disable, check bootloader.
+Configure AT Translated Set 2 keyboard
+Tap to select language and layout
+Manage
+11:38
+Thu, Dec 24
+Phone signal full.
+3G
+Battery charging, 100 percent.
+100%
+
+## 052_side
+Tab menu
+Empty (open tab)
+Empty
+Back
+Home
+»
+TEST69
+»
+EMPTY
+Breadcrumb
+Pictures
+Pictures
+Just now | 916.4 KiB | 10
+(10)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Empty
+One folder
+Menu
+Root
+Root
+834.3 MiB,  48.03 MiB Free
+Internal storage
+Internal storage
+7.73 GiB,  6.81 GiB Free
+/storage/emulated/0
+Screenshots
+Screenshots
+/storage/emulated/0/Pictures/Screenshots
+Recycle bin
+Recycle bin
+/storage/emulated/0/.69RecycleBin
+Bookmarks / History
+Bookmarks
+Menu
+11:38
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 053_side_menu
+11:38
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+Add storage
+Add this folder
+Create section
+Reset defaults
+Remove All
+Export
+Options…
+
+## 054_side_options
+Options
+Close
+Detailed
+Storage bars
+Reorder by icon
+Pull a line by its icon to move it
+History
+Reverse and pin the list from bottom
+Auto fold sections on startup
+11:38
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 055_history
+Tab menu
+Empty (open tab)
+Empty
+Back
+Home
+»
+TEST69
+»
+EMPTY
+Breadcrumb
+Pictures
+Pictures
+Just now | 916.4 KiB | 10
+(10)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Empty
+One folder
+Menu
+Empty
+Empty
+/storage/emulated/0/Test69/Empty
+Test69
+Test69
+/storage/emulated/0/Test69
+0
+0
+/storage/emulated/0
+Pictures
+Pictures
+/storage/emulated/0/Test69/Pictures
+Docs
+Docs
+/storage/emulated/0/Test69/Docs
+Archives
+Archives
+/storage/emulated/0/Test69/Archives
+Music
+Music
+/storage/emulated/0/Test69/Music
+Videos
+Videos
+/storage/emulated/0/Test69/Videos
+Bookmarks / History
+History
+Clear
+11:38
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 056_cat_Image
+Tab menu
+Image (open tab)
+Image
+Back
+ALL
+•
+JPG
+•
+PNG
+•
+WEBP
+•
+GIF
+Breadcrumb
+TODAY
+20
+copy_a.jpg
+copy_a.jpg
+copy_b.jpg
+copy_b.jpg
+animated_08.gif
+animated_08.gif
+animated_08.gif
+animated_08.gif
+cell_09.png
+cell_09.png
+cell_09.png
+cell_09.png
+gradient_05.webp
+gradient_05.webp
+gradient_05.webp
+gradient_05.webp
+gradient_06.jpg
+gradient_06.jpg
+gradient_06.jpg
+gradient_06.jpg
+life_10.png
+life_10.png
+life_10.png
+life_10.png
+mandelbrot_03.png
+mandelbrot_03.png
+square_04.png
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Image
+22 files
+Menu
+11:38
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 057_cat_Video
+11:38
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Tab menu
+Video (open tab)
+Video
+Back
+ALL
+•
+MP4
+Breadcrumb
+TODAY
+3
+clip_portrait.mp4
+clip_portrait.mp4
+fractal.mp4
+fractal.mp4
+clip_landscape.mp4
+clip_landscape.mp4
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Video
+3 files
+Menu
+
+## 058_cat_Audio
+Tab menu
+Audio (open tab)
+Audio
+Back
+ALL
+•
+MP3
+•
+OGG
+Breadcrumb
+TODAY
+4
+02 - Song 2.mp3
+02 - Song 2.mp3
+Internal storage/Test69/Music
+9 minutes ago
+188.1 KiB
+03 - Song 3.mp3
+03 - Song 3.mp3
+Internal storage/Test69/Music
+9 minutes ago
+242.7 KiB
+tone.ogg
+tone.ogg
+Internal storage/Test69/Music
+9 minutes ago
+21.05 KiB
+01 - Song 1.mp3
+01 - Song 1.mp3
+Internal storage/Test69/Music
+9 minutes ago
+133.4 KiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Audio
+4 files
+Menu
+11:39
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 059_cat_Document
+Tab menu
+Document (open tab)
+Document
+Back
+ALL
+•
+TXT
+•
+PDF
+•
+HTML
+•
+JSON
+•
+CSV
+•
+MD
+Breadcrumb
+TODAY
+8
+deep.txt
+deep.txt
+Internal storage/Test69/Nested/one/two/three
+9 minutes ago
+5 B
+document.pdf
+document.pdf
+Internal storage/Test69/Docs
+9 minutes ago
+844 B
+inside.txt
+inside.txt
+Internal storage/Test69/.hidden_folder
+9 minutes ago
+2 B
+long_text.txt
+long_text.txt
+Internal storage/Test69/Docs
+9 minutes ago
+74.66 KiB
+note.txt
+note.txt
+Internal storage/Test69/Dup1
+9 minutes ago
+100 B
+note.txt
+note.txt
+Internal storage/Test69/Dup2
+9 minutes ago
+100 B
+note.txt
+note.txt
+Internal storage/Test69/Docs
+9 minutes ago
+100 B
+page.html
+page.html
+Internal storage/Test69/Docs
+9 minutes ago
+166 B
+YESTERDAY
+1
+data.json
+data.json
+Internal storage/Test69/Docs
+Wednesday, 11:29
+107 B
+2025
+1
+table.csv
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Document
+11 files
+Menu
+11:39
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 060_cat_App
+Tab menu
+App (open tab)
+App
+Back
+ALL
+•
+USER APP
+•
+SYSTEM APP
+Breadcrumb
+TODAY
+1
+69-Material Files
+69-Material Files
+2024
+198
+System UI
+System UI
+Settings
+Settings
+Pixel Launcher
+Pixel Launcher
+Wallpaper & style
+Wallpaper & style
+Google
+Google
+Google Play services
+Google Play services
+Maps
+Maps
+Gmail
+Gmail
+YouTube
+YouTube
+Photos
+Photos
+YouTube Music
+YouTube Music
+Drive
+Drive
+Phone
+Phone
+Contacts
+Contacts
+Android Accessibility Suite
+Android Accessibility Suite
+Speech Services by Google
+Speech Services by Google
+Clock
+Clock
+Data Restore Tool
+Data Restore Tool
+Android System Intelligence
+Android System Intelligence
+Android Auto
+Android Auto
+Google Services Framework
+ConfigUpdater
+com.android.emulator.radio.config
+Emergency information
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+App
+224 apps, 2.1 GiB
+Menu
+11:39
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 061_cat_Recent
+Tab menu
+Recent (open tab)
+Recent
+Back
+ALL
+•
+JPG
+•
+PNG
+•
+TXT
+•
+MP3
+•
+MP4
+•
+WEBP
+•
+GIF
+Breadcrumb
+TODAY
+43
+02 - Song 2.mp3
+02 - Song 2.mp3
+Dec 24, 2026
+188.1 KiB
+03 - Song 3.mp3
+03 - Song 3.mp3
+Dec 24, 2026
+242.7 KiB
+big_40MB.bin
+big_40MB.bin
+Dec 24, 2026
+40 MiB
+code.kt
+code.kt
+Dec 24, 2026
+116 B
+copy_a.jpg
+copy_a.jpg
+Dec 24, 2026
+10.19 KiB
+copy_b.jpg
+copy_b.jpg
+Dec 24, 2026
+10.19 KiB
+deep.txt
+deep.txt
+Dec 24, 2026
+5 B
+document.pdf
+document.pdf
+Dec 24, 2026
+844 B
+files.7z
+files.7z
+Dec 24, 2026
+523 B
+files.tar.gz
+files.tar.gz
+Dec 24, 2026
+294 B
+files.zip
+files.zip
+Dec 24, 2026
+1.73 KiB
+font.ttf
+font.ttf
+Dec 24, 2026
+741.9 KiB
+long_text.txt
+long_text.txt
+Dec 24, 2026
+74.66 KiB
+note.txt
+note.txt
+Dec 24, 2026
+100 B
+note.txt
+note.txt
+Dec 24, 2026
+100 B
+note.txt
+note.txt
+Dec 24, 2026
+100 B
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Recent
+48 files
+Menu
+11:39
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 062_search_bar
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+10 minutes ago
+(0)
+Archives
+Archives
+10 minutes ago | 2.52 KiB | 3
+(3)
+Docs
+Docs
+10 minutes ago | 830.5 KiB | 11
+(11)
+Dup1
+Dup1
+10 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+10 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+Last minute | 916.4 KiB | 10
+(1)
+Music
+Music
+10 minutes ago | 585.2 KiB | 4
+(4)
+Nested
+Nested
+10 minutes ago | 5 B | 1
+(1)
+Pictures
+Pictures
+10 minutes ago | 916.4 KiB | 10
+(10)
+Videos
+Videos
+10 minutes ago | 9.26 MiB | 3
+(3)
+big_40MB.bin
+big_40MB.bin
+10 minutes ago
+40 MiB
+sample_app.apk
+sample_app.apk
+10 minutes ago
+3.55 MiB
+Close
+Options
+Type to filter (Contains)
+Search recursively
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:40
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Back
+Switch input method
+
+## 063_search_typed
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+Dup1
+Dup1
+10 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+10 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+Last minute | 916.4 KiB | 10
+(1)
+Pictures
+Pictures
+10 minutes ago | 916.4 KiB | 10
+(10)
+sample_app.apk
+sample_app.apk
+10 minutes ago
+3.55 MiB
+Close
+Options
+p
+Search recursively
+Bookmarks
+Path menu
+Internal storage/Test69
+4 folders, one file  (filter)
+Menu
+11:40
+Android System notification:
+Gboard
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Back
+Switch input method
+
+## 064_search_window
+11:40
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Search recursively
+Close
+Contains
+p
+Options
+GO
+Back
+Switch input method
+
+## 065_search_options
+11:40
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Search recursively
+Close
+Contains
+p
+Options
+Type:
+All
+Current folder
+File content
+Inside Archive
+Ignore .nosearch files
+Hidden files
+Larger than:
+0
+MiB
+Smaller than:
+0
+MiB
+Date before: Not Specified
+Date after: Not Specified
+GO
+Back
+Switch input method
+
+## 066_search_results
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+Dup1
+Dup1
+Internal storage/Test69
+10 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+Internal storage/Test69
+10 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+Internal storage/Test69
+2 minutes ago | 916.4 KiB | 10
+(1)
+Pictures
+Pictures
+Internal storage/Test69
+10 minutes ago | 916.4 KiB | 10
+(10)
+Pictures
+Pictures
+Internal storage/Test69/Empty
+2 minutes ago | 916.4 KiB | 10
+(10)
+01 - Song 1.mp3
+01 - Song 1.mp3
+Internal storage/Test69/Music
+10 minutes ago
+133.4 KiB
+02 - Song 2.mp3
+02 - Song 2.mp3
+Internal storage/Test69/Music
+10 minutes ago
+188.1 KiB
+03 - Song 3.mp3
+03 - Song 3.mp3
+Internal storage/Test69/Music
+10 minutes ago
+242.7 KiB
+bars_07.jpg
+bars_07.jpg
+Internal storage/Test69/Empty/Pictures
+Jan 2, 03:04
+10.19 KiB
+bars_07.jpg
+bars_07.jpg
+Internal storage/Test69/Pictures
+Jan 2, 03:04
+10.19 KiB
+cell_09.png
+cell_09.png
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Search: p
+5 folders, 33 files
+Menu
+11:40
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 067_settings
+SKINS
+Black + green
+BUTTONS
+Which entries the bars and menus have, and their order
+MORE SETTINGS
+Bars, tabs, deleting, tasks, date format, export
+AUTO TASKS
+Copy or move folders by themselves
+COMPONENTS
+Viewers inside this app
+LANGUAGES
+English
+MATERIAL FILES SETTINGS
+Root, passwords, standard folders, network, FTP, the normal look
+ABOUT
+69-Material Files 1.7.5-69
+Made from Material Files by Hai Zhang (free software, GPL 3)
+Back
+Settings
+11:40
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 068_set_SKINS_p0
+Skins
+Close
+Black + green
+Black + cyan
+Black + blue
+Black + purple
+Black + pink
+Black + red
+Black + orange
+Black + yellow
+Black + white
+Dark blue
+Dark teal
+Light blue
+Light green
+EDIT
+OWN COLOUR
+11:40
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 069_set_BUTTONS_p0
+Buttons
+Close
+Main menu
+Navbar menu
+Tab menu
+Tool bar
+Action bar
+Action menu
+Add
+Dot file
+Sort
+View
+Select
+Servers
+Bookmarks
+Breadcrumb
+RESET
+OK
+11:40
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 070_set_MORE_SETTINGS_p0
+More Settings
+Close
+Select by icon
+A tap on the picture of a file marks it
+Animations
+Off = everything changes at once
+Undo
+Main menu > Undo takes back the last move, rename or delete
+Recycle/Trash Bin
+The delete window can send files to the bin. Holding the Delete button does it at once
+Remember delete option
+The bin tick in the delete window stays as you left it
+Back button
+Back goes to the folder you were in before. Off = one folder up
+Open archive
+A tap on a zip shows what is inside
+Show Toast
+The short coloured messages
+Full wake lock
+The screen stays on while the task window is open
+Show tab close button
+Swipe between tabs
+Swiping in first and last tabs
+First tab: opens the side panel. Last tab: makes a new tab
+Tab Loop
+After the last tab comes the first one
+Merge tasks
+Copying from several folders makes one task
+Tap to execute
+A tap on the task button starts the last task here, holding it shows the list
+Startup Lock
+The app asks for the phone's screen lock when it starts
+Split action bar
+Action buttons get their own row
+Bottom bar
+The title is at the bottom of the screen
+11:40
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 071_set_MORE_SETTINGS_p1
+More Settings
+Close
+Open archive
+A tap on a zip shows what is inside
+Show Toast
+The short coloured messages
+Full wake lock
+The screen stays on while the task window is open
+Show tab close button
+Swipe between tabs
+Swiping in first and last tabs
+First tab: opens the side panel. Last tab: makes a new tab
+Tab Loop
+After the last tab comes the first one
+Merge tasks
+Copying from several folders makes one task
+Tap to execute
+A tap on the task button starts the last task here, holding it shows the list
+Startup Lock
+The app asks for the phone's screen lock when it starts
+Split action bar
+Action buttons get their own row
+Bottom bar
+The title is at the bottom of the screen
+Tab bar
+Tool bar
+Breadcrumb
+The path line under the tabs
+MiXplorer-style screen
+Off = the normal look of Material Files
+Text size: 100 %
+Row size: 100 %
+Custom datetime format
+11:40
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 072_set_MORE_SETTINGS_p2
+More Settings
+Close
+Show tab close button
+Swipe between tabs
+Swiping in first and last tabs
+First tab: opens the side panel. Last tab: makes a new tab
+Tab Loop
+After the last tab comes the first one
+Merge tasks
+Copying from several folders makes one task
+Tap to execute
+A tap on the task button starts the last task here, holding it shows the list
+Startup Lock
+The app asks for the phone's screen lock when it starts
+Split action bar
+Action buttons get their own row
+Bottom bar
+The title is at the bottom of the screen
+Tab bar
+Tool bar
+Breadcrumb
+The path line under the tabs
+MiXplorer-style screen
+Off = the normal look of Material Files
+Text size: 100 %
+Row size: 100 %
+Custom datetime format
+Reset
+Export
+All settings to one file
+Import
+11:40
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 073_set_AUTO_TASKS_p0
+Auto tasks
+Close
+Nothing here yet. A task copies or moves a folder at a set time.
+NEW TASK
+OK
+11:40
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 074_set_COMPONENTS_p0
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+»
+TEST69
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+11 minutes ago
+(0)
+Archives
+Archives
+11 minutes ago | 2.52 KiB | 3
+(3)
+Docs
+Docs
+11 minutes ago | 830.5 KiB | 11
+(11)
+Dup1
+Dup1
+11 minutes ago | 10.29 KiB | 2
+(2)
+Dup2
+Dup2
+11 minutes ago | 10.29 KiB | 2
+(2)
+Empty
+Empty
+2 minutes ago | 916.4 KiB | 10
+(1)
+Music
+Music
+11 minutes ago | 585.2 KiB | 4
+(4)
+Nested
+Nested
+11 minutes ago | 5 B | 1
+(1)
+Pictures
+Pictures
+11 minutes ago | 916.4 KiB | 10
+(10)
+Videos
+Videos
+11 minutes ago | 9.26 MiB | 3
+(3)
+big_40MB.bin
+big_40MB.bin
+11 minutes ago
+40 MiB
+sample_app.apk
+sample_app.apk
+11 minutes ago
+3.55 MiB
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69
+10 folders, 2 files
+Menu
+11:40
+Android System notification:
+Phone three bars.
+3G
+Battery charging, 100 percent.
+
+## 075_inside_archive
+Tab menu
+files.7z (open tab)
+files.7z
+Back
+Home
+»
+TEST69
+»
+ARCHIVES
+»
+FILES.7Z
+Breadcrumb
+Docs
+Docs
+Jan 1, 1970, 00:00
+<dir>
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Archives/files.7z
+One folder
+Menu
+11:41
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 076_add_Folder
+11:41
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Folder
+Enter The Name
+New folder
+Permissions
+770
+Clone
+1
+CANCEL
+ADD
+Back
+Switch input method
+
+## 077_add_File
+Tab menu
+Empty (open tab)
+Empty
+Back
+Home
+»
+TEST69
+»
+EMPTY
+Breadcrumb
+New folder
+New folder
+Just now
+(0)
+Pictures
+Pictures
+3 minutes ago | 916.4 KiB | 10
+(10)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Empty
+2 folders
+Menu
+11:41
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 078_add_Shortcut
+Shortcut
+Close
+Enter The Name
+Enter The Path
+Links only work where the storage allows them (not on the shared storage of most phones).
+CANCEL
+ADD
+11:41
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+Back
+Switch input method
+
+## 079_add_Dot_file
+Tab menu
+Internal storage (open tab)
+Internal storage
+Back
+Home
+947.4 MiB / 7.73 GiB  11%
+Breadcrumb
+Android
+Android
+10 minutes ago
+(3)
+Audiobooks
+Audiobooks
+10 minutes ago
+(0)
+DCIM
+DCIM
+10 minutes ago
+(0)
+Documents
+Documents
+10 minutes ago
+(0)
+Download
+Download
+10 minutes ago
+(0)
+Movies
+Movies
+10 minutes ago | 36 B | 2
+(1)
+Music
+Music
+10 minutes ago | 36 B | 2
+(1)
+Notifications
+Notifications
+10 minutes ago
+(0)
+Pictures
+Pictures
+10 minutes ago | 36 B | 2
+(1)
+Podcasts
+Podcasts
+10 minutes ago
+(0)
+Recordings
+Recordings
+10 minutes ago
+(0)
+Ringtones
+Ringtones
+10 minutes ago
+(0)
+Test69
+Test69
+12 minutes ago | 56 MiB | 50
+(14)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage
+14 folders
+Menu
+11:42
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 080_add_Storage
+Add storage
+Close
+Document provider (USB, cloud apps, RSAF)…
+LAN (Samba)
+FTP(S,ES)
+SFTP
+WebDav
+…/Android/data
+…/Android/obb
+Google Drive, Mega, Dropbox and others: set them up in RSAF or their own app, then add them with the first line.
+11:42
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 081_two_tabs
+Tab menu
+Home
+Home
+Close tab
+Internal storage (open tab)
+Internal storage
+Close tab
+Back
+Home
+947.3 MiB / 7.73 GiB  11%
+Breadcrumb
+Alarms
+Alarms
+11 minutes ago
+(0)
+Android
+Android
+11 minutes ago | 0 B | 1
+(3)
+Audiobooks
+Audiobooks
+11 minutes ago
+(0)
+DCIM
+DCIM
+11 minutes ago
+(0)
+Documents
+Documents
+11 minutes ago
+(0)
+Download
+Download
+11 minutes ago
+(0)
+Movies
+Movies
+11 minutes ago | 36 B | 2
+(1)
+Music
+Music
+11 minutes ago | 36 B | 2
+(1)
+Notifications
+Notifications
+11 minutes ago
+(0)
+Pictures
+Pictures
+11 minutes ago | 36 B | 2
+(1)
+Podcasts
+Podcasts
+11 minutes ago
+(0)
+Recordings
+Recordings
+11 minutes ago
+(0)
+Ringtones
+Ringtones
+11 minutes ago
+(0)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage
+14 folders
+Menu
+11:42
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 082_after_swipe
+Tab menu
+Home (open tab)
+Home
+Close tab
+Internal storage
+Internal storage
+Close tab
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Home
+9 folders
+Menu
+11:42
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 083_tab_hold
+Set as default
+Close tab
+Close others
+Close right tabs
+Move to right
+Clone tab
+Jump to
+Set as home
+11:42
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 084_landscape
+Tab menu
+Home (open tab)
+Home
+Close tab
+Internal storage
+Internal storage
+Close tab
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Video
+Alarms
+Alarms
+11 minutes ago
+(0)
+Android
+Android
+11 minutes ago | 0 B | 1
+(3)
+Audiobooks
+Audiobooks
+11 minutes ago
+(0)
+DCIM
+DCIM
+11 minutes ago
+(0)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Menu
+11:42
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
+## 085_portrait_again
+Tab menu
+Home (open tab)
+Home
+Close tab
+Internal storage
+Internal storage
+Close tab
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Menu
+11:42
+Android System notification:
+Phone signal full.
+3G
+Battery charging, 100 percent.
+
