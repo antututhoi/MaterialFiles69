@@ -1,0 +1,135 @@
+## 001_first_run
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1 GiB / 7.7 GiB
+App
+<dir>
+Audio
+<dir>
+Document
+<dir>
+Image
+<dir>
+Recent
+<dir>
+Video
+<dir>
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:27
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 002_home
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1 GiB / 7.7 GiB
+App
+<dir>
+Audio
+<dir>
+Document
+<dir>
+Image
+<dir>
+Recent
+<dir>
+Video
+<dir>
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:27
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 003_after_tap_row1
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1 GiB / 7.7 GiB
+App
+<dir>
+Audio
+<dir>
+Document
+<dir>
+Image
+<dir>
+Recent
+<dir>
+Video
+<dir>
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:27
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 004_after_u2_click
+Attention
+Cancel
+Allow to get the list of all installed apps for the current user.
+DECLINE
+AGREE
+10:27
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+

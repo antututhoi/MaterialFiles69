@@ -1,0 +1,6 @@
+welcome question answered
+first run: AGREE
+shot 001_first_run
+shot 002_home
+shot 003_after_tap_row1
+shot 004_after_u2_click
