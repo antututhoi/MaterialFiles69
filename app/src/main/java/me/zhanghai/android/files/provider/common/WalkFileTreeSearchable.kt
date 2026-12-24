@@ -27,6 +27,8 @@ object WalkFileTreeSearchable {
         val paths = mutableListOf<Path>()
         // 69 mod: filter words (type:, ext:, >10mb, days:7 …)
         val q = me.zhanghai.android.files.mod69.Mod69SearchQuery(query)
+        // 69 mod: the "Search recursively" window (match mode, type, size, date, file content ...)
+        val mix = me.zhanghai.android.files.mix69.MixQuery.parse(query)
         // We cannot use Files.find() or Files.walk() because it cannot ignore exceptions.
         walkFileTreeForSearch(directory, object : FileVisitor<Path> {
             private var lastProgressMillis = System.currentTimeMillis()
@@ -38,6 +40,10 @@ object WalkFileTreeSearchable {
             ): FileVisitResult {
                 visit(directory, attributes)
                 throwIfInterrupted()
+                // 69 mod
+                if (mix != null && (mix.currentOnly || mix.skipFolder(directory))) {
+                    return FileVisitResult.SKIP_SUBTREE
+                }
                 return FileVisitResult.CONTINUE
             }
 
@@ -45,6 +51,10 @@ object WalkFileTreeSearchable {
             override fun visitFile(file: Path, attributes: BasicFileAttributes): FileVisitResult {
                 visit(file, attributes)
                 throwIfInterrupted()
+                // 69 mod: look inside archives too
+                if (mix != null && mix.insideArchive) {
+                    paths.addAll(me.zhanghai.android.files.mix69.MixArchive.find(file, mix))
+                }
                 return FileVisitResult.CONTINUE
             }
 
@@ -78,7 +88,10 @@ object WalkFileTreeSearchable {
                     return
                 }
                 val fileName = path.fileName
-                if (fileName != null && q.matches(
+                if (mix != null) {
+                    // 69 mod
+                    if (mix.matches(path, attributes)) paths.add(path)
+                } else if (fileName != null && q.matches(
                         fileName.toString(),
                         attributes?.isDirectory ?: false,
                         attributes?.size() ?: 0L,
@@ -96,7 +109,7 @@ object WalkFileTreeSearchable {
                     }
                 }
             }
-        })
+        }) { mix != null && (mix.currentOnly || mix.skipFolder(it)) } // 69 mod: folders to leave out
         if (paths.isNotEmpty()) {
             listener(paths)
         }
@@ -105,7 +118,11 @@ object WalkFileTreeSearchable {
     // This method traverses the first level first, before diving into child directories.
     // FileVisitResult returned from visitor may be ignored and always considered CONTINUE.
     @Throws(IOException::class)
-    private fun walkFileTreeForSearch(start: Path, visitor: FileVisitor<in Path>): Path {
+    private fun walkFileTreeForSearch(
+        start: Path,
+        visitor: FileVisitor<in Path>,
+        skip: (Path) -> Boolean = { false }
+    ): Path {
         val attributes = try {
             start.readAttributes(BasicFileAttributes::class.java)
         } catch (ignored: IOException) {
@@ -144,7 +161,7 @@ object WalkFileTreeSearchable {
                         }
                     }
                     visitor.visitFile(path, attributes)
-                    if (attributes.isDirectory) {
+                    if (attributes.isDirectory && !skip(path)) {
                         directories.add(path)
                     }
                 }

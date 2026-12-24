@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 69 mod: MiXplorer-style screen -->
+<resources>
+    <style name="Mix.Dialog" parent="android:Theme.DeviceDefault.Dialog.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">0%</item>
+        <item name="android:windowMinWidthMinor">0%</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <item name="mix_root" type="id" />
+    <item name="mix_top" type="id" />
+    <item name="mix_content" type="id" />
+    <item name="mix_overlay" type="id" />
+    <item name="mix_bottom" type="id" />
+    <item name="mix_hidden" type="id" />
+    <item name="mix_tag" type="id" />
+</resources>

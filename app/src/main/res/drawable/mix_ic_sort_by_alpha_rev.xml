@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 69 mod: Z then A, made from the letters of Google's Material icon "sort_by_alpha" (Apache License 2.0) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:translateX="-11.6">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M15.73,16.14h6.12v1.59h-8.53v-1.29l5.92,-8.56h-5.88v-1.6h8.3v1.26l-5.93,8.6z" />
+    </group>
+    <group android:translateX="10.4">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M6.1,6.27 L1.6,17.73h1.84l0.92,-2.45h5.11l0.92,2.45h1.84L7.74,6.27H6.1zM4.97,13.64l1.94,-5.18 1.94,5.18H4.97z" />
+    </group>
+</vector>

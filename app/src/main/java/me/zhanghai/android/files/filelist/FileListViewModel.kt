@@ -260,7 +260,15 @@ class FileListViewModel : ViewModel() {
             val path = pathLiveData.valueCompat
             val searchState = searchStateLiveData.valueCompat
             val liveData = if (searchState.isSearching) {
-                SearchFileListLiveData(path, searchState.query)
+                // 69 mod: Image / Video / ... categories of the Home page
+                val category = searchState.query.takeIf {
+                    it.startsWith(me.zhanghai.android.files.mix69.MixCategory.PREFIX)
+                }?.removePrefix(me.zhanghai.android.files.mix69.MixCategory.PREFIX)
+                if (category != null) {
+                    me.zhanghai.android.files.mix69.MixCategoryLiveData(category)
+                } else {
+                    SearchFileListLiveData(path, searchState.query)
+                }
             } else {
                 FileListLiveData(path)
             }
@@ -272,6 +280,8 @@ class FileListViewModel : ViewModel() {
             when (val liveData = liveData) {
                 is FileListLiveData -> liveData.loadValue()
                 is SearchFileListLiveData -> liveData.loadValue()
+                // 69 mod
+                is me.zhanghai.android.files.mix69.MixCategoryLiveData -> liveData.loadValue()
             }
         }
 

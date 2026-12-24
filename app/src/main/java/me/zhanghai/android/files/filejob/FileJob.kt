@@ -18,17 +18,23 @@ abstract class FileJob {
 
     fun runOn(service: FileJobService) {
         this.service = service
+        // 69 mod: numbers, speed and the "finished" message
+        var problem: Throwable? = null
+        me.zhanghai.android.files.mix69.MixJobs.begin(this)
         try {
             run()
             // TODO: Toast
         } catch (e: InterruptedIOException) {
             // TODO
             e.printStackTrace()
+            problem = e
         } catch (e: Exception) {
             e.printStackTrace()
             service.showToast(e.toString())
+            problem = e
         } finally {
             service.notificationManager.cancel(id)
+            me.zhanghai.android.files.mix69.MixJobs.end(this, problem)
         }
     }
 

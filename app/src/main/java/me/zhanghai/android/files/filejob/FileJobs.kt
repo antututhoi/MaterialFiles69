@@ -127,9 +127,12 @@ private fun FileJob.postNotification(
     indeterminate: Boolean,
     showCancel: Boolean
 ) {
+    // 69 mod: "#13  Copying 17 folders, 1161 files" / "339 MiB 32%  8.9 MiB/s  name"
+    val mixJob = me.zhanghai.android.files.mix69.MixJobs.of(id)
     val notification = fileJobNotificationTemplate.createBuilder(service).apply {
-        setContentTitle(title)
-        setContentText(text)
+        setContentTitle(if (mixJob != null) "#${mixJob.number}  ${mixJob.title}" else title)
+        setContentText(if (mixJob != null) me.zhanghai.android.files.mix69.MixJobs.line(mixJob) else text)
+        if (mixJob != null) setContentIntent(me.zhanghai.android.files.mix69.MixJobs.openIntent(service))
         setSubText(subText)
         setContentInfo(info)
         setProgress(max, progress, indeterminate)
@@ -309,7 +312,10 @@ private fun FileJob.scanPath(
     @PluralsRes notificationTitleRes: Int
 ) {
     scanInfo.incrementFileCount()
+    // 69 mod: folders and files are counted apart for the messages
+    if (attributes.isDirectory) scanInfo.folderCount++
     scanInfo.addToSize(attributes.size())
+    me.zhanghai.android.files.mix69.MixJobs.scanning(id, scanInfo.folderCount, scanInfo.fileCount, scanInfo.size)
     postScanNotification(scanInfo, notificationTitleRes)
 }
 
@@ -326,6 +332,8 @@ private fun FileJob.postScanNotification(scanInfo: ScanInfo, @PluralsRes titleRe
 private class ScanInfo {
     var fileCount = 0
         private set
+    // 69 mod
+    var folderCount = 0
     var size = 0L
         private set
 
@@ -357,6 +365,11 @@ private fun FileJob.postTransferSizeNotification(
     @StringRes titleOneRes: Int,
     @PluralsRes titleMultipleRes: Int
 ) {
+    // 69 mod
+    me.zhanghai.android.files.mix69.MixJobs.progress(
+        id, transferInfo.fileCount, transferInfo.transferredFileCount, transferInfo.size,
+        transferInfo.transferredSize, currentSource
+    )
     if (!transferInfo.shouldPostNotification()) {
         return
     }
@@ -407,6 +420,11 @@ private fun FileJob.postTransferCountNotification(
     @StringRes titleOneRes: Int,
     @PluralsRes titleMultipleRes: Int
 ) {
+    // 69 mod
+    me.zhanghai.android.files.mix69.MixJobs.progress(
+        id, transferInfo.fileCount, transferInfo.transferredFileCount, transferInfo.size,
+        transferInfo.transferredSize, currentPath
+    )
     if (!transferInfo.shouldPostNotification()) {
         return
     }
@@ -623,12 +641,15 @@ private class ActionAllInfo(
 )
 
 class ArchiveFileJob(
-    private val sources: List<Path>,
+    internal val sources: List<Path>,
     private val archiveFile: Path,
     private val format: Int,
     private val filter: Int,
     private val password: String?
 ) : FileJob() {
+    // 69 mod
+    internal val archive get() = archiveFile
+
     @Throws(IOException::class)
     override fun run() {
         val scanInfo = scan(sources, R.plurals.file_job_archive_scan_notification_title_format)
@@ -744,7 +765,10 @@ private fun FileJob.postArchiveNotification(transferInfo: TransferInfo, currentF
     )
 }
 
-class CopyFileJob(private val sources: List<Path>, private val targetDirectory: Path) : FileJob() {
+class CopyFileJob(internal val sources: List<Path>, private val targetDirectory: Path) : FileJob() {
+    // 69 mod
+    internal val target get() = targetDirectory
+
     @Throws(IOException::class)
     override fun run() {
         val isExtract = sources.all { it.isArchivePath }
@@ -954,7 +978,7 @@ private fun FileJob.create(path: Path, createDirectory: Boolean) {
     } while (retry)
 }
 
-class DeleteFileJob(private val paths: List<Path>) : FileJob() {
+class DeleteFileJob(internal val paths: List<Path>) : FileJob() {
     @Throws(IOException::class)
     override fun run() {
         val scanInfo = scan(paths, R.plurals.file_job_delete_scan_notification_title_format)
@@ -1079,7 +1103,10 @@ private fun FileJob.postDeleteNotification(transferInfo: TransferInfo, currentPa
     )
 }
 
-class MoveFileJob(private val sources: List<Path>, private val targetDirectory: Path) : FileJob() {
+class MoveFileJob(internal val sources: List<Path>, private val targetDirectory: Path) : FileJob() {
+    // 69 mod
+    internal val target get() = targetDirectory
+
     @Throws(IOException::class)
     override fun run() {
         val sourcesToMove = mutableListOf<Path>()
