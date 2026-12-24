@@ -38,6 +38,10 @@ class Phone:
             for n in r.iter("node"):
                 if (n.get("text") or "").strip() in ("Wait", "Close app", "OK"): self.tap(*self.center(n)); break
             return self.tree()
+        if "AGREE" in t and any("proceed" in v.lower() for v in t):   # welcome question, can come late
+            for n in r.iter("node"):
+                if (n.get("text") or "").strip() == "AGREE": self.L("welcome question answered"); self.tap(*self.center(n), wait=2.5); break
+            return self.tree()
         return r
     @staticmethod
     def bounds(e):
@@ -110,6 +114,9 @@ class Phone:
     def first_run(self):
         """opens the app once and answers the welcome questions"""
         self.restart(6)
+        for _ in range(30):   # the first start can take long
+            if self.focus() == self.pkg and len(self.texts(self.tree())) > 8: break
+            time.sleep(1)
         for _ in range(8):
             r = self.tree(); hit = None
             for n in r.iter("node"):
