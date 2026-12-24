@@ -405,7 +405,7 @@ object MixWindows {
             for ((t, m) in listOf("Text" to "text/plain", "Image" to "image/*", "Audio" to "audio/*", "Video" to "video/*", "Archive" to "application/zip", "All" to "*/*")) {
                 row(t) {
                     dismiss()
-                    openWith(context, f, extras, MixViewer.forType(m, f), m.asMimeType())
+                    openWith(context, f, extras, MixViewer.forType(m, f, extras), m.asMimeType())
                 }
             }
             show()

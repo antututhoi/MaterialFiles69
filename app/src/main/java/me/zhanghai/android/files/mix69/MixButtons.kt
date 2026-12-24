@@ -96,11 +96,11 @@ object MixButtons {
         Menu(
             ACTION_MENU, "Action menu",
             listOf(
-                Def("send_to", "Send to…"), Def("open", "Open"), Def("open_with", "Open with…"), Def("archive", "Archive…"), Def("extract", "Extract…"),
+                Def("send_to", "Send to…"), Def("open", "Open"), Def("open_with", "Open with…"), Def("archive", "Archive…"), Def("extract", "Extract…"), Def("convert", "Convert…"),
                 Def("install", "Install"), Def("uninstall", "Uninstall"), Def("restore", "Restore"), Def("add_to", "Add to…"), Def("pin", "Pin to top"), Def("hide", "Hide"),
                 Def("set_as", "Set as…"), Def("new_tab", "Open in new tab"), Def("checksum", "Checksum"), Def("metadata", "Metadata"), Def("edit", "Edit"),
                 Def("location", "Go to location"), Def("execute", "Execute"), Def("copy_to", "Copy to…"), Def("move_to", "Move to…"),
-                Def("move_up", "Move contents up"), Def("terminal", "Open in terminal"), Def("copy_path", "Copy path"), Def("copy_name", "Copy name"),
+                Def("share_link", "Share local link"), Def("move_up", "Move contents up"), Def("terminal", "Open in terminal"), Def("copy_path", "Copy path"), Def("copy_name", "Copy name"),
             ),
         ),
         Menu(

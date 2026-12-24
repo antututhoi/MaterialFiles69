@@ -30,6 +30,18 @@ object Mod69Lock {
     }
 
     fun onUnlocked() { unlocked = true }
+
+    /** Main menu > Lock: hide everything now and ask for the phone's screen lock. */
+    fun lockNow(activity: Activity) {
+        val km = activity.getSystemService(Context.KEYGUARD_SERVICE) as KeyguardManager
+        if (!km.isDeviceSecure) {
+            android.widget.Toast.makeText(activity, "Set a screen lock on the phone first", android.widget.Toast.LENGTH_LONG).show()
+            return
+        }
+        unlocked = false
+        activity.findViewById<View>(android.R.id.content)?.visibility = View.INVISIBLE
+        activity.startActivity(Intent(activity, Mod69LockActivity::class.java))
+    }
 }
 
 /** Shows the system "confirm your screen lock" screen; closes the whole app when it is cancelled. */

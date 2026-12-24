@@ -58,6 +58,13 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
     /** the folder we just came back from */
     var cameFrom: Path? = null
 
+    /** "Load thumbnails while scrolling" is off and the list is flying past */
+    var pauseThumbs = false
+
+    fun refreshVisible(from: Int, to: Int) {
+        if (from in 0..to) notifyItemRangeChanged(from, to - from + 1)
+    }
+
     /** where the files are: decides about ".nothumbnail" */
     private var noThumbs = false
 
@@ -280,7 +287,7 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
             MixMode.WRAPPED -> row.detail.text = "$date | $size"
             else -> {}
         }
-        if (!MixPrefs.showThumbs || noThumbs || mode == MixMode.MINIMAL || !f.supportsThumbnail) return
+        if (!MixPrefs.showThumbs || noThumbs || pauseThumbs || mode == MixMode.MINIMAL || !f.supportsThumbnail) return
         val video = f.mimeType.isVideo
         val apk = f.mimeType.isApk
         row.thumb.visibility = View.VISIBLE

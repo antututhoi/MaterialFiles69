@@ -10,7 +10,10 @@ import me.zhanghai.android.files.app.application
 import me.zhanghai.android.files.file.FileItem
 import me.zhanghai.android.files.filelist.extension
 import me.zhanghai.android.files.filelist.name
+import me.zhanghai.android.files.filelist.toUserFriendlyString
 import me.zhanghai.android.files.navigation.NavigationRootMapLiveData
+import me.zhanghai.android.files.provider.archive.archiveFile
+import me.zhanghai.android.files.provider.archive.isArchivePath
 import me.zhanghai.android.files.provider.linux.isLinuxPath
 import me.zhanghai.android.files.util.valueCompat
 import org.json.JSONObject
@@ -57,6 +60,17 @@ object MixPlace {
 
     fun parent(place: String): String? = path(place)?.parent?.let { of(it) }
 
+    /** "Internal storage/Android/media" */
+    fun long(path: Path): String {
+        if (path.isArchivePath) {
+            val inside = path.toString().trim('/')
+            return long(path.archiveFile) + if (inside.isEmpty()) "" else "/$inside"
+        }
+        val root = MixStorage.rootOf(path) ?: return path.toUserFriendlyString()
+        val rest = path.toString().removePrefix(root.first.toString()).trim('/')
+        return if (rest.isEmpty()) root.second else root.second + "/" + rest
+    }
+
     fun title(place: String): String {
         if (isHome(place)) return "Home"
         category(place)?.let { return MixCategory.title(it) }
@@ -74,7 +88,7 @@ object MixStorage {
         var p: Path? = path
         while (p != null) {
             map[p]?.let { return p!! to it.getName(application) }
-            p = p.parent
+            p = p.parent ?: if (p.isArchivePath) p.archiveFile.parent else null
         }
         return null
     }
@@ -99,9 +113,10 @@ object MixStorage {
         val list = ArrayList<Path>()
         var p: Path? = path
         while (p != null) {
+            // the top of an archive is the archive file itself
             list.add(0, p)
             if (p == root) break
-            p = p.parent
+            p = p.parent ?: if (p.isArchivePath) p.archiveFile.parent else null
         }
         return list
     }
@@ -203,9 +218,15 @@ object MixStore {
         val folders = MixPrefs.foldersFirst
         val files = MixPrefs.filesFirst && !folders
         val dots = MixPrefs.dotFirst
+        val pins = MixPins.all
         val group = Comparator<FileItem> { a, b ->
             var c = 0
-            if (folders || files) {
+            if (pins.isNotEmpty()) {
+                val x = a.path.toString() in pins
+                val y = b.path.toString() in pins
+                if (x != y) c = if (x) -1 else 1
+            }
+            if (c == 0 && (folders || files)) {
                 val x = a.attributes.isDirectory
                 val y = b.attributes.isDirectory
                 if (x != y) c = if (x == folders) -1 else 1
