@@ -1,0 +1,1634 @@
+## 001_first_run
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1 GiB / 7.7 GiB
+App
+<dir>
+Audio
+<dir>
+Document
+<dir>
+Image
+<dir>
+Recent
+<dir>
+Video
+<dir>
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:33
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 002_FAILED_tasks
+Bookmarks
+Internal storage/Pictures
+One folder
+Menu
+.thumbnails
+Just now
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:33
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 003_FAILED_archive
+10:34
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Bookmarks
+Internal storage
+15 folders
+Menu
+Android
+Just now | 4 KiB | 2
+Audiobooks
+Last minute
+DCIM
+Last minute
+Documents
+Last minute
+Download
+Last minute
+Movies
+Last minute
+Music
+Last minute
+Notifications
+Last minute
+Pictures
+Last minute
+Podcasts
+Last minute
+Recordings
+Last minute
+Ringtones
+Last minute
+Test69
+2 minutes ago | 55.14 MiB | 54
+.mixplorer
+Just now
+Tab menu
+Internal storage
+◁
+Breadcrumb
+⌂    1.08 GIB / 7.73 GIB   14%
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+
+## 004_FAILED_viewers
+10:34
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Bookmarks
+Internal storage
+15 folders
+Menu
+Android
+Last minute | 4 KiB | 2
+Audiobooks
+Last minute
+DCIM
+Last minute
+Documents
+Last minute
+Download
+Last minute
+Movies
+Last minute
+Music
+Last minute
+Notifications
+Last minute
+Pictures
+Last minute
+Podcasts
+Last minute
+Recordings
+Last minute
+Ringtones
+Last minute
+Test69
+3 minutes ago | 55.14 MiB | 54
+.mixplorer
+Just now
+Tab menu
+Internal storage
+◁
+Breadcrumb
+⌂    1.08 GIB / 7.73 GIB   14%
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+
+## 005_FAILED_open_with
+Bookmarks
+Internal storage
+15 folders
+Menu
+Android
+Last minute | 4 KiB | 2
+Audiobooks
+2 minutes ago
+DCIM
+2 minutes ago
+Documents
+2 minutes ago
+Download
+2 minutes ago
+Movies
+2 minutes ago
+Music
+2 minutes ago
+Notifications
+2 minutes ago
+Pictures
+2 minutes ago
+Podcasts
+2 minutes ago
+Recordings
+2 minutes ago
+Ringtones
+2 minutes ago
+Test69
+3 minutes ago | 55.14 MiB | 54
+.mixplorer
+Just now
+Tab menu
+Internal storage
+◁
+Breadcrumb
+⌂    1.08 GIB / 7.73 GIB   15%
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:34
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 006_FAILED_breadcrumb
+Bookmarks
+Internal storage
+15 folders
+Menu
+Android
+Last minute | 4 KiB | 2
+Audiobooks
+2 minutes ago
+DCIM
+2 minutes ago
+Documents
+2 minutes ago
+Download
+2 minutes ago
+Movies
+2 minutes ago
+Music
+2 minutes ago
+Notifications
+2 minutes ago
+Pictures
+2 minutes ago
+Podcasts
+2 minutes ago
+Recordings
+2 minutes ago
+Ringtones
+2 minutes ago
+Test69
+3 minutes ago | 55.14 MiB | 54
+.mixplorer
+Just now
+Tab menu
+Internal storage
+◁
+Breadcrumb
+⌂    1.1 GIB / 7.73 GIB   15%
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:35
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 007_tab_menu
+Add new tab
+Reset tabs
+Save tabs…
+10:35
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 008_tab_new
+Bookmarks
+Internal storage/Pictures
+One folder
+Menu
+.thumbnails
+2 minutes ago
+Tab menu
+Pictures
+Pictures
+◁
+Breadcrumb
+⌂
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:35
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 009_tab_long_press
+Set as default
+Close tab
+Close others
+Close right tabs
+Move to right
+Clone tab
+Set as home
+Properties
+10:35
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 010_tab_swipe
+Bookmarks
+Internal storage/Pictures
+One folder
+Menu
+.thumbnails
+2 minutes ago
+Tab menu
+Pictures
+Pictures
+◁
+Breadcrumb
+⌂
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:35
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 011_search_bar
+Bookmarks
+Internal storage
+15 folders
+Menu
+Alarms
+3 minutes ago
+Android
+2 minutes ago | 4 KiB | 2
+Audiobooks
+3 minutes ago
+DCIM
+3 minutes ago
+Documents
+3 minutes ago
+Download
+3 minutes ago
+Movies
+3 minutes ago
+Music
+3 minutes ago
+Notifications
+3 minutes ago
+Pictures
+3 minutes ago
+Podcasts
+3 minutes ago
+Recordings
+3 minutes ago
+Ringtones
+3 minutes ago
+Tab menu
+Internal storage
+◁
+Breadcrumb
+⌂    1.1 GIB / 7.73 GIB   15%
+•••
+Cancel
+Options
+Type to filter (Contains)
+Search recursively
+Back
+Switch input method
+10:35
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 012_search_filter_typed
+Bookmarks
+Internal storage
+No item
+Menu
+Tab menu
+Internal storage
+◁
+Breadcrumb
+⌂    1.1 GIB / 7.73 GIB   15%
+•••
+Cancel
+Options
+note
+Search recursively
+Back
+Switch input method
+10:35
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 013_search_enter
+Bookmarks
+Internal storage/[note]
+3 files
+Menu
+note.txt
+100 B
+4 minutes ago
+note.txt
+100 B
+4 minutes ago
+note.txt
+100 B
+4 minutes ago
+Tab menu
+[note]
+◁
+Breadcrumb
+⌂
+»  [NOTE] ALL
+•••
+Cancel
+Options
+note
+Search recursively
+Back
+Switch input method
+10:36
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 014_search_recursive_dialog_p0
+Back
+Switch input method
+Search recursively
+Cancel
+Contains
+Type the word
+Options
+GO
+10:36
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 015_search_recursive_dialog_p1
+Back
+Switch input method
+Bookmarks
+Internal storage
+15 folders
+Menu
+Alarms
+3 minutes ago
+Android
+2 minutes ago | 4 KiB | 2
+Audiobooks
+3 minutes ago
+DCIM
+3 minutes ago
+Documents
+3 minutes ago
+Download
+3 minutes ago
+Movies
+3 minutes ago
+Music
+3 minutes ago
+Notifications
+3 minutes ago
+Pictures
+3 minutes ago
+Podcasts
+3 minutes ago
+Recordings
+3 minutes ago
+Ringtones
+3 minutes ago
+Tab menu
+Internal storage
+◁
+Breadcrumb
+⌂    1.1 GIB / 7.73 GIB   15%
+•••
+Cancel
+Options
+Type to filter (Contains)
+Search recursively
+10:36
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 016_search_results
+Back
+Switch input method
+Bookmarks
+Internal storage
+No item
+Menu
+Tab menu
+Internal storage
+◁
+Breadcrumb
+⌂    1.1 GIB / 7.73 GIB   15%
+•••
+Cancel
+Options
+note
+Search recursively
+10:36
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 017_drawer
+10:36
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1.1 GiB / 7.7 GiB
+App
+2.09 GiB | 224
+Audio
+585.21 KiB | 4
+Document
+844 B | 1
+Image
+852.62 KiB | 10
+Recent
+55.13 MiB | 40
+Video
+9.26 MiB | 3
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Bookmarks
+Menu
+Home
+…/user/0/com.mixplorer/home
+Internal storage
+7.73 GiB,  6.63 GiB Free
+/storage/emulated/0
+Root
+834.29 MiB,  48.03 MiB Free
+Download
+/storage/emulated/0/Download
+Audio
+content://mix/audio
+Video
+content://mix/video
+Image
+content://mix/image
+APK
+content://mix/apk
+Archive
+content://mix/archive
+Document
+content://mix/document
+App
+content://mix/app
+All Files
+content://mix/all
+Recent
+content://mix/recent
+Recycle bin
+content://mix/trash
+
+## 018_drawer_item_long_press
+10:36
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1.1 GiB / 7.7 GiB
+App
+2.09 GiB | 224
+Audio
+585.21 KiB | 4
+Document
+844 B | 1
+Image
+852.62 KiB | 10
+Recent
+55.13 MiB | 40
+Video
+9.26 MiB | 3
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+
+## 019_drawer_storage_long_press
+10:36
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Bookmarks
+Root
+19 folders
+Menu
+apex
+Dec 24, 2026
+bin
+<dir>
+Jul 11, 2024
+bugreports
+<dir>
+Jul 11, 2024
+data
+N/A
+etc
+<dir>
+Jul 11, 2024
+mnt
+Dec 24, 2026
+odm
+Jul 11, 2024
+odm_dlkm
+Jul 11, 2024
+oem
+Jul 11, 2024
+proc
+Dec 24, 2026
+product
+Jul 11, 2024
+sdcard
+<dir>
+Jul 11, 2024
+second_stage_resources
+Jul 11, 2024
+storage
+Dec 24, 2026
+sys
+Dec 24, 2026
+system
+Jul 11, 2024
+Tab menu
+Home
+Root
+◁
+Breadcrumb
+#
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+
+## 020_drawer_menu
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1.1 GiB / 7.7 GiB
+App
+2.09 GiB | 224
+Audio
+585.21 KiB | 4
+Document
+844 B | 1
+Image
+852.62 KiB | 10
+Recent
+55.13 MiB | 40
+Video
+9.26 MiB | 3
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:36
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 021_home
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1.1 GiB / 7.7 GiB
+App
+2.09 GiB | 224
+Audio
+585.21 KiB | 4
+Document
+844 B | 1
+Image
+852.62 KiB | 10
+Recent
+55.13 MiB | 40
+Video
+9.26 MiB | 3
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:37
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 022_home_item_long_press
+OK
+1
+852.62 KiB
+Delete
+Copy
+Move
+Rename
+Properties
+Menu
+Internal storage
+1.1 GiB / 7.7 GiB
+App
+2.09 GiB | 224
+Audio
+585.21 KiB | 4
+Document
+844 B | 1
+Image
+852.62 KiB | 10
+Recent
+55.13 MiB | 40
+Video
+9.26 MiB | 3
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:37
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 023_home_item_menu
+Share
+Send to…
+Open
+Archive
+Encrypt
+Decrypt
+Add to…
+Pin
+Hide
+Open in new tab
+Execute
+Copy to…
+Move to…
+Share local link
+Open in terminal
+Set app icon
+Mail to…
+Copy path
+10:37
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 024_cat_Image
+Bookmarks
+Image
+3 files
+Menu
+Dup1
+Dup2
+Pictures
+Tab menu
+Image
+Breadcrumb
+ALL
+•  JPEG
+•  JPG
+•  PNG
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:37
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 025_cat_Video
+Bookmarks
+Video
+3 files
+Menu
+Tab menu
+Video
+Breadcrumb
+ALL
+•  AVI
+•  MKV
+•  MOV
+•  MP4
+•  MPG
+•  WEBM
+•  WMV
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:37
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 026_cat_Audio
+10:37
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Bookmarks
+Audio
+4 files
+Menu
+03 - Song 3.mp3
+242.75 KiB
+6 minutes ago
+tone.ogg
+21.05 KiB
+6 minutes ago
+02 - Song 2.mp3
+188.05 KiB
+6 minutes ago
+01 - Song 1.mp3
+133.36 KiB
+6 minutes ago
+Tab menu
+Audio
+Breadcrumb
+ALL
+•  FLAC
+•  M4A
+•  MP3
+•  OGG
+•  WAV
+•  WMA
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+
+## 027_cat_Document
+Bookmarks
+Document
+One file
+Menu
+Tab menu
+Document
+Breadcrumb
+ALL
+•  CBR
+•  CBZ
+•  DOCX
+•  EPUB
+•  ODT
+•  PDF
+•  PPTX
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:37
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 028_cat_Recent
+Bookmarks
+Recent
+40 files
+Menu
+03 - Song 3.mp3
+242.75 KiB
+Dec 24, 2026
+big_40MB.bin
+40 MiB
+Dec 24, 2026
+code.kt
+116 B
+Dec 24, 2026
+copy_a.jpg
+10.19 KiB
+Dec 24, 2026
+copy_b.jpg
+10.19 KiB
+Dec 24, 2026
+deep.txt
+5 B
+Dec 24, 2026
+document.pdf
+844 B
+Dec 24, 2026
+files.7z
+522 B
+Dec 24, 2026
+files.tar.gz
+294 B
+Dec 24, 2026
+files.zip
+1.73 KiB
+Dec 24, 2026
+font.ttf
+741.91 KiB
+Dec 24, 2026
+inside.txt
+2 B
+Dec 24, 2026
+long_text.txt
+74.66 KiB
+Dec 24, 2026
+note.txt
+100 B
+Dec 24, 2026
+note.txt
+100 B
+Dec 24, 2026
+Tab menu
+Recent
+Breadcrumb
+ALL
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+10:37
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 029_tools
+Tools
+Cancel
+Duplicates
+…/Android/data/
+10:38
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 030_duplicates_p0
+Duplicates
+Cancel
+Internal storage/…
+15 folders
+All Files
+SHA-1
+100
+KiB
+10
+GiB
+Regex
+Same extension
+Ignore .nosearch files
+CANCEL
+GO
+10:38
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 031_duplicates_p1
+Duplicates
+Cancel
+Internal storage/…
+15 folders
+All Files
+SHA-1
+100
+KiB
+10
+GiB
+Regex
+Same extension
+Ignore .nosearch files
+CANCEL
+GO
+10:38
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 032_skins_p0
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Skins
+Cancel
+Default
+THEME
+Edit
+ADD
+
+## 033_skins_p1
+Exit
+Settings
+SKINS
+Default
+LANGUAGES
+English
+ADD-ONS
+Tap to see options
+BUTTONS
+Tap to see options
+MORE SETTINGS
+Tap to see options
+AUTO TASKS
+Tap to see options
+COMPONENTS
+Tap to see options
+ABOUT
+Version: 6.71.15 B26090422 x64
+Author: Hootan Parsa
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 034_skins_p2
+Exit
+Settings
+SKINS
+Default
+LANGUAGES
+English
+ADD-ONS
+Tap to see options
+BUTTONS
+Tap to see options
+MORE SETTINGS
+Tap to see options
+AUTO TASKS
+Tap to see options
+COMPONENTS
+Tap to see options
+ABOUT
+Version: 6.71.15 B26090422 x64
+Author: Hootan Parsa
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 035_skin_long_press
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Skins
+Cancel
+Default
+THEME
+Edit
+ADD
+
+## 036_skin_editor_p0
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Options
+Cancel
+Edit
+Export
+
+## 037_skin_editor_p1
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Skins
+Cancel
+Default
+THEME
+Edit
+ADD
+
+## 038_skin_editor_p2
+Exit
+Settings
+SKINS
+Default
+LANGUAGES
+English
+ADD-ONS
+Tap to see options
+BUTTONS
+Tap to see options
+MORE SETTINGS
+Tap to see options
+AUTO TASKS
+Tap to see options
+COMPONENTS
+Tap to see options
+ABOUT
+Version: 6.71.15 B26090422 x64
+Author: Hootan Parsa
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 039_skin_editor_p3
+Exit
+Settings
+SKINS
+Default
+LANGUAGES
+English
+ADD-ONS
+Tap to see options
+BUTTONS
+Tap to see options
+MORE SETTINGS
+Tap to see options
+AUTO TASKS
+Tap to see options
+COMPONENTS
+Tap to see options
+ABOUT
+Version: 6.71.15 B26090422 x64
+Author: Hootan Parsa
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 040_more_settings_p0
+More Settings
+Cancel
+Unchecked
+Updates
+Check for updates on launch.
+Unchecked
+Allow Root
+Uncheck to prevent root commands on rooted devices.
+Checked
+Auto Remount
+Automatically remount read-only folder as writable.
+Checked
+Shizuku
+Enable Shizuku.
+Checked
+Swiping in first and last tabs
+Swipe left to create new tab and right to open drawer.
+Unchecked
+Tab Loop
+Swipe to endless scrolling pages.
+Checked
+Update media store
+Send an update command to media-store after each operation.
+Unchecked
+Merge tasks
+Enable merging multiple tasks with the same type.
+Unchecked
+Tap to execute
+Tap on task button to execute last task and long press to show all tasks.
+Unchecked
+Startup Lock
+Ask for a password at startup.
+Unchecked
+Split action bar
+Show action buttons in a separate bar in portrait.
+Unchecked
+Bottom bar
+Show top bar at the bottom.
+Checked
+Tab bar
+Show a separate tab bar.
+Checked
+Tool bar
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 041_more_settings_p1
+More Settings
+Cancel
+Unchecked
+Startup Lock
+Ask for a password at startup.
+Unchecked
+Split action bar
+Show action buttons in a separate bar in portrait.
+Unchecked
+Bottom bar
+Show top bar at the bottom.
+Checked
+Tab bar
+Show a separate tab bar.
+Checked
+Tool bar
+Show a separate tool bar.
+Checked
+Breadcrumb
+Show breadcrumb bar.
+Unchecked
+Enable OTG
+Custom driver for USB OTG.
+Checked
+Select by icon
+Select files by tapping the icon in list views.
+Checked
+Last modified time
+Preserve the last modified time of copied files when possible.
+Unchecked
+Animations
+Uncheck to disable animations.
+Checked
+Undo
+Allows you to undo operations such as move, rename, and recycle.
+Checked
+Recycle/Trash Bin
+Adds an option to send files to the recycle bin. Long-pressing Delete also moves files to the recycle bin if supported.
+Unchecked
+Remember delete option
+Remember the last selected option in the Delete dialog if there are multiple options.
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 042_more_settings_p2
+More Settings
+Cancel
+Checked
+Select by icon
+Select files by tapping the icon in list views.
+Checked
+Last modified time
+Preserve the last modified time of copied files when possible.
+Unchecked
+Animations
+Uncheck to disable animations.
+Checked
+Undo
+Allows you to undo operations such as move, rename, and recycle.
+Checked
+Recycle/Trash Bin
+Adds an option to send files to the recycle bin. Long-pressing Delete also moves files to the recycle bin if supported.
+Unchecked
+Remember delete option
+Remember the last selected option in the Delete dialog if there are multiple options.
+Checked
+Fixed encryption key
+The saved encrypted data in the exported settings can be decrypted in different devices or ROMs.
+Unchecked
+Play music in the background
+Play music without opening the player.
+Checked
+Back button
+Press the back button to jump to the previously visited folder.
+Checked
+Open archive
+Enable opening an archive when tapped.
+Checked
+Show Toast
+Enable or disable toast notifications.
+Checked
+Full wake lock
+Keep the screen on until tasks complete.
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 043_more_settings_p3
+More Settings
+Cancel
+Checked
+Adds an option to send files to the recycle bin. Long-pressing Delete also moves files to the recycle bin if supported.
+Unchecked
+Remember delete option
+Remember the last selected option in the Delete dialog if there are multiple options.
+Checked
+Fixed encryption key
+The saved encrypted data in the exported settings can be decrypted in different devices or ROMs.
+Unchecked
+Play music in the background
+Play music without opening the player.
+Checked
+Back button
+Press the back button to jump to the previously visited folder.
+Checked
+Open archive
+Enable opening an archive when tapped.
+Checked
+Show Toast
+Enable or disable toast notifications.
+Checked
+Full wake lock
+Keep the screen on until tasks complete.
+Checked
+Show tab close button
+Check to show the close button on each tab in the tab bar.
+Unchecked
+Logging
+Enable logging.
+Custom datetime format
+Reset
+Export
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 044_more_settings_p4
+More Settings
+Cancel
+Checked
+Adds an option to send files to the recycle bin. Long-pressing Delete also moves files to the recycle bin if supported.
+Unchecked
+Remember delete option
+Remember the last selected option in the Delete dialog if there are multiple options.
+Checked
+Fixed encryption key
+The saved encrypted data in the exported settings can be decrypted in different devices or ROMs.
+Unchecked
+Play music in the background
+Play music without opening the player.
+Checked
+Back button
+Press the back button to jump to the previously visited folder.
+Checked
+Open archive
+Enable opening an archive when tapped.
+Checked
+Show Toast
+Enable or disable toast notifications.
+Checked
+Full wake lock
+Keep the screen on until tasks complete.
+Checked
+Show tab close button
+Check to show the close button on each tab in the tab bar.
+Unchecked
+Logging
+Enable logging.
+Custom datetime format
+Reset
+Export
+10:38
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 045_add_ons
+Add-ons
+Cancel
+ADD
+10:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 046_landscape_dual
+Bookmarks
+Internal storage/Pictures
+One folder
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Menu
+.thumbnails
+(2)
+6 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  PICTURES
+•••
+10:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 047_bars_ticked
+More Settings
+Cancel
+Unchecked
+Updates
+Check for updates on launch.
+Unchecked
+Allow Root
+Uncheck to prevent root commands on rooted devices.
+Checked
+Auto Remount
+Automatically remount read-only folder as writable.
+Checked
+Shizuku
+Enable Shizuku.
+Checked
+Swiping in first and last tabs
+Swipe left to create new tab and right to open drawer.
+Unchecked
+Tab Loop
+Swipe to endless scrolling pages.
+Checked
+Update media store
+Send an update command to media-store after each operation.
+Unchecked
+Merge tasks
+Enable merging multiple tasks with the same type.
+Unchecked
+Tap to execute
+Tap on task button to execute last task and long press to show all tasks.
+Unchecked
+Startup Lock
+Ask for a password at startup.
+Checked
+Split action bar
+Show action buttons in a separate bar in portrait.
+Checked
+Bottom bar
+Show top bar at the bottom.
+Checked
+Tab bar
+Show a separate tab bar.
+Checked
+Tool bar
+10:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 048_bottom_bars
+.thumbnails
+6 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Bookmarks
+Internal storage/Pictures
+One folder
+Menu
+10:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 049_FAILED_bottom_bars
+.thumbnails
+6 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Bookmarks
+Internal storage/Pictures
+One folder
+Menu
+10:39
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+

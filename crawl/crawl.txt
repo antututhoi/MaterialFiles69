@@ -1,0 +1,81 @@
+welcome question answered
+welcome question answered
+shot 001_first_run
+== step tasks (14s)
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 002_FAILED_tasks
+== step archive (40s)
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 003_FAILED_archive
+== step viewers (64s)
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 004_FAILED_viewers
+== step open with (88s)
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 005_FAILED_open_with
+== step breadcrumb (111s)
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 006_FAILED_breadcrumb
+== step tabs (135s)
+shot 007_tab_menu
+shot 008_tab_new
+shot 009_tab_long_press
+shot 010_tab_swipe
+== step search (156s)
+shot 011_search_bar
+shot 012_search_filter_typed
+[((71, 193), 'Bookmarks'), ((1018, 193), 'Menu'), ((71, 306), 'Tab menu'), ((323, 306), 'Internal storage'), ((71, 398), 'Back'), ((365, 398), '⌂    1.1 GIB / 7.73 GIB   15%'), ((1028, 398), 'Menu'), ((61, 2145), 'Cancel'), ((178, 2145), 'Options'), ((595, 2145), 'note'), ((1018, 2145), 'Search recursively'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 013_search_enter
+right buttons [((967, 2337), 'Switch input method'), ((1018, 2145), 'Search recursively')]
+shot 014_search_recursive_dialog_p0
+shot 015_search_recursive_dialog_p1
+   (not on screen: Go )
+shot 016_search_results
+['Back', 'Switch input method', 'Bookmarks', 'Internal storage', 'No item', 'Menu', 'Tab menu', 'Internal storage', '◁', 'Breadcrumb', '⌂    1.1 GIB / 7.73 GIB   15%', '•••', 'Cancel', 'Options', 'note', 'Search recursively', '10:36', 'Android System notification:', 'Wifi signal full.', 'Phone signal full.', 'Battery charging, 100 percent.']
+== step drawer (201s)
+shot 017_drawer
+shot 018_drawer_item_long_press
+welcome question answered
+shot 019_drawer_storage_long_press
+[((71, 193), 'Bookmarks'), ((1018, 193), 'Menu'), ((303, 620), 'Internal storage\n1.1 GiB / 7.7 GiB'), ((303, 869), 'App\n2.09 GiB | 224'), ((776, 869), 'Audio\n585.21 KiB | 4'), ((303, 1013), 'Document\n844 B | 1'), ((776, 1013), 'Image\n852.62 KiB | 10'), ((303, 1157), 'Recent\n55.13 MiB | 40'), ((776, 1157), 'Video\n9.26 MiB | 3'), ((303, 1406), 'Data\u202f\n<dir>'), ((776, 1406), 'Download\n<dir>'), ((71, 306), 'Tab menu')]
+shot 020_drawer_menu
+== step home (227s)
+shot 021_home
+shot 022_home_item_long_press
+shot 023_home_item_menu
+shot 024_cat_Image
+shot 025_cat_Video
+shot 026_cat_Audio
+shot 027_cat_Document
+shot 028_cat_Recent
+== step tools (280s)
+shot 029_tools
+shot 030_duplicates_p0
+shot 031_duplicates_p1
+['Duplicates', 'Cancel', 'Internal storage/…\n15 folders', 'All Files', 'SHA-1', '100', 'KiB', '10', 'GiB', 'Regex', 'Same extension', 'Ignore .nosearch files', 'CANCEL', 'GO', '10:38', 'Android System notification:', 'Wifi signal full.', 'Phone three bars.', 'Battery charging, 100 percent.']
+[((900, 736), 'Cancel'), ((351, 997), 'All Files'), ((726, 997), 'SHA-1'), ((294, 1111), 'Larger than:'), ((515, 1126), 'KiB'), ((294, 1256), 'Smaller than:'), ((515, 1271), 'GiB'), ((539, 1401), 'Regex'), ((545, 1531), 'Same extension'), ((545, 1620), 'Ignore .nosearch files'), ((658, 1731), 'CANCEL'), ((863, 1731), 'GO')]
+== step skins (299s)
+shot 032_skins_p0
+shot 033_skins_p1
+shot 034_skins_p2
+[((71, 193), 'Exit'), ((540, 334), 'SKINS\nDefault'), ((540, 486), 'LANGUAGES\nEnglish'), ((540, 638), 'ADD-ONS\nTap to see options'), ((540, 790), 'BUTTONS\nTap to see options'), ((540, 942), 'MORE SETTINGS\nTap to see options'), ((540, 1094), 'AUTO TASKS\nTap to see options'), ((540, 1246), 'COMPONENTS\nTap to see options'), ((540, 1419), 'ABOUT\nVersion: 6.71.15 B26090422 x64\nAuthor: Hootan Parsa')]
+shot 035_skin_long_press
+shot 036_skin_editor_p0
+shot 037_skin_editor_p1
+shot 038_skin_editor_p2
+shot 039_skin_editor_p3
+== step more settings (324s)
+shot 040_more_settings_p0
+shot 041_more_settings_p1
+shot 042_more_settings_p2
+shot 043_more_settings_p3
+shot 044_more_settings_p4
+shot 045_add_ons
+== step landscape (354s)
+shot 046_landscape_dual
+== step bottom bars (371s)
+shot 047_bars_ticked
+shot 048_bottom_bars
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 049_FAILED_bottom_bars
+done 49 screenshots
