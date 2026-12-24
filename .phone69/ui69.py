@@ -38,7 +38,7 @@ class Phone:
             for n in r.iter("node"):
                 if (n.get("text") or "").strip() in ("Wait", "Close app", "OK"): self.tap(*self.center(n)); break
             return self.tree()
-        if "AGREE" in t and any("proceed" in v.lower() for v in t):   # welcome question, can come late
+        if "AGREE" in t:   # welcome questions, can come late
             for n in r.iter("node"):
                 if (n.get("text") or "").strip() == "AGREE": self.L("welcome question answered"); self.tap(*self.center(n), wait=2.5); break
             return self.tree()
