@@ -1,0 +1,69 @@
+welcome question answered
+welcome question answered
+shot 001_first_run
+== step views (15s)
+shot 002_test_detailed_default
+shot 003_view_root_Compact
+shot 004_view_root_Columned
+shot 005_view_root_Detailed
+shot 006_view_root_Wrapped
+shot 007_view_root_Minimal
+shot 008_view_root_Grid
+shot 009_view_root_Gallery
+== step views pictures (77s)
+shot 010_pics_default
+shot 011_view_pics_Compact
+shot 012_view_pics_Columned
+shot 013_view_pics_Detailed
+shot 014_view_pics_Wrapped
+shot 015_view_pics_Minimal
+shot 016_view_pics_Grid
+shot 017_view_pics_Gallery
+== step other folders (135s)
+shot 018_folder_Videos
+shot 019_folder_Music
+shot 020_folder_Docs
+shot 021_folder_Empty
+== step view options (218s)
+shot 022_view_popup
+shot 023_view_options_p0
+shot 024_view_options_p1
+shot 025_view_options_p2
+shot 026_thumbnail_quality
+== step sort (251s)
+shot 027_sort_popup
+shot 028_sort_options
+shot 029_sort_sections_ticked
+shot 030_docs_sections
+shot 031_docs_sections_date
+shot 032_docs_sections_type
+shot 033_docs_sections_size
+== step action menus (291s)
+shot 034_sel_folder
+shot 035_actionmenu_folder_p0
+shot 036_actionmenu_folder_p1
+shot 037_actionmenu_folder_p2
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 038_FAILED_action_menus
+== step select menu (353s)
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 039_FAILED_select_menu
+== step action sub menus (388s)
+== step properties (411s)
+welcome question answered
+shot 040_props_folder_p0
+shot 041_props_folder_p1
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 042_FAILED_properties
+== step rename (475s)
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 043_FAILED_rename
+== step delete (509s)
+shot 044_delete_one
+shot 045_delete_many
+== step copy (558s)
+shot 046_copy_added
+after copy texts: ['Bookmarks', 'Internal storage/Test69/Pictures', '10 files', 'Task list', 'Menu', 'Tab menu', 'Pictures', '◁', 'Breadcrumb', '⌂', '»  TEST69', '»  PICTURES', '•••', 'Search', 'View', 'Add', 'Refresh', 'Sort', 'Select all', '11:35', 'Android System notification:', 'Wifi signal full.', 'Phone signal full.', 'Battery charging, 100 percent.']
+shot 047_copy_go_up
+task button: None
+done 47 screenshots
