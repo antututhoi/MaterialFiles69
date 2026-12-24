@@ -1,0 +1,76 @@
+shot 001_first_run
+== step many (9s)
+shot 002_many
+shot 003_rename_many_p0
+shot 004_rename_many_p1
+shot 005_props_many
+shot 006_delete_many
+shot 007_deleted
+shot 008_undo
+== step open (93s)
+shot 009_open_landscape_01.jpg
+shot 010_open_clip_landscape.mp4
+shot 011_open_note.txt
+shot 012_open_page.html
+shot 013_open_sample.db
+shot 014_open_font.ttf
+shot 015_open_document.pdf
+shot 016_open_02_-_Song_2.mp3
+shot 017_open_apk
+   (not on screen: Manifest )
+shot 018_apk_manifest
+   (not on screen: Certificate )
+shot 019_apk_cert
+== step viewers (294s)
+shot 020_openwith_readme.md
+shot 021_viewer_readme.md
+shot 022_openwith_note.txt
+shot 023_viewer_note.txt
+shot 024_openwith_sample.db
+shot 025_viewer_sample.db
+shot 026_viewer_music
+shot 027_checksum
+shot 028_picker
+== step conflict (434s)
+shot 029_conflict
+   (not on screen: Remember )
+   (not on screen: Keep both )
+shot 030_kept_both
+== step big (474s)
+shot 031_file_operation
+shot 032_file_operation_more
+shot 033_notifications
+== step arch (511s)
+shot 034_archive_made
+shot 035_extract_window
+shot 036_extracted
+shot 037_inside_7z
+== step dup (570s)
+shot 038_duplicates
+shot 039_dup_mark
+shot 040_dup_marked
+== step skin (600s)
+shot 041_settings_light
+shot 042_light_home
+shot 043_light_list
+shot 044_light_grid
+shot 045_light_side
+shot 046_light_menu
+shot 047_skin_edit
+== step pick (659s)
+shot 048_pick_image
+shot 049_pick_folder
+shot 050_pick_save
+== step server (669s)
+shot 051_http_window
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 1947
+
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Test69</title><style>body{margin:0;background:#000;color:#aaa;font:15px system-ui}h1{font-size:17px;color:#25ff57;padding:12px 16px;margin:0}.r{display:flex;justify-content:space-between;gap:16px;padding:11px 16px;color:#ccc;text-decoration:none;border-top:1px solid #161616;word-break:break-word}.r:hover{background:#0d6622;color:#fff}i{color:#666;font-style:normal;white-space:nowrap}.u{display:inline-block;margin:8px 16px 14px;padding:9px 16px;background:#083913;color:#ccc}input{display:none}#m{padding:0 16
+shot 052_servers_on
+== step two (697s)
+shot 053_two_panels
+== step normal (719s)
+shot 054_normal_look
+done 54 screenshots
