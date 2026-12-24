@@ -6,7 +6,7 @@ grep -v '^#' .phone69/apps.txt | while IFS='|' read -r name kind src; do
   name=$(echo "$name" | xargs); src=$(echo "$src" | xargs); [ -z "$name" ] && continue
   if [ -n "${APP_ONLY:-}" ] && [ "$name" != "$APP_ONLY" ]; then continue; fi
   if [ "$src" = "self" ]; then
-    id=$(gh run list -R "$GITHUB_REPOSITORY" --workflow "$BUILD_WORKFLOW" --status success -L 1 --json databaseId -q '.[0].databaseId')
+    id=$(gh run list -R "$GITHUB_REPOSITORY" --workflow "$BUILD_WORKFLOW" --status success ${BUILD_BRANCH:+-b "$BUILD_BRANCH"} -L 1 --json databaseId -q '.[0].databaseId')
     rm -rf dl && gh run download "$id" -R "$GITHUB_REPOSITORY" -D dl && f=$(find dl -name '*.apk' | head -1)
     [ -n "${f:-}" ] && cp "$f" "apks/$name.apk" && echo "$name: build run $id $(basename "$f")" | tee -a out69/apps-found.txt
   elif [ "$src" = "locked" ]; then

@@ -1,0 +1,86 @@
+name: 69 Virtual phone script
+
+# Started by hand (or by Claude). Runs one script from .phone69/ against one app on a virtual Android phone and
+# puts the screenshots + logs on the branch phone69-run-<script>.
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: "App name from .phone69/apps.txt"
+        required: true
+        default: "69-Material Files"
+      script:
+        description: "Script in .phone69 without .py"
+        required: true
+        default: "test_mf"
+      minutes:
+        description: "Time limit for the script"
+        required: false
+        default: "50"
+
+concurrency:
+  group: phone69-run-${{ inputs.script }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  phone:
+    name: ${{ inputs.script }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Allow the virtual phone to run fast (KVM)
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Get the app and make sample files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APP_ONLY: ${{ inputs.app }}
+          SEED: ${{ secrets.KEYSTORE_B64 }}
+          BUILD_WORKFLOW: Build 69-Material Files
+          BUILD_BRANCH: ${{ github.ref_name }}
+        run: |
+          pip install -q --break-system-packages uiautomator2 pillow || pip install -q uiautomator2 pillow
+          bash .phone69/get_apks.sh > /dev/null
+          bash .phone69/samples_tree.sh
+          ls -la apks; du -sh samples/Test69
+
+      - name: Run the script on the virtual phone
+        env:
+          MINUTES: ${{ inputs.minutes }}
+          SCRIPT: ${{ inputs.script }}
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disk-size: 8G
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash .phone69/run_script.sh
+
+      - name: Put small screenshots and logs on the results branch
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          d=out69; mkdir -p "$d/shots"
+          for p in "$d"/crawl/*.png; do
+            [ -f "$p" ] || continue
+            ffmpeg -nostdin -loglevel error -y -i "$p" -vf "scale='if(gt(iw,ih),1000,480)':-1" -q:v 4 "$d/shots/$(basename "$p" .png).jpg" || true
+          done
+          rm -f "$d"/crawl/*.png
+          mkdir -p /tmp/res && rsync -a out69/ /tmp/res/
+          B="phone69-run-${{ inputs.script }}"
+          cd /tmp/res && git init -q && git checkout -q -b "$B"
+          git add -A && git -c user.name=phone69 -c user.email=phone69@users.noreply.github.com commit -qm "virtual phone ${{ inputs.script }} ${{ github.run_number }}"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" "$B"
