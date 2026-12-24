@@ -1,0 +1,47 @@
+shot 001_first_run
+== step undo (8s)
+shot 002_undo
+shot 003_undone
+copy_a.jpg
+note.txt
+
+== step open (40s)
+shot 004_open_sample.db
+shot 005_open_font.ttf
+shot 006_apk_manifest
+shot 007_apk_cert
+== step conflict (105s)
+shot 008_clash_before
+shot 009_conflict
+shot 010_conflict_2
+shot 011_conflict_done
+total 916
+-rw-rw---- 1 u0_a172 media_rw    116 2026-12-24 12:14 code (1).kt
+-rw-rw---- 1 u0_a172 media_rw      6 2026-12-24 12:17 code.kt
+-rw-rw---- 1 u0_a172 media_rw    107 2026-12-23 12:14 data.json
+-rw-rw---- 1 u0_a172 media_rw    844 2026-12-24 12:14 document.pdf
+-rw-rw---- 1 u0_a172 media_rw 759720 2026-12-24 12:14 font.ttf
+-rw-rw---- 1 u0_a172 media_rw  76448 2026-12-24 12:14 long_text.txt
+-rw-rw---- 1 u0_a172 media_rw      6 2026-12-24 12:17 note.txt
+-rw-rw---- 1 u0_a172 media_rw    166 2026-12-24 12:14 page.html
+-rw-rw---- 1 u0_a172 media_rw      6 2026-12-24 12:17 readme.md
+-rw-rw---- 1 u0_a172 media_rw  12288 2026-12-24 12:14 sample.db
+-rw-rw---- 1 u0_a172 media_rw     39 2026-12-24 12:14 script.sh
+-rw-rw---- 1 u0_a172 media_rw    587 2025-06-07 08:09 table.csv
+
+== step arch (145s)
+shot 012_archive_made
+one
+one.zip
+
+== step add (171s)
+shot 013_add_Fil
+shot 014_add_Dot
+== step set (216s)
+shot 015_components
+   (not on screen: LANGUAGES )
+shot 016_languages
+shot 017_menu_marked
+   (not on screen: Permissions.* )
+shot 018_permissions
+done 18 screenshots

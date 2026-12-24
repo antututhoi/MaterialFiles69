@@ -1,0 +1,552 @@
+## 001_first_run
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Home
+Menu
+12:16
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 002_undo
+Undo
+Close
+Bring back 2 items from the recycle bin?
+CANCEL
+UNDO
+12:16
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 003_undone
+Tab menu
+Dup1 (open tab)
+Dup1
+Back
+Home
+»
+TEST69
+»
+DUP1
+Breadcrumb
+copy_a.jpg
+copy_a.jpg
+1280 × 720
+2 minutes ago
+10.19 KiB
+note.txt
+note.txt
+✦ Hello from the virtual phone.
+2 minutes ago
+100 B
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Dup1
+2 files
+Menu
+12:16
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 004_open_sample.db
+id
+body
+1
+Note number 0
+2
+Note number 1
+3
+Note number 2
+4
+Note number 3
+5
+Note number 4
+Back
+sample.db
+notes   1 - 5
+Tables
+SQL
+Before
+Next
+12:17
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 005_open_font.ttf
+34 sp
+The quick brown fox jumps over the lazy dog
+24 sp
+The quick brown fox jumps over the lazy dog
+18 sp
+The quick brown fox jumps over the lazy dog
+14 sp
+The quick brown fox jumps over the lazy dog
+11 sp
+The quick brown fox jumps over the lazy dog
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789 !?&@#%()[]{}<>*+-=/\
+ĂÂĐÊÔƠƯ ăâđêôơư áàảãạ ếềểễệ
+Back
+font.ttf
+Text
+12:17
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 006_apk_manifest
+Manifest
+Close
+<manifest
+    versionCode="5010"
+    versionName="0.5.9"
+    compileSdkVersion="35"
+    compileSdkVersionCodename="15"
+    package="com.github.uiautomator2"
+    platformBuildVersionCode="35"
+    platformBuildVersionName="15">
+  <uses-sdk
+      minSdkVersion="21"
+      targetSdkVersion="35">
+  </uses-sdk>
+  <application
+      label="@string/app_name"
+      debuggable="true"
+      allowBackup="true"
+      extractNativeLibs="true"
+      appComponentFactory="androidx.core.app.CoreComponentFactory">
+    <service
+        label="@string/adb_keyboard_label"
+        name="com.github.uiautomator2.AdbKeyboard"
+        permission="android.permission.BIND_INPUT_METHOD"
+        exported="true">
+      <intent-filter>
+        <action
+            name="android.view.InputMethod">
+        </action>
+      </intent-filter>
+      <meta-data
+          name="android.view.im"
+          resource="@xml/method">
+      </meta-data>
+    </service>
+  </application>
+</manifest>
+COPY
+OK
+12:17
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 007_apk_cert
+Certificate
+Close
+Subject: CN=Xiaocong He,L=Beijing,ST=Beijing,C=CN
+
+Issuer: CN=Xiaocong He,L=Beijing,ST=Beijing,C=CN
+
+From: Jun 4, 2015 08:07
+To: May 28, 2040 08:07
+Algorithm: SHA256withRSA
+Serial: 5fef3524
+
+MD5:
+A8:C6:F8:04:44:39:9D:58:87:EC:AF:11:C9:AB:D0:BE
+
+SHA1:
+56:24:17:9D:57:A0:7F:02:9B:A9:61:65:0B:17:3E:BE:30:44:49:26
+
+SHA256:
+02:0A:54:5C:A2:5D:63:BB:82:3B:93:C6:07:85:F8:CB:52:7B:53:93:FD:7B:EB:90:D9:06:7B:81:19:42:BA:59
+COPY
+OK
+12:17
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 008_clash_before
+12:18
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Tab menu
+Clash (open tab)
+Clash
+Back
+Home
+»
+TEST69
+»
+CLASH
+Breadcrumb
+code.kt
+code.kt
+✦ older
+Just now
+6 B
+note.txt
+note.txt
+✦ older
+Just now
+6 B
+readme.md
+readme.md
+✦ older
+Just now
+6 B
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Clash
+3 files
+Tasks
+Menu
+
+## 009_conflict
+File Exists
+There already
+code.kt
+/storage/emulated/0/Test69/Clash
+6 B  |  Dec 24, 2026 12:17
+New
+code.kt
+/storage/emulated/0/Test69/Docs
+116 B  |  Dec 24, 2026 12:14
+Replace
+The new file takes the place of the old one.
+Skip
+Leave this one out.
+Keep both
+The new one gets a number behind its name.
+New name
+Type another name.
+Remember
+Do the same with all others
+ABORT
+12:18
+Android System notification:
+69-Material Files notification: #1  Copying 11 files
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 010_conflict_2
+File Exists
+There already
+note.txt
+/storage/emulated/0/Test69/Clash
+6 B  |  Dec 24, 2026 12:17
+New
+note.txt
+/storage/emulated/0/Test69/Docs
+100 B  |  Dec 24, 2026 12:14
+Replace
+The new file takes the place of the old one.
+Skip
+Leave this one out.
+Keep both
+The new one gets a number behind its name.
+New name
+Type another name.
+Remember
+Do the same with all others
+ABORT
+12:18
+Android System notification:
+69-Material Files notification: #1  Copying 11 files
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 011_conflict_done
+12:18
+69-Material Files notification: Operation complete
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Tab menu
+Clash (open tab)
+Clash
+Back
+Home
+»
+TEST69
+»
+CLASH
+Breadcrumb
+code.kt
+code.kt
+✦ older
+Just now
+6 B
+code (1).kt
+code (1).kt
+✦ package demo
+4 minutes ago
+116 B
+data.json
+data.json
+✦ "name": "sample",
+Wednesday, 12:14
+107 B
+document.pdf
+document.pdf
+4 minutes ago
+844 B
+font.ttf
+font.ttf
+4 minutes ago
+741.9 KiB
+long_text.txt
+long_text.txt
+✦ 0001  The quick brown fox jumps over the lazy dog.
+4 minutes ago
+74.66 KiB
+note.txt
+note.txt
+✦ older
+Just now
+6 B
+page.html
+page.html
+✦ <html><head><title>Sample page</title></head><body><h1>Heading</h1><p>Hello <b>bold</b> <a
+4 minutes ago
+166 B
+readme.md
+readme.md
+✦ older
+Just now
+6 B
+sample.db
+sample.db
+4 minutes ago
+12 KiB
+script.sh
+script.sh
+✦ #!/system/bin/sh
+4 minutes ago
+39 B
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Clash
+12 files
+Menu
+
+## 012_archive_made
+Tab menu
+Nested (open tab)
+Nested
+Back
+Home
+»
+TEST69
+»
+NESTED
+Breadcrumb
+one
+one
+4 minutes ago | 5 B | 1
+(1)
+one.zip
+one.zip
+Just now
+637 B
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Internal storage/Test69/Nested
+One folder, one file
+Menu
+12:18
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 013_add_Fil
+File
+Enter The Name
+New file.txt
+Text
+Clone
+1
+CANCEL
+ADD
+12:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Back
+Switch input method
+
+## 014_add_Dot
+Dot file
+Close
+.nomedia
+Pictures and music in here stay out of the gallery
+.nosearch
+Searches skip this folder
+.nothumbnail
+No small pictures in here
+.nopreview
+This folder's icon shows no picture
+12:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 015_components
+Components
+Close
+What this app may open by itself. The rest goes to your other apps.
+Image Viewer
+Text Editor
+HTML / Markdown Viewer
+SQLite Viewer
+Font Viewer
+Hex Viewer
+Music Player
+OK
+12:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 016_languages
+Components
+Close
+What this app may open by itself. The rest goes to your other apps.
+Image Viewer
+Text Editor
+HTML / Markdown Viewer
+SQLite Viewer
+Font Viewer
+Hex Viewer
+Music Player
+OK
+12:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 017_menu_marked
+12:20
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Send to…
+Open
+Open with…
+Archive…
+Add to…
+Pin to top
+Hide
+Checksum
+Edit
+Copy to…
+Move to…
+Share local link
+Copy path
+Copy name
+
+## 018_permissions
+12:20
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Send to…
+Open
+Open with…
+Archive…
+Add to…
+Pin to top
+Hide
+Checksum
+Edit
+Copy to…
+Move to…
+Share local link
+Copy path
+Copy name
+
