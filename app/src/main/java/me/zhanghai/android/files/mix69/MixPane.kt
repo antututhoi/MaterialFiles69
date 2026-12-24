@@ -252,7 +252,7 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
         val n = when (adapter.mode) {
             MixMode.GRID -> (w / 98).toInt().coerceAtLeast(2) + gridDelta + MixPrefs.columns
             MixMode.GALLERY -> (w / 128).toInt().coerceAtLeast(2) + gridDelta + MixPrefs.columns
-            MixMode.WRAPPED -> (w / 185).toInt().coerceAtLeast(1) + gridDelta
+            MixMode.WRAPPED, MixMode.MINIMAL -> (w / 185).toInt().coerceAtLeast(1) + gridDelta
             else -> 1 + gridDelta
         }.coerceIn(1, 12)
         if (layout.spanCount != n) {

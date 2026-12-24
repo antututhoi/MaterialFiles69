@@ -171,7 +171,7 @@ class MixHome(private val s: MixFragment, private val pane: MixPane) : MixPage {
                 r.setPadding(c.dp(4), c.dp(13), c.dp(4), c.dp(11))
                 r.addView(icon, lp(c.dp(if (tiles) 48 else 36), c.dp(if (tiles) 48 else 36)))
                 r.addView(c.mixText(x.title, 12.5f, mc(C.TEXT), true), lp(WRAP, WRAP).apply { topMargin = c.dp(8) })
-                r.addView(c.mixText(x.detail, 10f, mc(C.DIM)))
+                r.addView(c.mixText(x.detail, 10f, mc(C.DIM)), lp(WRAP, WRAP))
             } else {
                 val big = mode == MixMode.DETAILED || mode == MixMode.WRAPPED
                 r.orientation = LinearLayout.HORIZONTAL

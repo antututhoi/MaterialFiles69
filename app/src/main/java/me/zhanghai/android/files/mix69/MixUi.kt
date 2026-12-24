@@ -205,7 +205,15 @@ object MixPopup {
             View.MeasureSpec.makeMeasureSpec(maxW, View.MeasureSpec.AT_MOST),
             View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED),
         )
-        val w = list.measuredWidth.coerceIn(anchor.dp(124), maxW)
+        val wide = if (items.any { it.sideIcon != 0 }) {
+            // the stretching space in front of the side button takes all room it gets, so add up what is really needed
+            (0 until list.childCount).maxOf { i ->
+                val r = list.getChildAt(i)
+                r.measure(View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED))
+                r.measuredWidth
+            }
+        } else list.measuredWidth
+        val w = wide.coerceIn(anchor.dp(124), maxW)
         val above = at[1] + anchor.height / 2 > screen.top + screen.height() / 2
         val room = if (above) at[1] - screen.top - anchor.dp(8) else screen.bottom - (at[1] + anchor.height) - anchor.dp(8)
         // a long menu next to a low button may cover the bars, so it keeps as many rows visible as possible

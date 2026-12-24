@@ -7,7 +7,7 @@ PKG = sys.argv[2]
 
 def go(path="/sdcard/Test69"):
     """opens the app directly in a folder"""
-    P.restart(3); tap("Menu", last=True) if False else None
+    P.restart(3); tap("Tab menu"); tap("Reset tabs"); time.sleep(1)
     tap("Internal storage"); time.sleep(1.2)
     for part in path.replace("/sdcard/", "").split("/"):
         if not part: continue
@@ -51,7 +51,7 @@ def s_side():
     P.restart(4); tap("Bookmarks"); time.sleep(1.2); shot("side"); tap("Menu", last=True); shot("side_menu"); tap("Options.*"); shot("side_options"); back()
     tap("Bookmarks / History"); shot("history")
 def s_cats():
-    for f in ("Image", "Video", "Audio", "Document", "App", "Recent"): P.restart(4); tap(f); time.sleep(3); shot("cat_" + f)
+    for f in ("Image", "Video", "Audio", "Document", "App", "Recent"): P.restart(4); tap("Tab menu"); tap("Reset tabs"); time.sleep(1); tap(f); time.sleep(3); shot("cat_" + f)
 def s_search():
     go(); tap("Search"); time.sleep(1); shot("search_bar"); P.adb("shell", "input", "text", "pic"); time.sleep(1); shot("search_typed")
     tap("Search recursively"); time.sleep(1); shot("search_window"); tap("Options"); time.sleep(.6); shot("search_options"); tap("Go"); time.sleep(3); shot("search_results")

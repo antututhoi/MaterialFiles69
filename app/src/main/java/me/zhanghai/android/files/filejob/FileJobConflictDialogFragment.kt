@@ -64,12 +64,19 @@ class FileJobConflictDialogFragment : AppCompatDialogFragment() {
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
 
-        outState.putState(State(binding.allCheck.isChecked))
+        if (::binding.isInitialized) outState.putState(State(binding.allCheck.isChecked))
     }
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         val sourceFile = args.sourceFile
         val targetFile = args.targetFile
+        // 69 mod
+        if (me.zhanghai.android.files.mix69.MixPrefs.on) {
+            return me.zhanghai.android.files.mix69.MixConflict.dialog(requireContext(), sourceFile, targetFile, isMerge(sourceFile, targetFile)) { a, n, all ->
+                notifyListenerOnce(a, n, all)
+                finish()
+            }
+        }
         val title = getTitle(sourceFile, targetFile, requireContext())
         val message = getMessage(sourceFile, targetFile, args.type, requireContext())
         val isMerge = isMerge(sourceFile, targetFile)
@@ -251,7 +258,7 @@ class FileJobConflictDialogFragment : AppCompatDialogFragment() {
     override fun onStart() {
         super.onStart()
 
-        if (binding.root.parent == null) {
+        if (::binding.isInitialized && binding.root.parent == null) {
             val dialog = requireDialog() as AlertDialog
             dialog.window!!.clearFlags(WindowManager.LayoutParams.FLAG_ALT_FOCUSABLE_IM)
             val scrollView = dialog.requireViewByIdCompat<NestedScrollView>(R.id.scrollView)

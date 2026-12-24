@@ -59,9 +59,9 @@ object MixStorages {
         val out = ArrayList<Item>()
         for (s in Settings.STORAGES.valueCompat) {
             if (!s.isVisible) continue
-            val name = s.getName(c)
             val id = "st:" + s.id
             val place = runCatching { s.path?.let { MixPlace.of(it) } }.getOrNull().orEmpty()
+            val name = MixStorage.nameOf(s.getName(c), place)
             out += when (s) {
                 is PrimaryStorageVolume -> Item(id, name, place, if (MixSkin.current.tiles) R.drawable.mix_ic_phone_android else R.drawable.mix_ic_sd_card, TEAL, s.description, false, s)
                 is FileSystemRoot -> Item(id, name, place, R.drawable.mix_ic_tag, TEAL, "", false, s)

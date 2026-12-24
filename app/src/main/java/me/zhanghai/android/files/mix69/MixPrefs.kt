@@ -88,7 +88,7 @@ object MixPrefs {
     var resetGrid by Bool("mix69_reset_grid", true)
     var dragDrop by Bool("mix69_drag_drop", true)
     var hideBars by Bool("mix69_hide_bars", false)
-    var dualLandscape by Bool("mix69_dual_landscape", false)
+    var dualLandscape by Bool("mix69_dual_landscape", true)
     var moreDetails by Bool("mix69_more_details", true)
     var thumbQuality by Num("mix69_thumb_quality", 256)
     var columns by Num("mix69_columns", 0)

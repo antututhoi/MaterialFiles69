@@ -33,6 +33,11 @@ class MixRow(context: Context) : ViewGroup(context) {
 
     /** link arrow */
     val mark = ImageView(context).apply { scaleType = ImageView.ScaleType.FIT_CENTER }
+    /** small flag: this folder is in the bookmarks */
+    val flag = ImageView(context).apply {
+        scaleType = ImageView.ScaleType.FIT_CENTER
+        visibility = GONE
+    }
     val play = ImageView(context).apply { scaleType = ImageView.ScaleType.FIT_CENTER }
     val name: TextView = context.mixText("", 14f, mc(C.TEXT), true)
     val detail: TextView = context.mixText("", 11f, mc(C.DIM))
@@ -48,7 +53,7 @@ class MixRow(context: Context) : ViewGroup(context) {
 
     init {
         setWillNotDraw(false)
-        for (v in listOf(icon, thumb, badge, mark, play, name, detail, middle, side)) addView(v)
+        for (v in listOf(icon, thumb, badge, mark, flag, play, name, detail, middle, side)) addView(v)
         background = pressed
     }
 
@@ -161,6 +166,8 @@ class MixRow(context: Context) : ViewGroup(context) {
         val small = (b * .5f).toInt()
         exact(badge, small, small)
         exact(mark, small, small)
+        val fl = (b * .36f).toInt().coerceAtMost(dp(20))
+        exact(flag, fl, fl)
         val h: Int
         when (mode) {
             MixMode.DETAILED -> {
@@ -291,6 +298,7 @@ class MixRow(context: Context) : ViewGroup(context) {
                 at(name, 1, 1 + b - name.measuredHeight)
             }
         }
+        at(flag, thumb.left + b - flag.measuredWidth, thumb.top)
         at(play, thumb.left + (b - play.measuredWidth) / 2, thumb.top + (b - play.measuredHeight) / 2)
     }
 

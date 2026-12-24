@@ -631,6 +631,8 @@ private class ActionAllInfo(
     var replace: Boolean = false,
     var skipMerge: Boolean = false,
     var skipReplace: Boolean = false,
+    // 69 mod: "Keep both" for everything that follows
+    var keepBoth: Boolean = false,
     var skipCopyMoveError: Boolean = false,
     var skipDeleteError: Boolean = false,
     var skipRestoreSeLinuxContextError: Boolean = false,
@@ -1363,6 +1365,11 @@ private fun FileJob.copyOrMove(
                 postCopyMoveNotification(transferInfo, source, type)
                 return false
             }
+            if (actionAllInfo.keepBoth) {
+                target = me.zhanghai.android.files.mix69.MixOps.free(target.parent, target.fileName.toString())
+                retry = true
+                continue
+            }
             val result = showConflictDialog(sourceFile, targetFile, type)
             return when (result.action) {
                 FileJobConflictAction.MERGE_OR_REPLACE -> {
@@ -1384,7 +1391,12 @@ private fun FileJob.copyOrMove(
                     }
                 }
                 FileJobConflictAction.RENAME -> {
-                    target = target.resolveSibling(result.name)
+                    if (result.name == me.zhanghai.android.files.mix69.MixConflict.KEEP_BOTH) {
+                        if (result.isAll) actionAllInfo.keepBoth = true
+                        target = me.zhanghai.android.files.mix69.MixOps.free(target.parent, target.fileName.toString())
+                    } else {
+                        target = target.resolveSibling(result.name)
+                    }
                     retry = true
                     continue
                 }

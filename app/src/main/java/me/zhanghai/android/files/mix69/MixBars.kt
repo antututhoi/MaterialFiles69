@@ -72,10 +72,11 @@ class MixBars(private val s: MixFragment) {
         val block = object : LinearLayout(context) {
             // the text takes what it needs, the little triangle sits right behind it
             override fun onMeasure(w: Int, h: Int) {
-                texts.layoutParams = (texts.layoutParams as LayoutParams).apply { width = WRAP }
-                val max = MeasureSpec.getSize(w)
-                texts.measure(MeasureSpec.makeMeasureSpec((max - dp(26)).coerceAtLeast(0), MeasureSpec.AT_MOST), h)
-                (texts.layoutParams as LayoutParams).width = texts.measuredWidth
+                val max = (MeasureSpec.getSize(w) - dp(28)).coerceAtLeast(0)
+                if (title.maxWidth != max) {
+                    title.maxWidth = max
+                    line2.maxWidth = max - dp(14)
+                }
                 super.onMeasure(w, h)
             }
         }.apply {

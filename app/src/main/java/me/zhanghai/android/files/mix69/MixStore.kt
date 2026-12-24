@@ -82,18 +82,23 @@ object MixPlace {
 
 /** Storages (internal, SD card, servers, picked folders) and how full they are. */
 object MixStorage {
+    private val inner: String by lazy { android.os.Environment.getExternalStorageDirectory().path }
+
+    /** Android says "Internal shared storage"; short is nicer. Own names stay. */
+    fun nameOf(name: String, path: String) = if (path == inner && name == "Internal shared storage") "Internal storage" else name
+
     /** The storage that holds [path]: its top folder and its name. */
     fun rootOf(path: Path): Pair<Path, String>? {
         val map = NavigationRootMapLiveData.valueCompat
         var p: Path? = path
         while (p != null) {
-            map[p]?.let { return p!! to it.getName(application) }
+            map[p]?.let { return p!! to nameOf(it.getName(application), p.toString()) }
             p = p.parent ?: if (p.isArchivePath) p.archiveFile.parent else null
         }
         return null
     }
 
-    fun rootName(path: Path): String? = NavigationRootMapLiveData.valueCompat[path]?.getName(application)
+    fun rootName(path: Path): String? = NavigationRootMapLiveData.valueCompat[path]?.let { nameOf(it.getName(application), path.toString()) }
 
     class Space(val total: Long, val free: Long) {
         val used get() = total - free
@@ -184,11 +189,14 @@ object MixStore {
     fun setMode(place: String, mode: MixMode) = put(VIEWS, place, mode.name, MixPrefs.viewGlobal && MixPlace.isFolder(place))
 
     fun order(place: String): MixOrder {
+        if (isPlain(place)) return MixOrder.NAME_UP
         val v = find(SORTS, place, false, MixPlace.isFolder(place) && MixPrefs.sortRecursive)
         val own = v?.let { s -> MixOrder.entries.find { it.name == s } }
         if (!MixPlace.isFolder(place)) return own?.takeIf { map(SORTS).has(place) } ?: MixOrder.DATE_DOWN
         return own ?: MixOrder.NAME_UP
     }
+
+    private fun isPlain(place: String) = MixPlace.isHome(place)
 
     fun setOrder(place: String, order: MixOrder) = put(SORTS, place, order.name, false)
 

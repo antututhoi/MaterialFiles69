@@ -89,6 +89,7 @@ class Phone:
         if n is None: self.L("   (not on screen:", rx, ")"); return False
         self.hold(*self.center(n)); return True
     def scroll_to(self, rx, maxn=8, **k):
+        k.setdefault("ymax", self.H * .84); k.setdefault("ymin", self.H * .13)   # not behind the bars
         for i in range(maxn):
             n = self.find(rx, **k) if i else self.wait(rx, 2.5, **k)
             if n is not None: return n

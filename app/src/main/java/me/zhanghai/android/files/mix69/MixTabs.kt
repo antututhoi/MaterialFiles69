@@ -299,7 +299,7 @@ class MixPathBar(
         setBackgroundColor(mc(C.BG))
         addView(back, lp(dp(42), MATCH))
         addView(scroll, lp(0, MATCH, 1f))
-        addView(context.barButton(R.drawable.mix_ic_more_horiz, "Menu", mc(C.PATH_DIM), 20f) { onMore(it) }, lp(dp(42), MATCH))
+        addView(context.barButton(R.drawable.mix_ic_more_horiz, "Breadcrumb", mc(C.PATH_DIM), 20f) { onMore(it) }, lp(dp(42), MATCH))
     }
 
     private fun crumb(text: String, current: Boolean): View = context.mixText(text, 11.5f, mc(if (current) C.PATH_TEXT else C.PATH_DIM), true).apply {

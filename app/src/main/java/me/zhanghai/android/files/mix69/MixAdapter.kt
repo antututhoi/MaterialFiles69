@@ -58,6 +58,9 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
     /** the folder we just came back from */
     var cameFrom: Path? = null
 
+    private val bookmarks: Set<Path>
+        get() = me.zhanghai.android.files.settings.Settings.BOOKMARK_DIRECTORIES.value.orEmpty().mapTo(HashSet()) { it.path }
+
     /** "Load thumbnails while scrolling" is off and the list is flying past */
     var pauseThumbs = false
 
@@ -229,6 +232,9 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
                 else -> MixIcons.faded(mc(C.TEXT), hidden)
             }
         )
+        val flagged = f.attributes.isDirectory && f.path in bookmarks
+        row.flag.visibility = if (flagged) View.VISIBLE else View.GONE
+        if (flagged) row.flag.setImageDrawable(row.context.mixIcon(R.drawable.mix_ic_bookmark, if (MixSkin.current.tiles) 0xFFE09A20.toInt() else mc(C.TEXT)))
         val dim = if (sel) mc(C.SELECT_TEXT) else MixIcons.faded(mc(C.DIM), hidden)
         row.detail.setTextColor(dim)
         row.side.setTextColor(dim)
