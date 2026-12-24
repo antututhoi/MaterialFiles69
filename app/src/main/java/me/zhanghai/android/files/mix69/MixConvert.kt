@@ -40,7 +40,7 @@ object MixConvert {
                     for (f in files) {
                         runCatching { one(File(f.path.toString()), type.selected, q, max) }.onSuccess {
                             n++
-                            if (it) done += f.path
+                            if (it) done.add(f.path)
                         }
                     }
                     MixStat.ui { if (away && done.isNotEmpty()) Mod69Bin.moveToBin(done, c.applicationContext) }

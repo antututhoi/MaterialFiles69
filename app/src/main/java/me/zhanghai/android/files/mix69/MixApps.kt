@@ -214,7 +214,9 @@ class MixApps(private val s: MixFragment, private val pane: MixPane) : MixPage {
 
         private fun read(c: Context): List<App> {
             val pm = c.packageManager
-            return @Suppress("DEPRECATION") pm.getInstalledPackages(0).mapNotNull { p: PackageInfo ->
+            @Suppress("DEPRECATION")
+            val packages = pm.getInstalledPackages(0)
+            return packages.mapNotNull { p: PackageInfo ->
                 val a = p.applicationInfo ?: return@mapNotNull null
                 val apk = a.publicSourceDir ?: return@mapNotNull null
                 val splits = a.splitPublicSourceDirs?.toList().orEmpty()

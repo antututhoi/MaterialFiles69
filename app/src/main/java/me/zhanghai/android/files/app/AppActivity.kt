@@ -37,7 +37,7 @@ abstract class AppActivity : AppCompatActivity() {
     override fun onPostCreate(savedInstanceState: Bundle?) {
         super.onPostCreate(savedInstanceState)
         // 69 mod: solid colour behind the phone's navigation bar
-        me.zhanghai.android.files.mod69.Mod69Look.solidNavBar(this)
+        if (!me.zhanghai.android.files.mix69.MixPrefs.paintsBars(this)) me.zhanghai.android.files.mod69.Mod69Look.solidNavBar(this)
     }
 
     override fun finish() {

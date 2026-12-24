@@ -59,7 +59,9 @@ class Mod69DualActivity : AppActivity() {
                 for (i in 0..1) {
                     val path = start?.getOrNull(i) ?: Mod69Recent.liveData.value?.getOrNull(i) ?: home
                     val viewIntent = FileListActivity.createViewIntent(Paths.get(path))
-                    add(ID_BASE + i, FileListFragment().putArgs(FileListFragment.Args(viewIntent)), "panel$i")
+                    val f = if (me.zhanghai.android.files.mix69.MixPrefs.on) me.zhanghai.android.files.mix69.MixFragment.create(viewIntent, i + 1)
+                    else FileListFragment().putArgs(FileListFragment.Args(viewIntent))
+                    add(ID_BASE + i, f, "panel$i")
                 }
             }
         }

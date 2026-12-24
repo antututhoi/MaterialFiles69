@@ -19,6 +19,7 @@ import java.util.TimeZone
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
 import me.zhanghai.android.files.file.MimeType
+import me.zhanghai.android.files.file.guessFromPath
 
 /**
  * Small HTTP + WebDAV server: other devices in the same Wi-Fi open the folder in a browser, or connect it as a network drive.

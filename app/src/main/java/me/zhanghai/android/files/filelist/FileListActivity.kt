@@ -15,12 +15,23 @@ import androidx.fragment.app.commit
 import java8.nio.file.Path
 import me.zhanghai.android.files.app.AppActivity
 import me.zhanghai.android.files.file.MimeType
+import me.zhanghai.android.files.mix69.MixFragment
+import me.zhanghai.android.files.mix69.MixPrefs
 import me.zhanghai.android.files.util.createIntent
 import me.zhanghai.android.files.util.extraPath
 import me.zhanghai.android.files.util.putArgs
 
 class FileListActivity : AppActivity() {
-    private lateinit var fragment: FileListFragment
+    // 69 mod: the MiXplorer-style screen or the normal one
+    private var fragment: FileListFragment? = null
+    private var mix: MixFragment? = null
+
+    private fun showFiles() {
+        val on = MixPrefs.on
+        mix = if (on) MixFragment.create(intent) else null
+        fragment = if (on) null else FileListFragment().putArgs(FileListFragment.Args(intent))
+        supportFragmentManager.commit { replace(android.R.id.content, (mix ?: fragment)!!) }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -32,17 +43,24 @@ class FileListActivity : AppActivity() {
         // 69 mod: show the error of a crash last time (to send it)
         me.zhanghai.android.files.mod69.Mod69CrashLog.showIfAny(this)
         if (savedInstanceState == null) {
-            fragment = FileListFragment().putArgs(FileListFragment.Args(intent))
-            supportFragmentManager.commit { add(android.R.id.content, fragment) }
+            showFiles()
         } else {
-            fragment = supportFragmentManager.findFragmentById(android.R.id.content)
-                as FileListFragment
+            val old = supportFragmentManager.findFragmentById(android.R.id.content)
+            fragment = old as? FileListFragment
+            mix = old as? MixFragment
         }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        mix?.handle(intent)
     }
 
     // 69 mod: startup lock - show the files again once unlocked
     override fun onResume() {
         super.onResume()
+        // the look was switched in the settings
+        if (MixPrefs.on != (mix != null)) showFiles()
         if (!me.zhanghai.android.files.mod69.Mod69Look.startupLock ||
             me.zhanghai.android.files.mod69.Mod69Lock.isUnlocked
         ) {
@@ -51,7 +69,7 @@ class FileListActivity : AppActivity() {
     }
 
     override fun onKeyShortcut(keyCode: Int, event: KeyEvent): Boolean {
-        if (fragment.onKeyShortcut(keyCode, event)) {
+        if (fragment?.onKeyShortcut(keyCode, event) == true || mix?.onKey(keyCode, event) == true) {
             return true
         }
         return super.onKeyUp(keyCode, event)

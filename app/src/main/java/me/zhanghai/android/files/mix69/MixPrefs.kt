@@ -30,6 +30,10 @@ object MixPrefs {
     const val KEY_ON = "mix69_on"
     var on by Bool(KEY_ON, true)
 
+    /** These pages colour the space behind the phone's own buttons themselves. */
+    fun paintsBars(a: android.app.Activity) = a is MixActivity ||
+        (on && (a is me.zhanghai.android.files.filelist.FileListActivity || a is me.zhanghai.android.files.mod69.Mod69DualActivity))
+
     var skinJson by Str("mix69_skin", "")
     var customSkins by Str("mix69_skins", "[]")
     var textScale by Num("mix69_text_scale", 100)
