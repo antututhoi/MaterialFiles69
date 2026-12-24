@@ -61,7 +61,8 @@ class Phone:
         for n in root.iter("node"):
             for a in ("text", "content-desc"):
                 t = (n.get(a) or "").strip()
-                if t and (re.fullmatch(rx, t, re.I | re.S) if exact else re.search(rx, t, re.I)):
+                # a row can be one label with several lines ("Internal storage\n942 MiB / 7.7 GiB")
+                if t and (any(re.fullmatch(rx, x.strip(), re.I | re.S) for x in [t] + t.split("\n")) if exact else re.search(rx, t, re.I)):
                     y = self.center(n)[1]
                     if ymin <= y <= ymax:
                         hit = n
