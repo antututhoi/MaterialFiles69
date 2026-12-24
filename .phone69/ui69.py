@@ -132,6 +132,9 @@ class Phone:
             if len(self.texts(self.tree())) > 12 and self.focus() == self.pkg: break
             time.sleep(1)
         self.size()
+    def back_home(self):
+        """MiXplorer: a new tab always starts at Home"""
+        self.tap_t("Tab menu"); self.tap_t("Reset tabs"); time.sleep(1.5)
     def step(self, name, fn):
         if self.over(): self.L("-- out of time, skipping", name); return
         self.L("== step", name, f"({int(time.time() - self.t0)}s)")

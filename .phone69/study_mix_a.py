@@ -5,7 +5,7 @@ P = Phone(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 5
 tap, hold, shot, pages, back, L = P.tap_t, P.hold_t, P.shot, P.pages, P.back, P.L
 
 def test_folder(sub=None):
-    P.restart(5)
+    P.restart(5); P.back_home()
     tap("Internal storage"); time.sleep(1)
     n = P.scroll_to("Test69"); P.tap(*P.center(n), wait=1.5)
     if sub:

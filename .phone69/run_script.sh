@@ -17,6 +17,7 @@ apk=$(ls apks/*.apk | head -1)
 pkg=$("$AAPT" dump badging "$apk" 2>/dev/null | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
 out="$PWD/out69"; mkdir -p "$out/crawl"
 echo "$apk $pkg" | tee "$out/app.txt"
+[ -z "$apk" ] && { echo "no app found, wrong name?"; exit 1; }
 adb install -r -g "$apk" 2>&1 | tee "$out/install.txt"
 adb shell appops set "$pkg" MANAGE_EXTERNAL_STORAGE allow < /dev/null
 adb shell appops set "$pkg" SYSTEM_ALERT_WINDOW allow < /dev/null
