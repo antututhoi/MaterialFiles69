@@ -71,6 +71,8 @@ object MixOps {
         val pm = context.packageManager
         val r = @Suppress("DEPRECATION") pm.resolveActivity(i, PackageManager.MATCH_DEFAULT_ONLY) ?: return null
         val n = r.activityInfo.name.lowercase()
+        // "Save as" of this app takes every file type, it is not an app to open things with
+        if (r.activityInfo.packageName == context.packageName && n.contains("saveas")) return null
         return r.takeIf { it.activityInfo.packageName != "android" && !n.contains("resolver") && !n.contains("chooser") }
     }
 

@@ -6,6 +6,11 @@ import androidx.appcompat.app.AlertDialog
 import java8.nio.file.Path
 import java8.nio.file.Paths
 import java.io.File
+import me.zhanghai.android.files.mix69.C
+import me.zhanghai.android.files.mix69.MixDialog
+import me.zhanghai.android.files.mix69.MixPrefs
+import me.zhanghai.android.files.mix69.mc
+import me.zhanghai.android.files.mix69.mixText
 import me.zhanghai.android.files.filejob.FileJobService
 
 /**
@@ -62,18 +67,28 @@ object Mod69Undo {
             Toast.makeText(context, "Nothing to undo", Toast.LENGTH_SHORT).show()
             return
         }
+        fun go() {
+            synchronized(ops) { ops.remove(op) }
+            val n = undo(op, context)
+            Toast.makeText(
+                context, if (n == 0) "Nothing could be undone (the items were changed again)" else "Undone",
+                Toast.LENGTH_SHORT,
+            ).show()
+            refresh()
+        }
+        if (MixPrefs.on) {
+            MixDialog(context, "Undo").apply {
+                add(context.mixText(op.label + "?", 13f, mc(C.POPUP_TEXT), false, 6))
+                button("Cancel")
+                button("Undo") { go() }
+                show()
+            }
+            return
+        }
         AlertDialog.Builder(context)
             .setTitle("Undo")
             .setMessage(op.label + "?")
-            .setPositiveButton("Undo") { _, _ ->
-                synchronized(ops) { ops.remove(op) }
-                val n = undo(op, context)
-                Toast.makeText(
-                    context, if (n == 0) "Nothing could be undone (the items were changed again)" else "Undone",
-                    Toast.LENGTH_SHORT,
-                ).show()
-                refresh()
-            }
+            .setPositiveButton("Undo") { _, _ -> go() }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
     }
