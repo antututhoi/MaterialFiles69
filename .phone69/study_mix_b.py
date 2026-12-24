@@ -6,7 +6,6 @@ tap, hold, shot, pages, back, L = P.tap_t, P.hold_t, P.shot, P.pages, P.back, P.
 
 def test_folder(sub=None):
     P.restart(5)
-    if P.has("allow|ok|got it|grant"): tap("allow|ok|got it|grant")
     tap("Internal storage"); time.sleep(1)
     n = P.scroll_to("Test69"); P.tap(*P.center(n), wait=1.5)
     if sub:

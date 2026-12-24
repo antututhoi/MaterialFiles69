@@ -7,9 +7,9 @@ for t in 1 2 3 4 5 6 7 8 9 10; do
   adb shell mkdir -p /sdcard/Test69 < /dev/null 2> /dev/null && adb shell ls /sdcard < /dev/null 2>/dev/null | grep -q Test69 && break
   sleep 12
 done
-adb push samples/Test69 /sdcard/ < /dev/null | tail -1
-adb shell rm -rf /sdcard/Test69/Test69 < /dev/null
-adb shell mkdir -p /sdcard/Test69/Empty < /dev/null
+tar cf /tmp/test69.tar -C samples Test69
+adb push /tmp/test69.tar /data/local/tmp/ < /dev/null | tail -1
+adb shell "cd /sdcard && tar xf /data/local/tmp/test69.tar --no-same-owner 2>&1 | tail -3; rm -f /data/local/tmp/test69.tar; mkdir -p Test69/Empty; find Test69 -type f | wc -l; ls Test69" < /dev/null
 adb shell "content call --method scan_volume --uri content://media --arg external_primary" < /dev/null > /dev/null 2>&1
 python3 -c "import uiautomator2 as u; d=u.connect(); print(d.info.get('displayWidth'))" < /dev/null
 AAPT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)aapt

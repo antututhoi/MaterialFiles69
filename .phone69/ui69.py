@@ -68,17 +68,24 @@ class Phone:
                         if not last: return n
         return hit
     def has(self, rx, **k): return self.find(rx, **k) is not None
-    def tap_t(self, rx, wait=1.2, **k):
-        n = self.find(rx, **k)
+    def wait(self, rx, sec=8, **k):
+        """waits until the text is on screen"""
+        end = time.time() + sec
+        while True:
+            n = self.find(rx, **k)
+            if n is not None or time.time() > end: return n
+            time.sleep(.5)
+    def tap_t(self, rx, wait=1.2, sec=6, **k):
+        n = self.wait(rx, sec, **k)
         if n is None: self.L("   (not on screen:", rx, ")"); return False
         self.tap(*self.center(n), wait=wait); return True
-    def hold_t(self, rx, **k):
-        n = self.find(rx, **k)
+    def hold_t(self, rx, sec=6, **k):
+        n = self.wait(rx, sec, **k)
         if n is None: self.L("   (not on screen:", rx, ")"); return False
         self.hold(*self.center(n)); return True
     def scroll_to(self, rx, maxn=8, **k):
-        for _ in range(maxn):
-            n = self.find(rx, **k)
+        for i in range(maxn):
+            n = self.find(rx, **k) if i else self.wait(rx, 2.5, **k)
             if n is not None: return n
             self.up()
         return None
@@ -112,7 +119,11 @@ class Phone:
         self.shot("first_run")
     def restart(self, wait=4):
         self.adb("shell", "am", "force-stop", self.pkg); time.sleep(.5)
-        self.adb("shell", "monkey", "-p", self.pkg, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(wait); self.size()
+        self.adb("shell", "monkey", "-p", self.pkg, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(wait)
+        for _ in range(12):
+            if len(self.texts(self.tree())) > 12 and self.focus() == self.pkg: break
+            time.sleep(1)
+        self.size()
     def step(self, name, fn):
         if self.over(): self.L("-- out of time, skipping", name); return
         self.L("== step", name, f"({int(time.time() - self.t0)}s)")
