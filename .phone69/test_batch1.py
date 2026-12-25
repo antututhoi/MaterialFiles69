@@ -79,9 +79,9 @@ def s_document():
         tap("Show roots"); time.sleep(1); shot("picker_roots"); tap("sdk.*|.*phone.*", last=True); time.sleep(1.5); n = P.scroll_to("Test69", 6, ymin=0, ymax=H)
     if n is not None: P.tap(*P.center(n), wait=1.5)
     tap("USE THIS FOLDER"); time.sleep(1); tap("ALLOW"); time.sleep(2); shot("picked"); P.restart(4); tap("Bookmarks"); time.sleep(1.5); shot("bookmarks_with_document")
-    n = P.find("Test69|.*Test69", ymax=H * .8)
+    n = P.find("Test69", ymin=H * .16, ymax=H * .6)
     if n is None: L("   no document storage"); return
-    P.tap(*P.center(n), wait=2); shot("document_root"); n = P.scroll_to("Mixed"); P.tap(*P.center(n), wait=3); view("Gallery"); time.sleep(4); shot("document_gallery"); view("Detailed"); time.sleep(1.5); shot("document_detailed"); view("Grid"); time.sleep(1.5); shot("document_grid"); P.restart(4); time.sleep(2); shot("document_after_restart")
+    P.tap(*P.center(n), wait=2); shot("document_root"); n = P.scroll_to("Mixed"); P.tap(*P.center(n), wait=3); view("Gallery"); time.sleep(4); shot("document_gallery"); view("Detailed"); time.sleep(1.5); shot("document_detailed"); view("Grid"); time.sleep(1.5); shot("document_grid"); P.restart(4); time.sleep(2); shot("document_after_restart"); view("Gallery"); t = record("doc", 14); tap("Back|◁", ymax=H * .5, wait=1.5); n = P.scroll_to("Mixed", 6); P.tap(*P.center(n), wait=2); pull("doc", t, 14); go("Docs"); view("Detailed")
 P.first_run()
-for n, f in (("covers", s_covers), ("document", s_document), ("dual", s_dual)): P.step(n, f)
+for n, f in (("document", s_document),): P.step(n, f)
 L("done", P.n, "screenshots")
