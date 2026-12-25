@@ -1,0 +1,121 @@
+welcome question answered
+welcome question answered
+shot 001_first_run
+== step viewer buttons (16s)
+shot 002_buttons_TextEditor_p0
+shot 003_buttons_TextEditor_p1
+shot 004_buttons_ImageViewer_p0
+shot 005_buttons_ImageViewer_p1
+shot 006_buttons_ImageViewer_p2
+shot 007_buttons_Player_p0
+shot 008_buttons_Player_p1
+shot 009_buttons_Player_p2
+shot 010_buttons_eBookReader_p0
+shot 011_buttons_eBookReader_p1
+shot 012_buttons_HTMLViewer_p0
+shot 013_buttons_HTMLViewer_p1
+shot 014_buttons_Cloudstorage_p0
+shot 015_buttons_Cloudstorage_p1
+shot 016_buttons_Cloudstorage_p2
+shot 017_buttons_Cloudstorage_p3
+shot 018_buttons_Checksum_p0
+shot 019_buttons_Checksum_p1
+shot 020_buttons_Keybar_p0
+shot 021_buttons_Keybar_p1
+shot 022_buttons_Keybar_p2
+shot 023_buttons_Keybar_p3
+shot 024_buttons_Keybar_p4
+shot 025_buttons_Keybar_p5
+shot 026_buttons_Settings_p0
+shot 027_buttons_Settings_p1
+== step auto task (177s)
+shot 028_autotask_p0
+shot 029_autotask_p1
+auto task [((900, 590), 'Cancel'), ((539, 722), 'Title'), ((417, 850), 'COPY'), ((805, 850), 'REPLACE'), ((506, 951), 'Files'), ((894, 958), '▼'), ((539, 1081), 'Regex (Files)'), ((506, 1185), 'To'), ((894, 1192), '▼'), ((689, 1339), 'None'), ((622, 1407), 'Dec 25, 2026 8:23 AM'), ((397, 1502), 'DAILY'), ((539, 1588), 'Only on Wi-Fi'), ((539, 1677), 'Only on charging'), ((539, 1766), 'Create shortcut'), ((658, 1877), 'CANCEL'), ((863, 1877), 'SAVE')]
+shot 030_autotask_choice_0
+== step rename many (194s)
+shot 031_rename_many_keyboard
+rename many [((900, 932), 'Cancel'), ((487, 1064), 'Enter the name'), ((875, 1044), '?'), ((259, 1189), 'Name'), ((483, 1189), 'Full name'), ((292, 1268), 'Extension'), ((518, 1268), 'Regex'), ((539, 1365), 'Advanced settings'), ((658, 1471), 'CANCEL'), ((863, 1471), 'OK'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 032_rename_many_p0
+shot 033_rename_many_p1
+shot 034_rename_advanced_p0
+shot 035_rename_advanced_p1
+shot 036_rename_arrow
+== step tasks (256s)
+shot 037_task_archive_1
+shot 038_task_archive_p0
+shot 039_task_archive_p1
+window archive [((900, 654), 'Cancel'), ((539, 786), 'note.txt'), ((345, 914), 'Zip'), ((733, 914), 'Deflate'), ((345, 998), 'Normal'), ((733, 998), 'ZipCrypto'), ((539, 1112), 'Enter the key'), ((539, 1236), 'Re-enter'), ((539, 1333), 'Remember'), ((539, 1433), 'Delete source'), ((466, 1529), 'Split length (Minimum 64KB)'), ((854, 1542), 'MiB'), ((539, 1661), 'Comment'), ((658, 1813), 'CANCEL'), ((863, 1813), 'OK')]
+shot 040_task_archive_tap0_notetxt
+   (not on screen: CLEAR )
+shot 041_task_encrypt_1
+shot 042_task_encrypt_p0
+shot 043_task_encrypt_p1
+window encrypt [((71, 193), 'Bookmarks'), ((443, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 394), 'code.kt / 116 B / 6 minutes ago'), ((540, 578), 'data.json / 107 B / Thursday, 8:15 AM'), ((540, 742), 'document.pdf / 844 B / 6 minutes ago'), ((540, 886), 'font.ttf / 741.91 KiB / 6 minutes ago'), ((540, 1050), 'long_text.txt / 74.66 KiB / 6 minutes ago'), ((540, 1234), 'note.txt / 100 B / 6 minutes ago'), ((540, 1418), 'page.html / 166 B / 6 minutes ago'), ((540, 1602), 'readme.md / 38 B / Feb 3, 2024, 10:11 AM'), ((540, 1766), 'sample.db / 12 KiB / 6 minutes ago'), ((540, 1930), 'script.sh / 39 B / 6 minutes ago'), ((540, 2114), 'table.csv / 587 B / Jun 7, 2025, 8:09 AM'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Docs'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((446, 398), ' »  DOCS'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 044_task_encrypt_tap0_Bookmarks
+   (not on screen: CLEAR )
+shot 045_task_extract_1
+shot 046_task_extract_p0
+shot 047_task_extract_p1
+shot 048_task_extract_p2
+window extract [((71, 193), 'Bookmarks'), ((475, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 515), 'files.7z / 522 B / 7 minutes ago'), ((540, 659), 'files.tar.gz / 294 B / 7 minutes ago'), ((540, 803), 'files.zip / 1.73 KiB / 7 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Archives'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((484, 398), ' »  ARCHIVES'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 049_task_extract_tap0_Bookmarks
+   (not on screen: CLEAR )
+shot 050_task_convert_zip_1
+shot 051_task_convert_zip_p0
+shot 052_task_convert_zip_p1
+window convert_zip [((71, 193), 'Bookmarks'), ((475, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 515), 'files.7z / 522 B / 7 minutes ago'), ((540, 659), 'files.tar.gz / 294 B / 7 minutes ago'), ((540, 803), 'files.zip / 1.73 KiB / 7 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Archives'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((484, 398), ' »  ARCHIVES'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 053_task_convert_zip_tap0_Bookmarks
+   (not on screen: CLEAR )
+shot 054_task_convert_image_1
+shot 055_task_convert_image_p0
+shot 056_task_convert_image_p1
+shot 057_task_convert_image_p2
+window convert_image [((71, 193), 'Bookmarks'), ((472, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 458), 'animated_08.gif / 97.44 KiB / 8 minutes ago'), ((540, 642), 'bars_07.jpg / 10.19 KiB / Jan 2, 3:04 AM'), ((540, 826), 'cell_09.png / 26.82 KiB / 8 minutes ago'), ((540, 1010), 'gradient_05.webp / 6.59 KiB / 8 minutes ago'), ((540, 1194), 'gradient_06.jpg / 32.3 KiB / 8 minutes ago'), ((540, 1378), 'landscape_01.jpg / 77.04 KiB / 8 minutes ago'), ((540, 1562), 'life_10.png / 63.52 KiB / 8 minutes ago'), ((540, 1746), 'mandelbrot_03.png / 530.19 KiB / 8 minutes ago'), ((540, 1930), 'portrait_02.jpg / 63.52 KiB / 8 minutes ago'), ((540, 2114), 'square_04.png / 6.23 KiB / 8 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Pictures'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((482, 398), ' »  PICTURES'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 058_task_convert_image_tap0_Bookmarks
+   (not on screen: CLEAR )
+shot 059_task_convert_text_1
+shot 060_task_convert_text_p0
+shot 061_task_convert_text_p1
+shot 062_task_convert_text_p2
+window convert_text [((71, 193), 'Bookmarks'), ((443, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 394), 'code.kt / 116 B / 9 minutes ago'), ((540, 578), 'data.json / 107 B / Thursday, 8:15 AM'), ((540, 742), 'document.pdf / 844 B / 9 minutes ago'), ((540, 886), 'font.ttf / 741.91 KiB / 9 minutes ago'), ((540, 1050), 'long_text.txt / 74.66 KiB / 9 minutes ago'), ((540, 1234), 'note.txt / 100 B / 9 minutes ago'), ((540, 1418), 'page.html / 166 B / 9 minutes ago'), ((540, 1602), 'readme.md / 38 B / Feb 3, 2024, 10:11 AM'), ((540, 1766), 'sample.db / 12 KiB / 9 minutes ago'), ((540, 1930), 'script.sh / 39 B / 9 minutes ago'), ((540, 2114), 'table.csv / 587 B / Jun 7, 2025, 8:09 AM'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Docs'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((446, 398), ' »  DOCS'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 063_task_convert_text_tap0_Bookmarks
+   (not on screen: CLEAR )
+shot 064_task_sign_1
+shot 065_task_sign_p0
+shot 066_task_sign_p1
+window sign [((900, 831), 'Cancel'), ((247, 935), 'V1'), ((429, 935), 'V2'), ((611, 935), 'V3'), ((539, 1038), '?'), ((539, 1155), '?'), ((539, 1272), '?'), ((539, 1389), '?'), ((539, 1506), '?'), ((539, 1623), '?')]
+shot 067_task_sign_tap0_V1
+== step paste (496s)
+   (not on screen: CLEAR )
+shot 068_paste_1
+paste [((539, 724), '?'), ((539, 1020), '?'), ((539, 1139), 'If they are not equal'), ((539, 1276), '?'), ((539, 1409), '?'), ((539, 1542), '?'), ((539, 1675), '?'), ((539, 1805), 'Remember'), ((897, 1921), 'ABORT')]
+shot 069_paste_p0
+shot 070_paste_p1
+shot 071_paste_p2
+welcome question answered
+== step viewer menus (609s)
+welcome question answered
+   (not on screen: Got it )
+   (not on screen: Got it )
+shot 072_menu_of_image_p0
+shot 073_menu_of_image_p1
+   (not on screen: Got it )
+shot 074_menu_of_code_p0
+shot 075_menu_of_code_p1
+shot 076_menu_of_code_p2
+   (not on screen: Got it )
+shot 077_menu_of_video_p0
+shot 078_menu_of_video_p1
+   (not on screen: Got it )
+   (not on screen: Got it )
+   (not on screen: Got it )
+shot 079_menu_of_db_p0
+shot 080_menu_of_db_p1
+shot 081_menu_of_db_p2
+shot 082_menu_of_db_p3
+   (not on screen: Got it )
+shot 083_menu_of_pdf_p0
+shot 084_menu_of_pdf_p1
+shot 085_menu_of_pdf_p2
+done 85 screenshots

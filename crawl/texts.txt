@@ -1,0 +1,2800 @@
+## 001_first_run
+Bookmarks
+Home
+9 folders
+Menu
+Internal storage
+1 GiB / 7.7 GiB
+App
+<dir>
+Audio
+<dir>
+Document
+<dir>
+Image
+<dir>
+Recent
+<dir>
+Video
+<dir>
+Data 
+<dir>
+Download
+<dir>
+Tab menu
+Home
+◁
+Breadcrumb
+⌂
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:18
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 002_buttons_TextEditor_p0
+8:18
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+Text Editor
+Cancel
+Highlight as
+Font size
+Charset
+Go to
+Find
+Replace
+Share
+Print
+Execute
+Details
+Save as
+Add to
+Reload
+CANCEL
+SAVE
+
+## 003_buttons_TextEditor_p1
+8:18
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+Text Editor
+Cancel
+Highlight as
+Font size
+Charset
+Go to
+Find
+Replace
+Share
+Print
+Execute
+Details
+Save as
+Add to
+Reload
+CANCEL
+SAVE
+
+## 004_buttons_ImageViewer_p0
+Image Viewer
+Cancel
+Toggle slide show
+Share
+Print
+Rotate
+Delete
+Set as
+Edit
+Animation
+Properties
+Orientation by
+Metadata
+Rename
+Fullscreen
+Background
+CANCEL
+SAVE
+8:18
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 005_buttons_ImageViewer_p1
+Image Viewer
+Cancel
+Print
+Rotate
+Delete
+Set as
+Edit
+Animation
+Properties
+Orientation by
+Metadata
+Rename
+Fullscreen
+Background
+Move to…
+Sharpen
+CANCEL
+SAVE
+8:18
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 006_buttons_ImageViewer_p2
+Image Viewer
+Cancel
+Print
+Rotate
+Delete
+Set as
+Edit
+Animation
+Properties
+Orientation by
+Metadata
+Rename
+Fullscreen
+Background
+Move to…
+Sharpen
+CANCEL
+SAVE
+8:18
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 007_buttons_Player_p0
+Player
+Cancel
+Rotate
+Subtitle
+Audio tracks
+Share
+Delete
+Add to
+Orientation by
+Lyrics
+Resume on start
+Speed
+Properties
+Metadata
+Auto-hide controls
+Playlist
+CANCEL
+SAVE
+8:18
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 008_buttons_Player_p1
+Player
+Cancel
+Subtitle
+Audio tracks
+Share
+Delete
+Add to
+Orientation by
+Lyrics
+Resume on start
+Speed
+Properties
+Metadata
+Auto-hide controls
+Playlist
+Cast
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 009_buttons_Player_p2
+Player
+Cancel
+Subtitle
+Audio tracks
+Share
+Delete
+Add to
+Orientation by
+Lyrics
+Resume on start
+Speed
+Properties
+Metadata
+Auto-hide controls
+Playlist
+Cast
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 010_buttons_eBookReader_p0
+eBook Reader
+Cancel
+Share
+Print
+Export
+Orientation by
+Metadata
+Find
+Properties
+Night mode
+Fullscreen
+Go to
+Exit
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 011_buttons_eBookReader_p1
+eBook Reader
+Cancel
+Share
+Print
+Export
+Orientation by
+Metadata
+Find
+Properties
+Night mode
+Fullscreen
+Go to
+Exit
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 012_buttons_HTMLViewer_p0
+HTML Viewer
+Cancel
+Find
+Share
+Print
+Charset
+Properties
+Orientation by
+Enter URL
+Add to
+Fullscreen
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 013_buttons_HTMLViewer_p1
+HTML Viewer
+Cancel
+Find
+Share
+Print
+Charset
+Properties
+Orientation by
+Enter URL
+Add to
+Fullscreen
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 014_buttons_Cloudstorage_p0
+Cloud storage
+Cancel
+LAN (Samba)
+FTP(S,ES)
+SFTP
+WebDav
+Bluetooth
+Mega
+GDrive
+Dropbox
+Mail.ru
+Box
+OneDrive
+Mediafire
+Yandex
+4Shared
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 015_buttons_Cloudstorage_p1
+Cloud storage
+Cancel
+GDrive
+Dropbox
+Mail.ru
+Box
+OneDrive
+Mediafire
+Yandex
+4Shared
+Meo
+pCloud
+Sugarsync
+Backblaze
+HiDrive
+4Sync
+Baidu
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 016_buttons_Cloudstorage_p2
+Cloud storage
+Cancel
+Box
+OneDrive
+Mediafire
+Yandex
+4Shared
+Meo
+pCloud
+Sugarsync
+Backblaze
+HiDrive
+4Sync
+Baidu
+DLNA
+TeraBox
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 017_buttons_Cloudstorage_p3
+Cloud storage
+Cancel
+Box
+OneDrive
+Mediafire
+Yandex
+4Shared
+Meo
+pCloud
+Sugarsync
+Backblaze
+HiDrive
+4Sync
+Baidu
+DLNA
+TeraBox
+CANCEL
+SAVE
+8:19
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 018_buttons_Checksum_p0
+Checksum
+Cancel
+Description
+CRC32
+MD5
+SHA1
+SHA256
+SHA384
+SHA512
+QuickXor
+DropBoxContent
+CANCEL
+SAVE
+8:20
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 019_buttons_Checksum_p1
+Checksum
+Cancel
+Description
+CRC32
+MD5
+SHA1
+SHA256
+SHA384
+SHA512
+QuickXor
+DropBoxContent
+CANCEL
+SAVE
+8:20
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 020_buttons_Keybar_p0
+Key bar
+Cancel
+⬆
+ctrl
+alt
+↠
+◁
+▷
+△
+▽
+⇤
+⇥
+pgup
+pgdn
+{}
+()
+CANCEL
+SAVE
+8:20
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 021_buttons_Keybar_p1
+Key bar
+Cancel
+pgup
+pgdn
+{}
+()
+[]
+<>
+""
+''
+⌫
+⌦
+↲
+⎵
+;
+=
+:
+CANCEL
+SAVE
+8:20
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 022_buttons_Keybar_p2
+Key bar
+Cancel
+""
+''
+⌫
+⌦
+↲
+⎵
+;
+=
+:
+\
+/
+|
+,
+.
+?
+CANCEL
+SAVE
+8:20
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 023_buttons_Keybar_p3
+Key bar
+Cancel
+/
+|
+,
+.
+?
++
+-
+_
+~
+!
+#
+$
+%
+^
+&
+CANCEL
+SAVE
+8:20
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 024_buttons_Keybar_p4
+Key bar
+Cancel
+?
++
+-
+_
+~
+!
+#
+$
+%
+^
+&
+*
+@
+↞
+CANCEL
+SAVE
+8:20
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 025_buttons_Keybar_p5
+Key bar
+Cancel
+?
++
+-
+_
+~
+!
+#
+$
+%
+^
+&
+*
+@
+↞
+CANCEL
+SAVE
+8:20
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 026_buttons_Settings_p0
+8:20
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+Settings
+Cancel
+Skins
+Languages
+Add-ons
+Buttons
+More Settings
+Auto Tasks
+Components
+About
+CANCEL
+SAVE
+
+## 027_buttons_Settings_p1
+8:20
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+Settings
+Cancel
+Skins
+Languages
+Add-ons
+Buttons
+More Settings
+Auto Tasks
+Components
+About
+CANCEL
+SAVE
+
+## 028_autotask_p0
+New task
+Cancel
+Title
+COPY
+REPLACE
+Files
+▼
+Regex (Files)
+To
+▼
+Trigger on completion of
+None
+Trigger at
+Dec 25, 2026 8:23 AM
+Interval
+DAILY
+Only on Wi-Fi
+Only on charging
+Create shortcut
+CANCEL
+SAVE
+8:21
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 029_autotask_p1
+New task
+Cancel
+Title
+COPY
+REPLACE
+Files
+▼
+Regex (Files)
+To
+▼
+Trigger on completion of
+None
+Trigger at
+Dec 25, 2026 8:23 AM
+Interval
+DAILY
+Only on Wi-Fi
+Only on charging
+Create shortcut
+CANCEL
+SAVE
+8:21
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 030_autotask_choice_0
+COPY
+MOVE
+DELETE
+ARCHIVE
+EXECUTE
+RENAME
+8:21
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 031_rename_many_keyboard
+Rename
+Cancel
+animated_08
+Name
+Full name
+Extension
+Regex
+Advanced settings
+CANCEL
+OK
+8:21
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Back
+Switch input method
+
+## 032_rename_many_p0
+OK
+10
+913.83 KiB
+Delete
+Copy
+Move
+Rename
+Properties
+Menu
+animated_08.gif
+97.44 KiB
+5 minutes ago
+bars_07.jpg
+10.19 KiB
+Jan 2, 3:04 AM
+cell_09.png
+26.82 KiB
+5 minutes ago
+gradient_05.webp
+6.59 KiB
+5 minutes ago
+gradient_06.jpg
+32.3 KiB
+5 minutes ago
+landscape_01.jpg
+77.04 KiB
+5 minutes ago
+life_10.png
+63.52 KiB
+5 minutes ago
+mandelbrot_03.png
+530.19 KiB
+5 minutes ago
+portrait_02.jpg
+63.52 KiB
+5 minutes ago
+square_04.png
+6.23 KiB
+5 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:21
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 033_rename_many_p1
+OK
+10
+913.83 KiB
+Delete
+Copy
+Move
+Rename
+Properties
+Menu
+animated_08.gif
+97.44 KiB
+5 minutes ago
+bars_07.jpg
+10.19 KiB
+Jan 2, 3:04 AM
+cell_09.png
+26.82 KiB
+5 minutes ago
+gradient_05.webp
+6.59 KiB
+5 minutes ago
+gradient_06.jpg
+32.3 KiB
+5 minutes ago
+landscape_01.jpg
+77.04 KiB
+5 minutes ago
+life_10.png
+63.52 KiB
+5 minutes ago
+mandelbrot_03.png
+530.19 KiB
+5 minutes ago
+portrait_02.jpg
+63.52 KiB
+5 minutes ago
+square_04.png
+6.23 KiB
+5 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:21
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 034_rename_advanced_p0
+OK
+1
+10.19 KiB
+Delete
+Copy
+Move
+Rename
+Properties
+Menu
+animated_08.gif
+97.44 KiB
+5 minutes ago
+bars_07.jpg
+10.19 KiB
+Jan 2, 3:04 AM
+cell_09.png
+26.82 KiB
+5 minutes ago
+gradient_05.webp
+6.59 KiB
+5 minutes ago
+gradient_06.jpg
+32.3 KiB
+5 minutes ago
+landscape_01.jpg
+77.04 KiB
+5 minutes ago
+life_10.png
+63.52 KiB
+5 minutes ago
+mandelbrot_03.png
+530.19 KiB
+5 minutes ago
+portrait_02.jpg
+63.52 KiB
+5 minutes ago
+square_04.png
+6.23 KiB
+5 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:21
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 035_rename_advanced_p1
+OK
+1
+10.19 KiB
+Delete
+Copy
+Move
+Rename
+Properties
+Menu
+animated_08.gif
+97.44 KiB
+5 minutes ago
+bars_07.jpg
+10.19 KiB
+Jan 2, 3:04 AM
+cell_09.png
+26.82 KiB
+5 minutes ago
+gradient_05.webp
+6.59 KiB
+5 minutes ago
+gradient_06.jpg
+32.3 KiB
+5 minutes ago
+landscape_01.jpg
+77.04 KiB
+5 minutes ago
+life_10.png
+63.52 KiB
+5 minutes ago
+mandelbrot_03.png
+530.19 KiB
+5 minutes ago
+portrait_02.jpg
+63.52 KiB
+5 minutes ago
+square_04.png
+6.23 KiB
+5 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:21
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 036_rename_arrow
+Preview
+Auto increment number
+%A
+Full name
+%F
+Name
+%N
+Extension
+%E
+Date
+%D
+Time
+%T
+Size
+%S
+8:22
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 037_task_archive_1
+ARCHIVE  One file
+#1  NOT STARTED   
+note.txt
+Remove
+CLEAR
+8:22
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 038_task_archive_p0
+Archive
+Cancel
+note.txt
+Zip
+Deflate
+Normal
+ZipCrypto
+Enter the key
+Re-enter
+Remember
+Delete source
+Split length (Minimum 64KB)
+MiB
+Comment
+CANCEL
+OK
+8:22
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 039_task_archive_p1
+Archive
+Cancel
+note.txt
+Zip
+Deflate
+Normal
+ZipCrypto
+Enter the key
+Re-enter
+Remember
+Delete source
+Split length (Minimum 64KB)
+MiB
+Comment
+CANCEL
+OK
+8:22
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 040_task_archive_tap0_notetxt
+Archive
+Cancel
+note.txt
+Zip
+Deflate
+Normal
+ZipCrypto
+Enter the key
+Re-enter
+Remember
+Delete source
+Split length (Minimum 64KB)
+MiB
+Comment
+CANCEL
+OK
+8:22
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+Back
+Switch input method
+
+## 041_task_encrypt_1
+ENCRYPT  One file
+#2  NOT STARTED   
+note.txt
+Remove
+ARCHIVE  One file
+#1  NOT STARTED   
+note.txt
+Remove
+CLEAR
+8:22
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 042_task_encrypt_p0
+Bookmarks
+Internal storage/Test69/Docs
+11 files
+Task list
+Menu
+code.kt
+116 B
+6 minutes ago
+data.json
+107 B
+Thursday, 8:15 AM
+document.pdf
+844 B
+6 minutes ago
+font.ttf
+741.91 KiB
+6 minutes ago
+long_text.txt
+74.66 KiB
+6 minutes ago
+note.txt
+100 B
+6 minutes ago
+page.html
+166 B
+6 minutes ago
+readme.md
+38 B
+Feb 3, 2024, 10:11 AM
+sample.db
+12 KiB
+6 minutes ago
+script.sh
+39 B
+6 minutes ago
+table.csv
+587 B
+Jun 7, 2025, 8:09 AM
+Tab menu
+Docs
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  DOCS
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:23
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 043_task_encrypt_p1
+Bookmarks
+Internal storage/Test69/Docs
+11 files
+Task list
+Menu
+code.kt
+116 B
+6 minutes ago
+data.json
+107 B
+Thursday, 8:15 AM
+document.pdf
+844 B
+6 minutes ago
+font.ttf
+741.91 KiB
+6 minutes ago
+long_text.txt
+74.66 KiB
+6 minutes ago
+note.txt
+100 B
+6 minutes ago
+page.html
+166 B
+6 minutes ago
+readme.md
+38 B
+Feb 3, 2024, 10:11 AM
+sample.db
+12 KiB
+6 minutes ago
+script.sh
+39 B
+6 minutes ago
+table.csv
+587 B
+Jun 7, 2025, 8:09 AM
+Tab menu
+Docs
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  DOCS
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:23
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 044_task_encrypt_tap0_Bookmarks
+Bookmarks
+Internal storage/Test69/Docs
+11 files
+Task list
+Menu
+code.kt
+116 B
+6 minutes ago
+data.json
+107 B
+Thursday, 8:15 AM
+document.pdf
+844 B
+6 minutes ago
+font.ttf
+741.91 KiB
+6 minutes ago
+long_text.txt
+74.66 KiB
+6 minutes ago
+note.txt
+100 B
+6 minutes ago
+page.html
+166 B
+6 minutes ago
+readme.md
+38 B
+Feb 3, 2024, 10:11 AM
+sample.db
+12 KiB
+6 minutes ago
+script.sh
+39 B
+6 minutes ago
+table.csv
+587 B
+Jun 7, 2025, 8:09 AM
+Tab menu
+Docs
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  DOCS
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Bookmarks
+Menu
+Home
+…/user/0/com.mixplorer/home
+Internal storage
+7.73 GiB,  6.56 GiB Free
+/storage/emulated/0
+Root
+834.29 MiB,  48.03 MiB Free
+Download
+/storage/emulated/0/Download
+Audio
+content://mix/audio
+Video
+content://mix/video
+Image
+content://mix/image
+APK
+content://mix/apk
+Archive
+content://mix/archive
+Document
+content://mix/document
+App
+content://mix/app
+All Files
+content://mix/all
+Recent
+content://mix/recent
+Recycle bin
+content://mix/trash
+8:23
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 045_task_extract_1
+EXTRACT  One file
+#3  NOT STARTED   
+files.zip
+Remove
+ENCRYPT  One file
+#2  NOT STARTED   
+note.txt
+Remove
+ARCHIVE  One file
+#1  NOT STARTED   
+note.txt
+Remove
+CLEAR
+8:23
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 046_task_extract_p0
+Extract
+Cancel
+To
+Separate folder
+Current folder
+Delete source
+Remember
+OK
+8:23
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 047_task_extract_p1
+Bookmarks
+Internal storage/Test69/Archives
+3 files
+Task list
+Menu
+files.7z
+522 B
+7 minutes ago
+files.tar.gz
+294 B
+7 minutes ago
+files.zip
+1.73 KiB
+7 minutes ago
+Tab menu
+Archives
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  ARCHIVES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:23
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 048_task_extract_p2
+Bookmarks
+Internal storage/Test69/Archives
+3 files
+Task list
+Menu
+files.7z
+522 B
+7 minutes ago
+files.tar.gz
+294 B
+7 minutes ago
+files.zip
+1.73 KiB
+7 minutes ago
+Tab menu
+Archives
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  ARCHIVES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:23
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 049_task_extract_tap0_Bookmarks
+Bookmarks
+Internal storage/Test69/Archives
+3 files
+Task list
+Menu
+files.7z
+522 B
+7 minutes ago
+files.tar.gz
+294 B
+7 minutes ago
+files.zip
+1.73 KiB
+7 minutes ago
+Tab menu
+Archives
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  ARCHIVES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Bookmarks
+Menu
+Home
+…/user/0/com.mixplorer/home
+Internal storage
+7.73 GiB,  6.56 GiB Free
+/storage/emulated/0
+Root
+834.29 MiB,  48.03 MiB Free
+Download
+/storage/emulated/0/Download
+Audio
+content://mix/audio
+Video
+content://mix/video
+Image
+content://mix/image
+APK
+content://mix/apk
+Archive
+content://mix/archive
+Document
+content://mix/document
+App
+content://mix/app
+All Files
+content://mix/all
+Recent
+content://mix/recent
+Recycle bin
+content://mix/trash
+8:23
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 050_task_convert_zip_1
+CONVERT  One file
+#4  NOT STARTED   
+files.zip
+Remove
+EXTRACT  One file
+#3  NOT STARTED   
+files.zip
+Remove
+ENCRYPT  One file
+#2  NOT STARTED   
+note.txt
+Remove
+ARCHIVE  One file
+#1  NOT STARTED   
+note.txt
+Remove
+CLEAR
+8:24
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 051_task_convert_zip_p0
+Bookmarks
+Internal storage/Test69/Archives
+3 files
+Task list
+Menu
+files.7z
+522 B
+7 minutes ago
+files.tar.gz
+294 B
+7 minutes ago
+files.zip
+1.73 KiB
+7 minutes ago
+Tab menu
+Archives
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  ARCHIVES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:24
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 052_task_convert_zip_p1
+Bookmarks
+Internal storage/Test69/Archives
+3 files
+Task list
+Menu
+files.7z
+522 B
+7 minutes ago
+files.tar.gz
+294 B
+7 minutes ago
+files.zip
+1.73 KiB
+7 minutes ago
+Tab menu
+Archives
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  ARCHIVES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:24
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 053_task_convert_zip_tap0_Bookmarks
+Bookmarks
+Internal storage/Test69/Archives
+3 files
+Task list
+Menu
+files.7z
+522 B
+7 minutes ago
+files.tar.gz
+294 B
+7 minutes ago
+files.zip
+1.73 KiB
+7 minutes ago
+Tab menu
+Archives
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  ARCHIVES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Bookmarks
+Menu
+Home
+…/user/0/com.mixplorer/home
+Internal storage
+7.73 GiB,  6.56 GiB Free
+/storage/emulated/0
+Root
+834.29 MiB,  48.03 MiB Free
+Download
+/storage/emulated/0/Download
+Audio
+content://mix/audio
+Video
+content://mix/video
+Image
+content://mix/image
+APK
+content://mix/apk
+Archive
+content://mix/archive
+Document
+content://mix/document
+App
+content://mix/app
+All Files
+content://mix/all
+Recent
+content://mix/recent
+Recycle bin
+content://mix/trash
+8:24
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 054_task_convert_image_1
+CONVERT  One file
+#5  NOT STARTED   
+landscape_01.jpg
+Remove
+CONVERT  One file
+#4  NOT STARTED   
+files.zip
+Remove
+EXTRACT  One file
+#3  NOT STARTED   
+files.zip
+Remove
+ENCRYPT  One file
+#2  NOT STARTED   
+note.txt
+Remove
+ARCHIVE  One file
+#1  NOT STARTED   
+note.txt
+Remove
+CLEAR
+8:24
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 055_task_convert_image_p0
+Convert
+Cancel
+To:
+PNG
+WEBP
+8:24
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 056_task_convert_image_p1
+Bookmarks
+Internal storage/Test69/Pictures
+10 files
+Task list
+Menu
+animated_08.gif
+97.44 KiB
+8 minutes ago
+bars_07.jpg
+10.19 KiB
+Jan 2, 3:04 AM
+cell_09.png
+26.82 KiB
+8 minutes ago
+gradient_05.webp
+6.59 KiB
+8 minutes ago
+gradient_06.jpg
+32.3 KiB
+8 minutes ago
+landscape_01.jpg
+77.04 KiB
+8 minutes ago
+life_10.png
+63.52 KiB
+8 minutes ago
+mandelbrot_03.png
+530.19 KiB
+8 minutes ago
+portrait_02.jpg
+63.52 KiB
+8 minutes ago
+square_04.png
+6.23 KiB
+8 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:24
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 057_task_convert_image_p2
+Bookmarks
+Internal storage/Test69/Pictures
+10 files
+Task list
+Menu
+animated_08.gif
+97.44 KiB
+8 minutes ago
+bars_07.jpg
+10.19 KiB
+Jan 2, 3:04 AM
+cell_09.png
+26.82 KiB
+8 minutes ago
+gradient_05.webp
+6.59 KiB
+8 minutes ago
+gradient_06.jpg
+32.3 KiB
+8 minutes ago
+landscape_01.jpg
+77.04 KiB
+8 minutes ago
+life_10.png
+63.52 KiB
+8 minutes ago
+mandelbrot_03.png
+530.19 KiB
+8 minutes ago
+portrait_02.jpg
+63.52 KiB
+8 minutes ago
+square_04.png
+6.23 KiB
+8 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:24
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 058_task_convert_image_tap0_Bookmarks
+Bookmarks
+Internal storage/Test69/Pictures
+10 files
+Task list
+Menu
+animated_08.gif
+97.44 KiB
+8 minutes ago
+bars_07.jpg
+10.19 KiB
+Jan 2, 3:04 AM
+cell_09.png
+26.82 KiB
+8 minutes ago
+gradient_05.webp
+6.59 KiB
+8 minutes ago
+gradient_06.jpg
+32.3 KiB
+8 minutes ago
+landscape_01.jpg
+77.04 KiB
+8 minutes ago
+life_10.png
+63.52 KiB
+8 minutes ago
+mandelbrot_03.png
+530.19 KiB
+8 minutes ago
+portrait_02.jpg
+63.52 KiB
+8 minutes ago
+square_04.png
+6.23 KiB
+8 minutes ago
+Tab menu
+Pictures
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  PICTURES
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Bookmarks
+Menu
+Home
+…/user/0/com.mixplorer/home
+Internal storage
+7.73 GiB,  6.56 GiB Free
+/storage/emulated/0
+Root
+834.29 MiB,  48.03 MiB Free
+Download
+/storage/emulated/0/Download
+Audio
+content://mix/audio
+Video
+content://mix/video
+Image
+content://mix/image
+APK
+content://mix/apk
+Archive
+content://mix/archive
+Document
+content://mix/document
+App
+content://mix/app
+All Files
+content://mix/all
+Recent
+content://mix/recent
+Recycle bin
+content://mix/trash
+8:24
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 059_task_convert_text_1
+CONVERT  One file
+#6  NOT STARTED   
+note.txt
+Remove
+CONVERT  One file
+#5  NOT STARTED   
+landscape_01.jpg
+Remove
+CONVERT  One file
+#4  NOT STARTED   
+files.zip
+Remove
+EXTRACT  One file
+#3  NOT STARTED   
+files.zip
+Remove
+ENCRYPT  One file
+#2  NOT STARTED   
+note.txt
+Remove
+ARCHIVE  One file
+#1  NOT STARTED   
+note.txt
+Remove
+CLEAR
+8:25
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 060_task_convert_text_p0
+Convert
+Cancel
+Letter
+12
+/path/to/font.ttf
+To:
+PDF
+8:25
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 061_task_convert_text_p1
+Bookmarks
+Internal storage/Test69/Docs
+11 files
+Task list
+Menu
+code.kt
+116 B
+9 minutes ago
+data.json
+107 B
+Thursday, 8:15 AM
+document.pdf
+844 B
+9 minutes ago
+font.ttf
+741.91 KiB
+9 minutes ago
+long_text.txt
+74.66 KiB
+9 minutes ago
+note.txt
+100 B
+9 minutes ago
+page.html
+166 B
+9 minutes ago
+readme.md
+38 B
+Feb 3, 2024, 10:11 AM
+sample.db
+12 KiB
+9 minutes ago
+script.sh
+39 B
+9 minutes ago
+table.csv
+587 B
+Jun 7, 2025, 8:09 AM
+Tab menu
+Docs
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  DOCS
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:25
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 062_task_convert_text_p2
+Bookmarks
+Internal storage/Test69/Docs
+11 files
+Task list
+Menu
+code.kt
+116 B
+9 minutes ago
+data.json
+107 B
+Thursday, 8:15 AM
+document.pdf
+844 B
+9 minutes ago
+font.ttf
+741.91 KiB
+9 minutes ago
+long_text.txt
+74.66 KiB
+9 minutes ago
+note.txt
+100 B
+9 minutes ago
+page.html
+166 B
+9 minutes ago
+readme.md
+38 B
+Feb 3, 2024, 10:11 AM
+sample.db
+12 KiB
+9 minutes ago
+script.sh
+39 B
+9 minutes ago
+table.csv
+587 B
+Jun 7, 2025, 8:09 AM
+Tab menu
+Docs
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  DOCS
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:25
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 063_task_convert_text_tap0_Bookmarks
+Bookmarks
+Internal storage/Test69/Docs
+11 files
+Task list
+Menu
+code.kt
+116 B
+9 minutes ago
+data.json
+107 B
+Thursday, 8:15 AM
+document.pdf
+844 B
+9 minutes ago
+font.ttf
+741.91 KiB
+9 minutes ago
+long_text.txt
+74.66 KiB
+9 minutes ago
+note.txt
+100 B
+9 minutes ago
+page.html
+166 B
+9 minutes ago
+readme.md
+38 B
+Feb 3, 2024, 10:11 AM
+sample.db
+12 KiB
+9 minutes ago
+script.sh
+39 B
+9 minutes ago
+table.csv
+587 B
+Jun 7, 2025, 8:09 AM
+Tab menu
+Docs
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  DOCS
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Bookmarks
+Menu
+Home
+…/user/0/com.mixplorer/home
+Internal storage
+7.73 GiB,  6.56 GiB Free
+/storage/emulated/0
+Root
+834.29 MiB,  48.03 MiB Free
+Download
+/storage/emulated/0/Download
+Audio
+content://mix/audio
+Video
+content://mix/video
+Image
+content://mix/image
+APK
+content://mix/apk
+Archive
+content://mix/archive
+Document
+content://mix/document
+App
+content://mix/app
+All Files
+content://mix/all
+Recent
+content://mix/recent
+Recycle bin
+content://mix/trash
+8:25
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 064_task_sign_1
+SIGN  One file
+#7  NOT STARTED   
+sample_app.apk
+Remove
+CONVERT  One file
+#6  NOT STARTED   
+note.txt
+Remove
+CONVERT  One file
+#5  NOT STARTED   
+landscape_01.jpg
+Remove
+CONVERT  One file
+#4  NOT STARTED   
+files.zip
+Remove
+EXTRACT  One file
+#3  NOT STARTED   
+files.zip
+Remove
+ENCRYPT  One file
+#2  NOT STARTED   
+note.txt
+Remove
+ARCHIVE  One file
+#1  NOT STARTED   
+note.txt
+Remove
+CLEAR
+8:25
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 065_task_sign_p0
+Choose
+Cancel
+V1
+V2
+V3
+Custom
+Auto
+PLATFORM
+MEDIA
+SHARED
+TESTKEY
+8:26
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 066_task_sign_p1
+Choose
+Cancel
+V1
+V2
+V3
+Custom
+Auto
+PLATFORM
+MEDIA
+SHARED
+TESTKEY
+8:26
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 067_task_sign_tap0_V1
+Choose
+Cancel
+V1
+V2
+V3
+Custom
+Auto
+PLATFORM
+MEDIA
+SHARED
+TESTKEY
+8:26
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 068_paste_1
+File Exists (26s)
+bars_07.jpg
+/storage/emulated/0/Test69/Dup2
+Dec 25, 2026 8:26 AM
+100 B
+Replace with:
+/storage/emulated/0/Test69/Pictures/bars_07.jpg
+Jan 2, 2026 3:04 AM
+10.19 KiB
+If they are not equal
+Resume
+Resume copying the current file.
+Skip
+Skip the current file.
+Keep both
+The new file will be renamed.
+New name
+Set a custom name.
+Remember
+ABORT
+8:26
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 069_paste_p0
+File Exists (22s)
+bars_07.jpg
+/storage/emulated/0/Test69/Dup2
+Dec 25, 2026 8:26 AM
+100 B
+Replace with:
+/storage/emulated/0/Test69/Pictures/bars_07.jpg
+Jan 2, 2026 3:04 AM
+10.19 KiB
+If they are not equal
+Resume
+Resume copying the current file.
+Skip
+Skip the current file.
+Keep both
+The new file will be renamed.
+New name
+Set a custom name.
+Remember
+ABORT
+8:26
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 070_paste_p1
+File Exists (20s)
+bars_07.jpg
+/storage/emulated/0/Test69/Dup2
+Dec 25, 2026 8:26 AM
+100 B
+Replace with:
+/storage/emulated/0/Test69/Pictures/bars_07.jpg
+Jan 2, 2026 3:04 AM
+10.19 KiB
+If they are not equal
+Resume
+Resume copying the current file.
+Skip
+Skip the current file.
+Keep both
+The new file will be renamed.
+New name
+Set a custom name.
+Remember
+ABORT
+8:27
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 071_paste_p2
+File Exists (17s)
+bars_07.jpg
+/storage/emulated/0/Test69/Dup2
+Dec 25, 2026 8:26 AM
+100 B
+Replace with:
+/storage/emulated/0/Test69/Pictures/bars_07.jpg
+Jan 2, 2026 3:04 AM
+10.19 KiB
+If they are not equal
+Resume
+Resume copying the current file.
+Skip
+Skip the current file.
+Keep both
+The new file will be renamed.
+New name
+Set a custom name.
+Remember
+ABORT
+8:27
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 072_menu_of_image_p0
+Back
+portrait_02.jpg
+9/10 - 120%
+Menu
+Previous
+Next
+
+## 073_menu_of_image_p1
+Back
+portrait_02.jpg
+9/10 - 120%
+Menu
+Previous
+Next
+
+## 074_menu_of_code_p0
+Save as…
+Find…
+Replace…
+Highlight as…
+Font size
+Share
+Print
+Add to Home screen
+Insert color
+Reload
+8:28
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 075_menu_of_code_p1
+Exit
+code.kt
+⬆
+ctrl
+alt
+↠
+◁
+▷
+△
+▽
+▲UTF-8
+▲Ln 1:1|8 Sel 0:0 Ch 0|116 2131624260
+▲INS
+8:28
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 076_menu_of_code_p2
+Exit
+code.kt
+⬆
+ctrl
+alt
+↠
+◁
+▷
+△
+▽
+▲UTF-8
+▲Ln 1:1|8 Sel 0:0 Ch 0|116 2131624260
+▲INS
+8:28
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 077_menu_of_video_p0
+Rotate
+Subtitle…
+Share
+Delete
+Orientation by…
+Checked
+Resume on start
+Speed
+Properties
+Metadata
+Checked
+Auto-hide controls
+Playlist
+Cast
+
+## 078_menu_of_video_p1
+Rotate
+Subtitle…
+Share
+Delete
+Orientation by…
+Checked
+Resume on start
+Speed
+Properties
+Metadata
+Checked
+Auto-hide controls
+Playlist
+Cast
+
+## 079_menu_of_db_p0
+Custom Query…
+Import
+Export
+8:29
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 080_menu_of_db_p1
+Exit
+people
+3 : 30
+id
+name
+age
+1
+Person 0
+20
+2
+Person 1
+21
+3
+Person 2
+22
+4
+Person 3
+23
+5
+Person 4
+24
+6
+Person 5
+25
+7
+Person 6
+26
+8
+Person 7
+27
+9
+Person 8
+28
+10
+Person 9
+29
+11
+Person 10
+30
+12
+Person 11
+31
+13
+Person 12
+32
+14
+Person 13
+33
+15
+Person 14
+34
+16
+Person 15
+35
+17
+Person 16
+36
+18
+Person 17
+37
+19
+Person 18
+38
+20
+Person 19
+39
+8:29
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 081_menu_of_db_p2
+Exit
+people
+3 : 30
+id
+name
+age
+11
+Person 10
+30
+12
+Person 11
+31
+13
+Person 12
+32
+14
+Person 13
+33
+15
+Person 14
+34
+16
+Person 15
+35
+17
+Person 16
+36
+18
+Person 17
+37
+19
+Person 18
+38
+20
+Person 19
+39
+21
+Person 20
+40
+22
+Person 21
+41
+23
+Person 22
+42
+24
+Person 23
+43
+25
+Person 24
+44
+26
+Person 25
+45
+27
+Person 26
+46
+28
+Person 27
+47
+29
+Person 28
+48
+30
+Person 29
+49
+8:29
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 082_menu_of_db_p3
+Exit
+people
+3 : 30
+id
+name
+age
+11
+Person 10
+30
+12
+Person 11
+31
+13
+Person 12
+32
+14
+Person 13
+33
+15
+Person 14
+34
+16
+Person 15
+35
+17
+Person 16
+36
+18
+Person 17
+37
+19
+Person 18
+38
+20
+Person 19
+39
+21
+Person 20
+40
+22
+Person 21
+41
+23
+Person 22
+42
+24
+Person 23
+43
+25
+Person 24
+44
+26
+Person 25
+45
+27
+Person 26
+46
+28
+Person 27
+47
+29
+Person 28
+48
+30
+Person 29
+49
+8:29
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 083_menu_of_pdf_p0
+Undo
+Lock
+Tools
+Filter
+Servers
+Execute
+Open in terminal
+Settings
+Exit
+8:30
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 084_menu_of_pdf_p1
+Bookmarks
+Internal storage/Test69/Docs
+11 files
+Menu
+code.kt
+116 B
+14 minutes ago
+data.json
+107 B
+Thursday, 8:15 AM
+document.pdf
+844 B
+14 minutes ago
+font.ttf
+741.91 KiB
+14 minutes ago
+long_text.txt
+74.66 KiB
+14 minutes ago
+note.txt
+100 B
+14 minutes ago
+page.html
+166 B
+14 minutes ago
+readme.md
+38 B
+Feb 3, 2024, 10:11 AM
+sample.db
+12 KiB
+14 minutes ago
+script.sh
+39 B
+14 minutes ago
+table.csv
+587 B
+Jun 7, 2025, 8:09 AM
+Tab menu
+Docs
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  DOCS
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:30
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 085_menu_of_pdf_p2
+Bookmarks
+Internal storage/Test69/Docs
+11 files
+Menu
+code.kt
+116 B
+14 minutes ago
+data.json
+107 B
+Thursday, 8:15 AM
+document.pdf
+844 B
+14 minutes ago
+font.ttf
+741.91 KiB
+14 minutes ago
+long_text.txt
+74.66 KiB
+14 minutes ago
+note.txt
+100 B
+14 minutes ago
+page.html
+166 B
+14 minutes ago
+readme.md
+38 B
+Feb 3, 2024, 10:11 AM
+sample.db
+12 KiB
+14 minutes ago
+script.sh
+39 B
+14 minutes ago
+table.csv
+587 B
+Jun 7, 2025, 8:09 AM
+Tab menu
+Docs
+◁
+Breadcrumb
+⌂
+»  TEST69
+»  DOCS
+•••
+Search
+View
+Add
+Refresh
+Sort
+Select all
+8:30
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
