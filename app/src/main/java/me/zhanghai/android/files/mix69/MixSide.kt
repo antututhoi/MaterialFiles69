@@ -19,6 +19,7 @@ import me.zhanghai.android.files.filelist.toUserFriendlyString
 import me.zhanghai.android.files.mod69.Mod69Bin
 import me.zhanghai.android.files.navigation.BookmarkDirectories
 import me.zhanghai.android.files.navigation.BookmarkDirectory
+import me.zhanghai.android.files.provider.linux.isLinuxPath
 import me.zhanghai.android.files.settings.Settings
 import me.zhanghai.android.files.storage.Storages
 import me.zhanghai.android.files.util.valueCompat
@@ -98,7 +99,7 @@ class MixSide(private val s: MixFragment) : LinearLayout(s.ctx) {
             setOnClickListener { if (MixPrefs.drawerHistory) show(!history) }
         }
         header.addView(block, lp(0, MATCH, 1f))
-        menu = context.barButton(R.drawable.mix_ic_filter_list, "Menu", mc(C.TITLE_ICON), 21f) { if (history) clearHistory() else menu(it) }
+        menu = context.barButton(R.drawable.mix_ic_menu_down, "Menu", mc(C.TITLE_ICON), 21f) { if (history) clearHistory() else menu(it) }
         header.addView(menu, lp(dp(50), MATCH))
         val low = MixPrefs.bottomBar
         topSpace.setBackgroundColor(mc(if (low) C.BG else C.TITLE_BAR))
@@ -139,7 +140,7 @@ class MixSide(private val s: MixFragment) : LinearLayout(s.ctx) {
     private fun show(h: Boolean) {
         history = h
         title.text = if (h) "History" else "Bookmarks"
-        menu.setImageDrawable(context.mixIcon(if (h) R.drawable.mix_ic_clear_all else R.drawable.mix_ic_filter_list, mc(C.TITLE_ICON)))
+        menu.setImageDrawable(context.mixIcon(if (h) R.drawable.mix_ic_clear_all else R.drawable.mix_ic_menu_down, mc(C.TITLE_ICON)))
         menu.contentDescription = if (h) "Clear" else "Menu"
         load()
         list.scrollToPosition(if (MixPrefs.drawerBottom) (rows.size - 1).coerceAtLeast(0) else 0)
@@ -208,7 +209,7 @@ class MixSide(private val s: MixFragment) : LinearLayout(s.ctx) {
             place = MixPlace.of(b.path)
             icon = if (MixSkin.current.tiles) R.drawable.mix_ic_bookmark else R.drawable.mix_ic_favorite
             tile = 0xFF0E9F9A.toInt()
-            detail = b.path.toUserFriendlyString()
+            detail = if (b.path.isLinuxPath) b.path.toString() else MixPlace.long(b.path)
             bookmark = b
         }
         fun cat(id: String) = Entry("cat", id).apply {
@@ -216,7 +217,12 @@ class MixSide(private val s: MixFragment) : LinearLayout(s.ctx) {
             place = MixPlace.ofCategory(id)
             icon = MixCategory.icon(id)
             tile = MixCategory.tile(id)
-            detail = "All ${MixCategory.title(id).lowercase()} files on the phone"
+            detail = when (id) {
+                MixCategory.ALL -> "Everything on the phone"
+                MixCategory.RECENT -> "The newest files"
+                MixCategory.APP -> "Installed apps"
+                else -> "All of this kind"
+            }
         }
         fun bin() = Entry("bin", "bin").apply {
             title = "Recycle bin"
@@ -249,11 +255,18 @@ class MixSide(private val s: MixFragment) : LinearLayout(s.ctx) {
             val at = out.indexOfFirst { it.kind == "bin" }
             if (at >= 0) out.add(at, mark(b)) else out.add(mark(b))
         }
+        // All Files and Recent stand between the own folders and the bin until they are moved or removed
+        for (id in listOf(MixCategory.ALL, MixCategory.RECENT)) if (out.none { it.kind == "cat" && it.id == id } && "cat:$id" !in gone) {
+            val at = out.indexOfFirst { it.kind == "bin" }
+            if (at >= 0) out.add(at, cat(id)) else out.add(cat(id))
+        }
         if (out.none { it.kind == "bin" } && "bin" !in gone) out += bin()
         return out
     }
 
-    private fun store(l: List<Entry>, removed: List<String> = order().filter { it.optString("k") == "x" }.map { it.optString("i") }) {
+    private fun removed(): List<String> = order().filter { it.optString("k") == "x" }.map { it.optString("i") }
+
+    private fun store(l: List<Entry>, removed: List<String> = removed()) {
         val a = JSONArray(l.map { e ->
             JSONObject().put("k", e.kind).put("i", e.id).apply {
                 if (e.kind == "sec") put("t", e.title).put("f", e.folded)
@@ -401,12 +414,16 @@ class MixSide(private val s: MixFragment) : LinearLayout(s.ctx) {
                 store(all.filter { it !== e })
                 load()
             }
-            "sec", "cat" -> {
+            "sec" -> {
                 store(all.filter { it !== e })
                 load()
             }
+            "cat" -> {
+                store(all.filter { it !== e }, removed() + "cat:${e.id}")
+                load()
+            }
             "bin" -> {
-                store(all.filter { it !== e }, listOf("bin"))
+                store(all.filter { it !== e }, removed() + "bin")
                 load()
             }
             "st" -> c.ask("Remove", "\"${e.title}\" is taken out of the app. Nothing on it is deleted.", "Remove") {
@@ -472,7 +489,7 @@ class MixSide(private val s: MixFragment) : LinearLayout(s.ctx) {
                     context.mixText(more, 10.5f, mc(C.DIM), false, if (e.kind == "his") 6 else 4), lp(MATCH, WRAP).apply { topMargin = dp(3) },
                 )
             }
-            r.minimumHeight = dp(if (e.kind == "sec") 42 else 40)
+            r.minimumHeight = dp(if (e.kind == "sec") 44 else 42)
             r.addView(texts, lp(0, WRAP, 1f))
             r.setOnClickListener { open(e) }
             r.setOnLongClickListener {

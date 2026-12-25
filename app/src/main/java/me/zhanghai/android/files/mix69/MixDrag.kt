@@ -49,6 +49,101 @@ object MixDrag {
         }
     }
 
+    /** A row that is used for another file must not stay lit. */
+    fun unlight(v: View) = light(v, false)
+
+    /**
+     * Files held at the top or bottom edge move the list, faster the closer they are to the edge; held at the left or right
+     * edge they open the tab next to this one.
+     */
+    class Edge(private val area: View, private val pane: (x: Int, y: Int) -> MixPane?, private val tab: (Int) -> Unit) {
+        private var on = false
+        private var x = 0
+        private var y = 0
+        private var speed = 0f
+        private var rest = 0f
+        private var last = 0L
+        private var lit: View? = null
+        private var side = 0
+
+        fun event(e: DragEvent, rootX: Int, rootY: Int) {
+            when (e.action) {
+                DragEvent.ACTION_DRAG_LOCATION -> {
+                    x = rootX + e.x.toInt()
+                    y = rootY + e.y.toInt()
+                    move()
+                }
+                DragEvent.ACTION_DRAG_ENDED, DragEvent.ACTION_DROP, DragEvent.ACTION_DRAG_EXITED -> stop()
+            }
+        }
+
+        private fun move() {
+            val p = IntArray(2)
+            area.getLocationOnScreen(p)
+            val zone = minOf(area.dp(96), area.height / 4).coerceAtLeast(1)
+            val up = p[1] + zone - y
+            val down = y - (p[1] + area.height - zone)
+            val part = maxOf(up, down).toFloat() / zone
+            // pixels per second; over the bars it is as fast as it gets
+            val fast = area.dp(150) + area.dp(1900) * part.coerceIn(0f, 1.25f) * part.coerceIn(0f, 1.25f)
+            speed = if (part <= 0) 0f else if (up > down) -fast else fast
+            if (speed != 0f && !on) {
+                on = true
+                last = 0
+                area.postOnAnimation(step)
+            } else if (speed == 0f) {
+                on = false
+                lit?.let { light(it, false) }
+                lit = null
+            }
+            val s = if (x < p[0] + area.dp(14)) -1 else if (x > p[0] + area.width - area.dp(14)) 1 else 0
+            if (s != side) {
+                side = s
+                area.removeCallbacks(turn)
+                if (s != 0) area.postDelayed(turn, 650)
+            }
+        }
+
+        private val turn = object : Runnable {
+            override fun run() {
+                if (side == 0) return
+                tab(side)
+                area.postDelayed(this, 1200)
+            }
+        }
+
+        private val step = object : Runnable {
+            override fun run() {
+                if (!on) return
+                val now = android.os.SystemClock.uptimeMillis()
+                val t = if (last == 0L) 16 else (now - last).coerceAtMost(50)
+                last = now
+                rest += speed * t / 1000f
+                val d = rest.toInt()
+                rest -= d
+                val p = pane(x, y)
+                if (p != null && d != 0 && p.scrollBy(d)) {
+                    // the finger may not move: light the folder that came under it
+                    val v = p.folderAt(x, y)
+                    if (v !== lit) {
+                        lit?.let { light(it, false) }
+                        v?.let { light(it, true) }
+                        lit = v
+                    }
+                }
+                area.postOnAnimation(this)
+            }
+        }
+
+        fun stop() {
+            on = false
+            side = 0
+            area.removeCallbacks(turn)
+            lit?.let { light(it, false) }
+            lit = null
+        }
+    }
+
     private fun light(v: View, on: Boolean) {
         if (on) {
             if (v.getTag(R.id.mod69_drag_keep) == null) v.setTag(R.id.mod69_drag_keep, arrayOf<Drawable?>(v.background))

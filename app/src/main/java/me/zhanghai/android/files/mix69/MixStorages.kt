@@ -61,10 +61,10 @@ object MixStorages {
             if (!s.isVisible) continue
             val id = "st:" + s.id
             val place = runCatching { s.path?.let { MixPlace.of(it) } }.getOrNull().orEmpty()
-            val name = MixStorage.nameOf(s.getName(c), place)
+            val name = MixStorage.nameOf(s.getName(c), runCatching { s.path }.getOrNull())
             out += when (s) {
                 is PrimaryStorageVolume -> Item(id, name, place, if (MixSkin.current.tiles) R.drawable.mix_ic_phone_android else R.drawable.mix_ic_sd_card, TEAL, s.description, false, s)
-                is FileSystemRoot -> Item(id, name, place, R.drawable.mix_ic_tag, TEAL, "", false, s)
+                is FileSystemRoot -> Item(id, name, place, if (MixSkin.current.tiles) R.drawable.mix_ic_tag else R.drawable.mix_ic_phone_root, TEAL, "", false, s)
                 is DeviceStorage -> Item(id, name, place, R.drawable.mix_ic_storage, TEAL, s.description, false, s)
                 is SmbServer -> Item(id, name, place, R.drawable.mix_ic_lan, 0xFF6C86A8.toInt(), s.description, true, s)
                 is FtpServer -> Item(id, name, place, R.drawable.mix_ic_computer, 0xFF6C86A8.toInt(), s.description, true, s)
@@ -73,7 +73,7 @@ object MixStorages {
                 is DocumentTree -> {
                     val a = s.uri.value.authority.orEmpty()
                     val cloud = !a.startsWith("com.android.")
-                    Item(id, name, place, if (cloud) R.drawable.mix_ic_cloud else R.drawable.mix_ic_usb, 0xFF4E9FD1.toInt(), a, true, s)
+                    Item(id, name, place, if (cloud) R.drawable.mix_ic_cloud else R.drawable.mix_ic_usb, 0xFF4E9FD1.toInt(), if (cloud) source(c, a, s) else a, true, s)
                 }
                 is ExternalStorageShortcut -> Item(id, name, place, R.drawable.mix_ic_folder, TEAL, s.description, false, s)
                 else -> Item(id, name, place, R.drawable.mix_ic_folder, TEAL, s.description, true, s)
@@ -86,7 +86,21 @@ object MixStorages {
                 out.add((at + i).coerceAtMost(out.size), Item("vol:$path", v.getDescriptionCompat(c), path, R.drawable.mix_ic_sd_card, TEAL, path, false, null))
             }
         }
-        return out
+        // like MiXplorer: phone, SD card, Root, then clouds and servers
+        fun rank(i: Item) = when {
+            i.network -> 3
+            i.place == "/" -> 2
+            i.storage is PrimaryStorageVolume -> 0
+            else -> 1
+        }
+        return out.sortedBy { rank(it) }
+    }
+
+    /** Second line of a cloud: the app it comes from. */
+    private fun source(c: Context, authority: String, s: DocumentTree): String {
+        val label = runCatching { c.packageManager.resolveContentProvider(authority, 0)?.applicationInfo?.loadLabel(c.packageManager)?.toString() }.getOrNull()
+        val rest = runCatching { android.provider.DocumentsContract.getTreeDocumentId(s.uri.value) }.getOrNull().orEmpty().takeIf { it.length < 60 && !it.contains('=') }
+        return listOfNotNull(label ?: authority, rest?.trimEnd('/')?.ifEmpty { null }).joinToString("  ")
     }
 
     fun open(s: MixFragment, item: Item, tab: Boolean = false) {

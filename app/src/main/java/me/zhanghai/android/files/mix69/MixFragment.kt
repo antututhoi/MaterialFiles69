@@ -103,6 +103,7 @@ class MixFragment : Fragment() {
     private lateinit var statusSpace: View
     private lateinit var navSpace: View
     private val pages = Pages()
+    private var edge: MixDrag.Edge? = null
     private val main = Handler(Looper.getMainLooper())
     val ctx: Context get() = requireContext()
 
@@ -189,7 +190,14 @@ class MixFragment : Fragment() {
             setScrimColor(0xAA000000.toInt())
             drawerElevation = dp(if (MixSkin.current.isLight) 8 else 0).toFloat()
         }
-        root = LinearLayout(ctx).apply { orientation = LinearLayout.VERTICAL }
+        root = object : LinearLayout(ctx) {
+            override fun dispatchDragEvent(e: android.view.DragEvent): Boolean {
+                val p = IntArray(2)
+                getLocationOnScreen(p)
+                edge?.event(e, p[0], p[1])
+                return super.dispatchDragEvent(e)
+            }
+        }.apply { orientation = LinearLayout.VERTICAL }
         drawer.addView(root, DrawerLayout.LayoutParams(MATCH, MATCH))
         side = MixSide(this)
         val screenW = resources.displayMetrics.widthPixels
@@ -208,6 +216,12 @@ class MixFragment : Fragment() {
 
     /** Puts tabs, path, list and bars together the way the settings say. Also used after a skin change. */
     private fun build() {
+        if (MixPrefs.dualFull && panel == 0 && pick == null && tabs.list.size < 2) {
+            // two panels need two tabs
+            tabs.add(Environment.getExternalStorageDirectory().path, tabs.list.size)
+            tabs.save()
+        }
+        wasDual = dual
         root.removeAllViews()
         root.setBackgroundColor(mc(C.BG))
         statusSpace = View(ctx).apply { setBackgroundColor(mc(if (MixPrefs.bottomBar) C.TAB_BAR else C.TITLE_BAR)) }
@@ -233,7 +247,12 @@ class MixFragment : Fragment() {
         pager.adapter = pages
         pager.addOnPageChangeListener(object : ViewPager.SimpleOnPageChangeListener() {
             override fun onPageSelected(position: Int) {
-                if (dual || position !in tabs.list.indices || position == tabs.active) return
+                if (dual) {
+                    // the active tab is always one of the two on screen
+                    if (tabs.active !in leftTab..leftTab + 1) focusTab(tabs.active.coerceIn(leftTab, leftTab + 1)) else dividers()
+                    return
+                }
+                if (position !in tabs.list.indices || position == tabs.active) return
                 tabs.active = position
                 tabs.save()
                 bars.closeSearch()
@@ -241,11 +260,15 @@ class MixFragment : Fragment() {
             }
         })
         root.addView(pager, lp(MATCH, 0, 1f))
+        edge?.stop()
+        edge = MixDrag.Edge(pager, { x, _ -> paneAt(x) }) { dir ->
+            if (!dual && tabs.active + dir in tabs.list.indices) switchTo(tabs.active + dir)
+        }
         root.addView(bottomBox, lp(MATCH, WRAP))
         bottomBox.addView(bars.toolRow, lp(MATCH, WRAP))
         if (MixPrefs.bottomBar) bottomBox.addView(bars.titleRow, lp(MATCH, ctx.dp(49)))
         root.addView(navSpace, lp(MATCH, 0))
-        pager.setCurrentItem(tabs.active, false)
+        pager.setCurrentItem(if (dual) tabs.active.coerceAtMost(tabs.list.size - 2) else tabs.active, false)
         side.build()
         insets()
         render()
@@ -332,22 +355,46 @@ class MixFragment : Fragment() {
 
     private var skinOf: String? = null
     private var layoutOf = ""
-    private fun layoutKey() = MixPrefs.run { "$bottomBar$tabBar$toolBar$breadcrumb$splitBar$tabClose$rowScale$textScale$dualLandscape" + str("buttons") }
+    private fun layoutKey() = MixPrefs.run { "$bottomBar$tabBar$toolBar$breadcrumb$splitBar$tabClose$rowScale$textScale$dualLandscape$dualFull" + str("buttons") }
+    private var rowsOf = ""
 
     override fun onResume() {
         super.onResume()
         val skin = MixPrefs.skinJson
         val l = layoutKey()
-        if (skinOf != null && (skinOf != skin || layoutOf != l)) build() else pane?.tab?.let { if (layoutOf.isNotEmpty()) panes.values.forEach { p -> p.relook() } }
+        val k = MixPrefs.rowKey()
+        // coming back from another app or a window: nothing is drawn again unless a setting was changed
+        if (skinOf != null && (skinOf != skin || layoutOf != l)) build() else if (rowsOf.isNotEmpty() && rowsOf != k) relookAll()
         skinOf = skin
         layoutOf = l
+        rowsOf = k
         access()
     }
 
     fun rebuild() {
         skinOf = MixPrefs.skinJson
         layoutOf = layoutKey()
+        rowsOf = MixPrefs.rowKey()
         build()
+    }
+
+    /** After an options window: only what was really changed is drawn again. */
+    fun optionsChanged() {
+        if (layoutOf != layoutKey()) rebuild() else if (rowsOf != MixPrefs.rowKey()) {
+            rowsOf = MixPrefs.rowKey()
+            relookAll()
+        }
+    }
+
+    /** Two fingers changed the sizes in one tab: the others follow. */
+    fun sizesChanged(from: MixPane) {
+        rowsOf = MixPrefs.rowKey()
+        panes.values.forEach { p ->
+            if (p !== from) {
+                p.spans()
+                p.adapter.refreshAll()
+            }
+        }
     }
 
     private fun access() {
@@ -381,9 +428,26 @@ class MixFragment : Fragment() {
 
     // ------------------------------------------------------------------ tabs as pages
 
-    /** two tabs next to each other while the phone lies on its side */
+    /** two tabs next to each other: always ("Full dual panel"), or while the phone lies on its side */
     private val dual: Boolean
-        get() = MixPrefs.dualLandscape && panel == 0 && tabs.list.size > 1 && resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
+        get() = panel == 0 && tabs.list.size > 1 && pick == null &&
+            (MixPrefs.dualFull || (MixPrefs.dualLandscape && resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE))
+    private var wasDual = false
+
+    /** with two panels: the tab in the left one */
+    private val leftTab: Int get() = pager.currentItem.coerceIn(0, (tabs.list.size - 2).coerceAtLeast(0))
+
+    private fun paneAt(rawX: Int): MixPane? {
+        if (!dual) return pane
+        val p = IntArray(2)
+        pager.getLocationOnScreen(p)
+        return tabs.list.getOrNull(leftTab + if (rawX - p[0] > pager.width / 2) 1 else 0)?.let { panes[it] }
+    }
+
+    private fun dividers() {
+        val right = if (dual) tabs.list.getOrNull(leftTab + 1) else null
+        for ((t, p) in panes) p.divider = t === right
+    }
 
     private inner class Pages : PagerAdapter() {
         override fun getCount() = tabs.list.size
@@ -435,7 +499,7 @@ class MixFragment : Fragment() {
                 y0 = e.y
                 atEnd = 0
                 if (dual) {
-                    val i = currentItem + if (e.x > width / 2f) 1 else 0
+                    val i = leftTab + if (e.x > width / 2f) 1 else 0
                     if (i in tabs.list.indices && i != tabs.active) post { focusTab(i) }
                 }
             }
@@ -444,8 +508,8 @@ class MixFragment : Fragment() {
                 val dx = e.x - x0
                 // the pager itself does nothing at the first / last tab
                 if (abs(dx) > slop * 3 && abs(dx) > abs(e.y - y0) * 2) {
-                    val last = tabs.list.size - 1
-                    if ((dx > 0 && currentItem == 0) || (dx < 0 && currentItem == last)) {
+                    val last = tabs.list.size - if (dual) 2 else 1
+                    if ((dx > 0 && currentItem == 0) || (dx < 0 && currentItem >= last)) {
                         atEnd = if (dx > 0) -1 else 1
                         return true
                     }
@@ -487,7 +551,7 @@ class MixFragment : Fragment() {
         tabs.active = i
         tabs.save()
         if (dual) {
-            if (i !in pager.currentItem..pager.currentItem + 1) pager.setCurrentItem(i.coerceAtMost(tabs.list.size - 2), MixPrefs.animations)
+            if (i !in leftTab..leftTab + 1) pager.setCurrentItem(if (i < leftTab) i else i - 1, MixPrefs.animations)
         } else {
             pager.setCurrentItem(i, MixPrefs.animations && abs(pager.currentItem - i) == 1)
         }
@@ -497,6 +561,12 @@ class MixFragment : Fragment() {
     /** After tabs were added, closed or moved. */
     fun tabsChanged() {
         tabs.save()
+        if (dual != wasDual) {
+            // one or two lists on screen: every page gets another width
+            wasDual = dual
+            pager.adapter = null
+            pager.adapter = pages
+        }
         pages.notifyDataSetChanged()
         pager.setCurrentItem(if (dual) tabs.active.coerceAtMost(tabs.list.size - 2) else tabs.active, false)
         render()
@@ -690,6 +760,7 @@ class MixFragment : Fragment() {
             }
         }
         bars.render()
+        dividers()
     }
 
     fun onScrolled(dy: Int) {

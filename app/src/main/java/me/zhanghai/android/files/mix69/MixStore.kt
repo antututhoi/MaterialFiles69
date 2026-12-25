@@ -14,6 +14,8 @@ import me.zhanghai.android.files.filelist.toUserFriendlyString
 import me.zhanghai.android.files.navigation.NavigationRootMapLiveData
 import me.zhanghai.android.files.provider.archive.archiveFile
 import me.zhanghai.android.files.provider.archive.isArchivePath
+import me.zhanghai.android.files.provider.document.documentTreeUri
+import me.zhanghai.android.files.provider.document.isDocumentPath
 import me.zhanghai.android.files.provider.linux.isLinuxPath
 import me.zhanghai.android.files.util.valueCompat
 import org.json.JSONObject
@@ -66,6 +68,11 @@ object MixPlace {
             val inside = path.toString().trim('/')
             return long(path.archiveFile) + if (inside.isEmpty()) "" else "/$inside"
         }
+        if (path.isDocumentPath && MixStorage.rootOf(path) == null) {
+            // a bookmark into a cloud that is not in the list of storages itself
+            val rest = path.toString().trim('/')
+            return MixNames.tree(path) + if (rest.isEmpty()) "" else "/$rest"
+        }
         val root = MixStorage.rootOf(path) ?: return path.toUserFriendlyString()
         val rest = path.toString().removePrefix(root.first.toString()).trim('/')
         return if (rest.isEmpty()) root.second else root.second + "/" + rest
@@ -92,13 +99,17 @@ object MixStorage {
         val map = NavigationRootMapLiveData.valueCompat
         var p: Path? = path
         while (p != null) {
-            map[p]?.let { return p!! to nameOf(it.getName(application), p.toString()) }
+            map[p]?.let { return p!! to nameOf(it.getName(application), p) }
             p = p.parent ?: if (p.isArchivePath) p.archiveFile.parent else null
         }
         return null
     }
 
-    fun rootName(path: Path): String? = NavigationRootMapLiveData.valueCompat[path]?.let { nameOf(it.getName(application), path.toString()) }
+    /** Clouds often have no readable name of their own ("/", "acc=4;doc=…"): then a name is made from what they are. */
+    fun nameOf(name: String, path: Path?): String =
+        if (path != null && path.isDocumentPath) MixNames.better(name, path) else nameOf(name, path?.toString().orEmpty())
+
+    fun rootName(path: Path): String? = NavigationRootMapLiveData.valueCompat[path]?.let { nameOf(it.getName(application), path) }
 
     class Space(val total: Long, val free: Long) {
         val used get() = total - free
@@ -124,6 +135,38 @@ object MixStorage {
             p = p.parent ?: if (p.isArchivePath) p.archiveFile.parent else null
         }
         return list
+    }
+}
+
+/** Readable names for folders that come from other apps (Google Drive, RSAF / rclone, Termux ...). */
+object MixNames {
+    private val labels = HashMap<String, String>()
+
+    /** Name of the app the files come from. */
+    private fun app(authority: String): String = labels.getOrPut(authority) {
+        runCatching {
+            val pm = application.packageManager
+            pm.resolveContentProvider(authority, 0)?.applicationInfo?.loadLabel(pm)?.toString()
+        }.getOrNull()?.ifBlank { null } ?: authority.substringAfterLast("com.").substringBefore('.').ifEmpty { authority }
+    }
+
+    private fun words(t: String) = if (t.any { it.isUpperCase() }) t else t.split(' ').joinToString(" ") { w -> w.replaceFirstChar { it.uppercase() } }
+
+    private fun bad(name: String) = name.isBlank() || name.all { it == '/' } || name.contains("encoded=") || name.contains("acc=") || name.contains("%3A") || name.contains("%2F")
+
+    fun better(name: String, path: Path): String = if (bad(name)) tree(path) else name.trimEnd('/').removeSuffix(":").ifEmpty { tree(path) }
+
+    /** "Ggcr Com" for the rclone remote "ggcr com:", "Drive" for Google Drive. */
+    fun tree(path: Path): String {
+        val uri = runCatching { path.documentTreeUri }.getOrNull() ?: return path.toString()
+        val id = runCatching { android.provider.DocumentsContract.getTreeDocumentId(uri) }.getOrNull().orEmpty()
+        val remote = id.substringBefore(':', "")
+        val rest = id.substringAfter(':', "").trim('/')
+        return when {
+            remote.isNotBlank() && !bad(remote) && remote.length < 40 && uri.authority != "com.android.externalstorage.documents" ->
+                words(remote) + if (rest.isEmpty()) "" else "/$rest"
+            else -> app(uri.authority.orEmpty())
+        }
     }
 }
 

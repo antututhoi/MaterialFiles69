@@ -7,7 +7,6 @@ import android.os.Handler
 import android.os.Looper
 import android.view.Gravity
 import android.view.MotionEvent
-import android.view.ScaleGestureDetector
 import android.view.View
 import android.widget.FrameLayout
 import android.widget.LinearLayout
@@ -63,10 +62,21 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
     var error: String? = null
         private set
 
+    /** a line at the left edge: this is the right one of two panels */
+    var divider = false
+        set(v) {
+            if (field == v) return
+            field = v
+            view.invalidate()
+        }
+    private val dividerPaint = android.graphics.Paint().apply { color = MixSkin.mix(mc(C.ACCENT), mc(C.BG), .55f) }
+
     /** which place [files] belong to */
     private var filesOf = ""
     private var restored = false
-    private var gridDelta = 0
+
+    /** "Refresh": the folders on screen count again when the list is back */
+    private var askAgain = false
     private val clearLater = Runnable {
         adapter.submit(emptyList(), false)
         bar.visibility = View.VISIBLE
@@ -93,6 +103,8 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
         }
         list.itemAnimator?.apply {
             changeDuration = 0
+            // a changed row is drawn again in place; swapping two views made the pictures blink
+            (this as? androidx.recyclerview.widget.SimpleItemAnimator)?.supportsChangeAnimations = false
             moveDuration = 120
             addDuration = 90
             removeDuration = 90
@@ -114,7 +126,12 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
         })
         empty.addView(emptyIcon)
         empty.addView(emptyText, lp(WRAP, WRAP).apply { topMargin = context.dp(12); marginStart = context.dp(30); marginEnd = context.dp(30) })
-        view = FrameLayout(context).apply {
+        view = object : FrameLayout(context) {
+            override fun dispatchDraw(canvas: android.graphics.Canvas) {
+                super.dispatchDraw(canvas)
+                if (divider) canvas.drawRect(0f, 0f, context.dp(2).toFloat(), height.toFloat(), dividerPaint)
+            }
+        }.apply {
             setBackgroundColor(mc(C.BG))
             addView(refresh, FrameLayout.LayoutParams(MATCH, MATCH))
             addView(empty, FrameLayout.LayoutParams(MATCH, MATCH))
@@ -193,7 +210,6 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
             screen.changed(this)
             return
         }
-        if (MixPrefs.resetGrid) gridDelta = 0
         restored = false
         look()
         tab.source.open(place, tab.query, force)
@@ -216,6 +232,7 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
             screen.changed(this)
             return
         }
+        refresh.isEnabled = MixPrefs.pullRefresh || MixPrefs.pullHidden
         val first = firstVisible()
         look()
         adapter.rebuild()
@@ -237,6 +254,8 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
             return
         }
         MixFolder.forget()
+        MixThumbs.retry()
+        askAgain = true
         MixPlace.path(tab.place)?.let { p -> screen.refreshArchive(p) }
         bar.visibility = View.VISIBLE
         tab.source.reload()
@@ -247,60 +266,124 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
         return if (w > 0) w else context.resources.displayMetrics.widthPixels
     }
 
-    fun spans() {
+    /** Modes with several files next to each other: two fingers change how many. */
+    private val tiled get() = adapter.mode == MixMode.GRID || adapter.mode == MixMode.GALLERY || adapter.mode == MixMode.WRAPPED || adapter.mode == MixMode.MINIMAL
+
+    private fun usual(): Int {
         val w = width() / context.resources.displayMetrics.density / (MixPrefs.rowScale / 100f)
-        val n = when (adapter.mode) {
-            MixMode.GRID -> (w / 98).toInt().coerceAtLeast(2) + gridDelta + MixPrefs.columns
-            MixMode.GALLERY -> (w / 128).toInt().coerceAtLeast(2) + gridDelta + MixPrefs.columns
-            MixMode.WRAPPED, MixMode.MINIMAL -> (w / 185).toInt().coerceAtLeast(1) + gridDelta
-            else -> 1 + gridDelta
-        }.coerceIn(1, 12)
+        return when (adapter.mode) {
+            MixMode.GRID -> (w / 98).toInt().coerceAtLeast(2)
+            MixMode.GALLERY -> (w / 128).toInt().coerceAtLeast(2)
+            MixMode.WRAPPED, MixMode.MINIMAL -> (w / 185).toInt().coerceAtLeast(1)
+            else -> 1
+        }
+    }
+
+    fun spans() {
+        val n = if (tiled) (usual() + MixPrefs.moreColumns(adapter.mode)).coerceIn(1, 12) else 1
+        val tile = width() / n
+        adapter.px = if ((adapter.mode == MixMode.GRID || adapter.mode == MixMode.GALLERY) && tile > 420) 384 else MixPrefs.thumbQuality.coerceIn(96, 384)
         if (layout.spanCount != n) {
             layout.spanCount = n
             list.requestLayout()
         }
     }
 
+    /** One step of two fingers sideways: +1 = everything bigger. */
+    private fun bigger(step: Int): Boolean {
+        if (tiled) {
+            val before = layout.spanCount
+            val n = (before - step).coerceIn(1, 12)
+            if (n == before) return false
+            MixPrefs.setMoreColumns(adapter.mode, n - usual())
+            val first = firstVisible()
+            spans()
+            adapter.refreshAll()
+            first?.let { p -> adapter.position(p).takeIf { it >= 0 }?.let { layout.scrollToPositionWithOffset(it, 0) } }
+        } else {
+            val n = (MixPrefs.iconScale + step * 12).coerceIn(64, 280)
+            if (n == MixPrefs.iconScale) return false
+            MixPrefs.iconScale = n
+            adapter.refreshAll()
+        }
+        return true
+    }
+
+    /** One step of two fingers up / down: +1 = longer distance = bigger names. */
+    private fun largerNames(step: Int): Boolean {
+        val n = (MixPrefs.nameScale + step * 6).coerceIn(46, 256)
+        if (n == MixPrefs.nameScale) return false
+        MixPrefs.nameScale = n
+        adapter.refreshAll()
+        return true
+    }
+
+    /** Two fingers: sideways = size of the pictures (columns), up / down = size of the names. The first direction counts. */
     @Suppress("ClickableViewAccessibility")
     private fun pinch() {
-        var steps = 1f
-        val d = ScaleGestureDetector(context, object : ScaleGestureDetector.SimpleOnScaleGestureListener() {
-            override fun onScaleBegin(detector: ScaleGestureDetector): Boolean {
-                steps = 1f
-                return MixPrefs.pinch
-            }
-
-            override fun onScale(detector: ScaleGestureDetector): Boolean {
-                steps *= detector.scaleFactor
-                val change = if (steps > 1.22f) -1 else if (steps < .82f) 1 else 0
-                if (change != 0) {
-                    steps = 1f
-                    val before = layout.spanCount
-                    gridDelta += change
-                    spans()
-                    if (layout.spanCount == before) gridDelta -= change else adapter.notifyDataSetChanged()
-                }
-                return true
-            }
-        })
         var pinching = false
+        var axis = 0
+        var refX = 0f
+        var refY = 0f
+        var changed = false
+        fun track(e: MotionEvent) {
+            if (e.pointerCount < 2) return
+            val x = kotlin.math.abs(e.getX(0) - e.getX(1))
+            val y = kotlin.math.abs(e.getY(0) - e.getY(1))
+            when (e.actionMasked) {
+                MotionEvent.ACTION_POINTER_DOWN, MotionEvent.ACTION_POINTER_UP -> {
+                    axis = 0
+                    refX = x
+                    refY = y
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    if (axis == 0) {
+                        val dx = kotlin.math.abs(x - refX)
+                        val dy = kotlin.math.abs(y - refY)
+                        if (maxOf(dx, dy) < context.dp(18)) return
+                        axis = if (dx >= dy) 1 else 2
+                        refX = x
+                        refY = y
+                    }
+                    if (axis == 1) {
+                        val step = context.dp(if (tiled) 44 else 14)
+                        while (kotlin.math.abs(x - refX) >= step) {
+                            val up = x > refX
+                            changed = bigger(if (up) 1 else -1) || changed
+                            refX += if (up) step else -step
+                        }
+                    } else {
+                        val step = context.dp(12)
+                        while (kotlin.math.abs(y - refY) >= step) {
+                            val up = y > refY
+                            changed = largerNames(if (up) 1 else -1) || changed
+                            refY += if (up) step else -step
+                        }
+                    }
+                }
+            }
+        }
         list.addOnItemTouchListener(object : RecyclerView.SimpleOnItemTouchListener() {
             override fun onInterceptTouchEvent(rv: RecyclerView, e: MotionEvent): Boolean {
                 if (e.actionMasked == MotionEvent.ACTION_DOWN) pinching = false
                 if (!MixPrefs.pinch) return false
-                d.onTouchEvent(e)
-                if (e.pointerCount > 1) {
-                    if (!pinching) {
-                        pinching = true
-                        rv.parent?.requestDisallowInterceptTouchEvent(true)
-                    }
-                    return true
+                if (e.pointerCount > 1 && !pinching) {
+                    pinching = true
+                    changed = false
+                    rv.parent?.requestDisallowInterceptTouchEvent(true)
                 }
+                if (pinching) track(e)
                 return pinching
             }
 
             override fun onTouchEvent(rv: RecyclerView, e: MotionEvent) {
-                d.onTouchEvent(e)
+                track(e)
+                if (e.actionMasked == MotionEvent.ACTION_UP || e.actionMasked == MotionEvent.ACTION_CANCEL) {
+                    pinching = false
+                    // the other tabs get the same sizes
+                    if (changed) screen.sizesChanged(this@MixPane)
+                    changed = false
+                }
             }
         })
     }
@@ -315,6 +398,23 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
         loading = state is Loading
         error = (state as? Failure)?.throwable?.let { readable(it) }
         if (got == null && state is Loading) {
+            if (filesOf == place && files != null) {
+                bar.visibility = View.VISIBLE
+                screen.changed(this)
+                return
+            }
+            // seen before: show that at once, the new list comes when it is ready
+            val old = if (tab.query == null) MixLists.get(tab.place) else null
+            if (old != null) {
+                main.removeCallbacks(clearLater)
+                files = old
+                filesOf = place
+                bar.visibility = View.VISIBLE
+                empty.visibility = View.GONE
+                apply(false)
+                restore()
+                return
+            }
             // a fast folder should not flicker: keep the old rows for a moment
             files = null
             main.removeCallbacks(clearLater)
@@ -328,7 +428,12 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
         val same = filesOf == place && files != null
         files = got.orEmpty()
         filesOf = place
+        if (state is Success && tab.query == null) MixLists.put(tab.place, files!!)
         apply(same)
+        if (state !is Loading && askAgain) {
+            askAgain = false
+            adapter.refreshVisible(layout.findFirstVisibleItemPosition().coerceAtLeast(0), layout.findLastVisibleItemPosition())
+        }
         if (state !is Loading || (searching && adapter.itemCount > 0)) restore()
     }
 
@@ -339,6 +444,25 @@ class MixPane(private val screen: MixFragment, val tab: MixTab) : MixAdapter.Hos
             e is java8.nio.file.NoSuchFileException || t.contains("ENOENT") -> "This folder doesn't exist"
             else -> t
         }
+    }
+
+    // ------------------------------------------------------------------ files dragged to an edge
+
+    /** The list moves under the dragged files. */
+    fun scrollBy(dy: Int): Boolean {
+        if (page != null || !list.canScrollVertically(if (dy > 0) 1 else -1)) return false
+        list.scrollBy(0, dy)
+        return true
+    }
+
+    /** The folder row at this point of the screen, or null. */
+    fun folderAt(rawX: Int, rawY: Int): View? {
+        if (page != null) return null
+        val p = IntArray(2)
+        list.getLocationOnScreen(p)
+        val v = list.findChildViewUnder((rawX - p[0]).toFloat(), (rawY - p[1]).toFloat()) ?: return null
+        val f = (list.getChildViewHolder(v) as? MixAdapter.FileHolder)?.file ?: return null
+        return v.takeIf { f.attributes.isDirectory && f.path !in tab.marks }
     }
 
     /** Hidden files, filter words, kinds: what is left goes to the list. */

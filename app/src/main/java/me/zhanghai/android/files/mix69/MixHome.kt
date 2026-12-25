@@ -12,7 +12,6 @@ import androidx.recyclerview.widget.RecyclerView
 import java8.nio.file.Path
 import java8.nio.file.Paths
 import me.zhanghai.android.files.R
-import me.zhanghai.android.files.filelist.toUserFriendlyString
 import me.zhanghai.android.files.provider.linux.isLinuxPath
 import org.json.JSONArray
 
@@ -85,7 +84,7 @@ class MixHome(private val s: MixFragment, private val pane: MixPane) : MixPage {
             out += "Shortcut"
             for (p in own) out += Item(
                 "own:$p", MixPlace.title(p), p, if (MixSkin.current.tiles) R.drawable.mix_ic_bookmark else R.drawable.mix_ic_favorite, 0xFF0E9F9A.toInt(),
-                MixPlace.path(p)?.toUserFriendlyString().orEmpty(),
+                MixPlace.path(p)?.let { if (it.isLinuxPath) it.toString() else MixPlace.long(it) }.orEmpty(),
             )
         }
         rows = out

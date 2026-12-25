@@ -166,6 +166,7 @@ object MixMenus {
                 val m = MixMode.valueOf(d.id)
                 MixItem(m.title, m.icon) {
                     if (m != now) {
+                        if (MixPrefs.resetGrid) MixPrefs.resetSizes(m)
                         MixStore.setMode(s.tab.place, m)
                         if (MixPrefs.viewGlobal) s.relookAll() else s.pane?.relook()
                         s.render()
@@ -194,15 +195,15 @@ object MixMenus {
             check("Auto folder preview", MixPrefs.folderPreview) { MixPrefs.folderPreview = it }
             check("Folder media symbols", MixPrefs.mediaSymbols) { MixPrefs.mediaSymbols = it }
             check("Highlight visited folders", MixPrefs.highlightVisited) { MixPrefs.highlightVisited = it }
-            check("Pinch to zoom", MixPrefs.pinch) { MixPrefs.pinch = it }
+            check("Pinch to zoom", MixPrefs.pinch, "Two fingers sideways: size of the pictures. Up / down: size of the names") { MixPrefs.pinch = it }
             check("Reset grid size on view change", MixPrefs.resetGrid) { MixPrefs.resetGrid = it }
             check("Drag and Drop", MixPrefs.dragDrop) { MixPrefs.dragDrop = it }
             check("Show-hide bars by scrolling", MixPrefs.hideBars) { MixPrefs.hideBars = it }
+            check("Full dual panel", MixPrefs.dualFull, "Two folders next to each other, also when the phone is upright") { MixPrefs.dualFull = it }
             check("Dual panel in landscape", MixPrefs.dualLandscape) { MixPrefs.dualLandscape = it }
             check("More details", MixPrefs.moreDetails) { MixPrefs.moreDetails = it }
             dialog.setOnDismissListener {
-                MixFolder.forget()
-                if (s.view != null) s.rebuild()
+                if (s.view != null) s.optionsChanged()
             }
             show()
         }
@@ -446,7 +447,8 @@ object MixMenus {
         loader.memoryCache?.clear()
         @OptIn(coil.annotation.ExperimentalCoilApi::class)
         MixStat.background { loader.diskCache?.clear() }
-        MixFolder.forget()
+        MixThumbs.clear()
+        MixFolder.clear()
         s.relookAll()
         s.say("Thumbnails are made again")
     }

@@ -85,13 +85,28 @@ object MixPrefs {
     var pinch: Boolean
         get() = sp.getBoolean("mod69_pinch_zoom", true)
         set(v) = sp.edit { putBoolean("mod69_pinch_zoom", v) }
-    var resetGrid by Bool("mix69_reset_grid", true)
+    var resetGrid by Bool("mix69_reset_sizes", false)
     var dragDrop by Bool("mix69_drag_drop", true)
     var hideBars by Bool("mix69_hide_bars", false)
     var dualLandscape by Bool("mix69_dual_landscape", true)
+    var dualFull by Bool("mix69_dual_full", false)
+
+    /** Everything that changes how a row looks: when this is the same, nothing has to be drawn again. */
+    fun rowKey() = listOf(
+        showThumbs, cropThumbs, thumbQuality, showExtensions, fullNames, folderPreview, mediaSymbols, highlightVisited, moreDetails, nameScale, iconScale,
+        rowScale, textScale, foldersFirst, filesFirst, dotFirst, alphanumeric, sections, datePattern, pullRefresh, pullHidden,
+    ).joinToString("|")
     var moreDetails by Bool("mix69_more_details", true)
     var thumbQuality by Num("mix69_thumb_quality", 256)
-    var columns by Num("mix69_columns", 0)
+
+    /** two fingers: size of the names (up / down) and of the symbols in the plain lists (sideways), in percent */
+    var nameScale by Num("mix69_name_scale", 100)
+    var iconScale by Num("mix69_icon_scale", 100)
+
+    /** two fingers sideways in Grid, Gallery ...: columns more or less than usual */
+    fun moreColumns(m: MixMode) = sp.getInt("mix69_cols_${m.name}", 0)
+    fun setMoreColumns(m: MixMode, n: Int) = sp.edit { putInt("mix69_cols_${m.name}", n) }
+    fun resetSizes(m: MixMode) = sp.edit { remove("mix69_cols_${m.name}"); remove("mix69_name_scale"); remove("mix69_icon_scale") }
 
     // ---- Sort options
     var foldersFirst by Bool("mix69_folders_first", true)
@@ -107,9 +122,8 @@ object MixPrefs {
     var drawerDetailed by Bool("mix69_drawer_detailed", true)
     var drawerReorder by Bool("mix69_drawer_reorder", true)
     var drawerHistory by Bool("mix69_drawer_history", true)
-    var drawerBottom: Boolean
-        get() = sp.getBoolean("mod69_drawer_bottom", false)
-        set(v) = sp.edit { putBoolean("mod69_drawer_bottom", v) }
+    /** own switch: the one of the normal look had turned this list upside down */
+    var drawerBottom by Bool("mix69_drawer_from_bottom", false)
     var drawerFold by Bool("mix69_drawer_fold", false)
     var storageBars: Boolean
         get() = sp.getBoolean("mod69_storage_bars", true)

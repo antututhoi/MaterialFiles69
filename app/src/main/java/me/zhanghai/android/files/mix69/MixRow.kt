@@ -14,6 +14,7 @@ import android.view.ViewGroup
 import android.view.ViewOutlineProvider
 import android.widget.ImageView
 import android.widget.TextView
+import coil.dispose
 import kotlin.math.max
 
 /**
@@ -37,6 +38,27 @@ class MixRow(context: Context) : ViewGroup(context) {
             if (field != v) requestLayout()
             field = v
         }
+
+    // ---- which picture is in this row (see MixAdapter)
+    /** the picture that should come; read by the background work too */
+    @Volatile var want: String? = null
+    @Volatile var folderWant: String? = null
+
+    /** the picture that is there */
+    var pictureKey: String? = null
+    var shown: String? = null
+    var shownMode: MixMode? = null
+
+    /** Back to the plain symbol. */
+    fun plain() {
+        pictureKey = null
+        icon.visibility = VISIBLE
+        for (v in listOf(thumb, badge)) {
+            v.dispose()
+            v.setImageDrawable(null)
+            v.visibility = GONE
+        }
+    }
 
     /** link arrow */
     val mark = ImageView(context).apply { scaleType = ImageView.ScaleType.FIT_CENTER }
@@ -67,6 +89,9 @@ class MixRow(context: Context) : ViewGroup(context) {
     private val s get() = MixPrefs.rowScale / 100f
     private fun d(v: Float) = dp(v * s)
 
+    /** two fingers sideways in the plain lists: bigger symbols and pictures */
+    private var listScale = 1f
+
     override fun setSelected(selected: Boolean) {
         val was = isSelected
         super.setSelected(selected)
@@ -81,11 +106,18 @@ class MixRow(context: Context) : ViewGroup(context) {
         }
     }
 
+    private var sizes = ""
+
     fun applyMode(m: MixMode) {
-        if (bound && m == mode) return
+        val now = "${MixPrefs.textScale} ${MixPrefs.nameScale} ${MixPrefs.iconScale} ${MixPrefs.rowScale} ${MixPrefs.fullNames}"
+        if (bound && m == mode && now == sizes) return
         bound = true
         mode = m
-        val scale = MixPrefs.textScale / 100f
+        sizes = now
+        // two fingers up / down: size of the names; the small texts follow a little
+        val more = MixPrefs.nameScale / 100f
+        val scale = MixPrefs.textScale / 100f * more
+        listScale = if (m == MixMode.DETAILED || m == MixMode.COMPACT || m == MixMode.COLUMNED) MixPrefs.iconScale / 100f else 1f
         fun size(v: TextView, sp: Float) = v.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp * scale)
         val full = MixPrefs.fullNames
         name.gravity = Gravity.START or Gravity.CENTER_VERTICAL
@@ -149,8 +181,8 @@ class MixRow(context: Context) : ViewGroup(context) {
 
     // ---- sizes of the picture box per mode
     private fun box(width: Int): Int = when (mode) {
-        MixMode.DETAILED -> d(37f)
-        MixMode.COMPACT, MixMode.COLUMNED -> d(29f)
+        MixMode.DETAILED -> d(37f * listScale)
+        MixMode.COMPACT, MixMode.COLUMNED -> d(29f * listScale)
         MixMode.WRAPPED -> d(27f)
         MixMode.MINIMAL -> d(21f)
         MixMode.GRID -> width - d(20f)
@@ -184,24 +216,24 @@ class MixRow(context: Context) : ViewGroup(context) {
                 val left = d(12f) + b + d(12f)
                 textExact(name, w - left - d(10f))
                 text(detail, w - left - d(16f) - side.measuredWidth)
-                h = max(d(53f), name.measuredHeight + dp(3) + detail.measuredHeight + d(16f))
+                h = max(max(d(53f), b + d(14f)), name.measuredHeight + dp(3) + detail.measuredHeight + d(16f))
             }
             MixMode.COMPACT -> {
                 exact(icon, b, b)
                 text(side, w / 2)
                 val left = d(12f) + b + d(12f)
                 textExact(name, w - left - d(18f) - side.measuredWidth)
-                h = max(d(42f), name.measuredHeight + d(16f))
+                h = max(max(d(42f), b + d(10f)), name.measuredHeight + d(16f))
             }
             MixMode.COLUMNED -> {
                 exact(icon, b, b)
-                val sw = dp(66f * MixPrefs.textScale / 100f)
-                val mw = dp(82f * MixPrefs.textScale / 100f)
+                val sw = dp(66f * MixPrefs.textScale / 100f * MixPrefs.nameScale / 100f)
+                val mw = dp(82f * MixPrefs.textScale / 100f * MixPrefs.nameScale / 100f)
                 textExact(side, sw)
                 textExact(middle, mw)
                 val left = d(12f) + b + d(11f)
                 textExact(name, w - left - d(14f) - sw - mw)
-                h = max(d(42f), name.measuredHeight + d(16f))
+                h = max(max(d(42f), b + d(10f)), name.measuredHeight + d(16f))
             }
             MixMode.WRAPPED -> {
                 exact(icon, b, b)
@@ -220,7 +252,7 @@ class MixRow(context: Context) : ViewGroup(context) {
                 h = d(9f) + b + d(5f) + name.measuredHeight + d(9f)
             }
             MixMode.GALLERY -> {
-                val i = (b * .55f).toInt()
+                val i = (b * .74f).toInt()
                 exact(icon, i, i)
                 textExact(name, b)
                 h = b + 2
@@ -300,9 +332,10 @@ class MixRow(context: Context) : ViewGroup(context) {
                 at(name, (w - name.measuredWidth) / 2, y + b + d(5f))
             }
             MixMode.GALLERY -> {
-                at(icon, 1 + (b - icon.measuredWidth) / 2, 1 + (b - icon.measuredHeight) / 2 - name.measuredHeight / 3)
+                at(icon, 1 + (b - icon.measuredWidth) / 2, (1 + (b - icon.measuredHeight - name.measuredHeight) / 2).coerceAtLeast(1))
                 at(thumb, 1, 1)
-                corner(1, 1 - name.measuredHeight, -dp(3))
+                // on a folder cover the sign sits in the name line, like on a label
+                if (smallBadge) corner(1, 1, -((name.measuredHeight - badge.measuredHeight) / 2).coerceAtLeast(dp(1))) else corner(1, 1 - name.measuredHeight, -dp(3))
                 at(name, 1, 1 + b - name.measuredHeight)
             }
         }

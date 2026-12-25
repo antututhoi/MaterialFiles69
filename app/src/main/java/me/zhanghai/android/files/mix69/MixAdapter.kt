@@ -11,7 +11,6 @@ import coil.load
 import coil.size.Precision
 import coil.size.Scale
 import java8.nio.file.Path
-import java8.nio.file.Paths
 import java.io.File
 import java.util.Locale
 import kotlin.math.abs
@@ -20,7 +19,6 @@ import me.zhanghai.android.files.R
 import me.zhanghai.android.files.coil.AppIconPackageName
 import me.zhanghai.android.files.file.FileItem
 import me.zhanghai.android.files.file.isApk
-import me.zhanghai.android.files.file.isImage
 import me.zhanghai.android.files.file.isVideo
 import me.zhanghai.android.files.file.loadFileItem
 import me.zhanghai.android.files.filelist.appDirectoryPackageName
@@ -65,8 +63,14 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
     var pauseThumbs = false
 
     fun refreshVisible(from: Int, to: Int) {
-        if (from in 0..to) notifyItemRangeChanged(from, to - from + 1)
+        if (from in 0..to) notifyItemRangeChanged(from, to - from + 1, LOOK)
     }
+
+    /** Sizes changed: every row is laid out again, but keeps its picture. */
+    fun refreshAll() = notifyItemRangeChanged(0, itemCount, LOOK)
+
+    /** pixels of the small pictures: more when there are only one or two columns */
+    var px = 256
 
     /** where the files are: decides about ".nothumbnail" */
     private var noThumbs = false
@@ -215,7 +219,8 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
         val row = holder.row
         holder.file = item
         val sel = item.path in selected
-        if (payloads.isEmpty()) fill(row, item)
+        if (payloads.isEmpty()) MixDrag.unlight(row)
+        if (payloads.isEmpty() || payloads.any { it !== SELECTION }) fill(row, item)
         row.isSelected = sel
         colours(row, item, sel)
     }
@@ -244,8 +249,10 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
     override fun onViewRecycled(holder: RecyclerView.ViewHolder) {
         if (holder is FileHolder) {
             holder.file = null
+            // the picture stays: when the same file comes back it is there at once
+            holder.row.want = null
+            holder.row.folderWant = null
             holder.row.thumb.dispose()
-            holder.row.badge.dispose()
         }
     }
 
@@ -256,17 +263,18 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
         row.contentDescription = f.name
         val time = f.attributes.lastModifiedTime().toMillis()
         val date = if (mode == MixMode.DETAILED || mode == MixMode.WRAPPED) MixFormat.date(time) else MixFormat.dateShort(time)
-        // ---- picture
+        // ---- picture: the old one stays until a new one is there, but only for the same file
+        val me = MixPlace.of(f.path)
+        val same = row.shown == me && row.shownMode == mode
         row.icon.setImageDrawable(MixIcons.of(row.context, f))
-        row.icon.visibility = View.VISIBLE
-        row.thumb.dispose()
-        row.thumb.setImageDrawable(null)
-        row.thumb.visibility = View.GONE
-        row.badge.dispose()
-        row.badge.setImageDrawable(null)
-        row.badge.visibility = View.GONE
+        if (!same) {
+            row.want = null
+            row.plain()
+        }
+        row.shown = me
+        row.shownMode = mode
         row.play.visibility = View.GONE
-        row.smallBadge = f.mimeType.isVideo && !dir
+        row.smallBadge = if (dir) mode == MixMode.GALLERY else f.mimeType.isVideo
         val link = f.attributesNoFollowLinks.isSymbolicLink
         val locked = f.attributesNoFollowLinks.isEncrypted()
         row.mark.visibility = if (link || locked) View.VISIBLE else View.GONE
@@ -277,6 +285,7 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
             folder(row, f, date)
             return
         }
+        row.folderWant = null
         // ---- a file
         val size = MixFormat.size(f.attributes.size())
         fun lines(more: String?) {
@@ -301,26 +310,52 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
             }
             else -> {}
         }
-        if (!MixPrefs.showThumbs || noThumbs || pauseThumbs || mode == MixMode.MINIMAL || !f.supportsThumbnail) return
-        val video = f.mimeType.isVideo
+        if (!MixPrefs.showThumbs || noThumbs || mode == MixMode.MINIMAL || !f.supportsThumbnail) {
+            row.want = null
+            row.plain()
+            return
+        }
         val apk = f.mimeType.isApk
-        row.thumb.visibility = View.VISIBLE
-        row.thumb.scaleType = if (MixPrefs.cropThumbs && !apk) android.widget.ImageView.ScaleType.CENTER_CROP else android.widget.ImageView.ScaleType.FIT_CENTER
-        val q = MixPrefs.thumbQuality.coerceIn(96, 384)
-        row.thumb.load(f.path to f.attributes) {
-            size(q, q)
-            scale(Scale.FILL)
-            precision(Precision.INEXACT)
-            crossfade(false)
-            listener(onSuccess = { _, _ ->
-                row.icon.visibility = View.INVISIBLE
-                if (video) {
-                    row.badge.setImageDrawable(row.context.mixIcon(R.drawable.mix_ic_videocam, if (MixSkin.current.tiles) 0xFFE25353.toInt() else mc(C.ACCENT)))
-                    row.badge.visibility = View.VISIBLE
-                } else if (MixPrefs.mediaSymbols && f.mimeType.isImage && mode == MixMode.GALLERY && showsPlaces) {
-                    row.name.text = f.name
+        val key = MixThumbs.key(f.path, time, px)
+        val now = MixThumbs.cached(key)
+        row.want = key
+        when {
+            now != null -> picture(row, f, key, now, apk)
+            MixThumbs.hasFailed(key) -> row.plain()
+            pauseThumbs -> {}
+            else -> MixThumbs.load(key, px, !f.path.isLinuxPath, { row.want == key }, { f.path to f.attributes }) {
+                if (row.want == key) if (it != null) picture(row, f, key, it, apk) else row.plain()
+            }
+        }
+    }
+
+    private fun picture(row: MixRow, f: FileItem, key: String, t: MixThumbs.Thumb, whole: Boolean) {
+        val v = row.thumb
+        v.scaleType = if (MixPrefs.cropThumbs && !whole) android.widget.ImageView.ScaleType.CENTER_CROP else android.widget.ImageView.ScaleType.FIT_CENTER
+        if (row.pictureKey == key && v.drawable != null) {
+            // already there (and a GIF goes on moving)
+        } else {
+            v.dispose()
+            v.setImageBitmap(t.bitmap)
+            row.pictureKey = key
+            if (t.animated && MixPrefs.sp.getBoolean("mod69_animated_thumbnails", true)) {
+                val still = v.drawable
+                v.load(f.path to f.attributes) {
+                    size(px, px)
+                    scale(Scale.FILL)
+                    precision(Precision.INEXACT)
+                    crossfade(false)
+                    placeholder(still)
+                    error(still)
                 }
-            })
+            }
+        }
+        v.visibility = View.VISIBLE
+        row.icon.visibility = View.INVISIBLE
+        if (f.mimeType.isVideo) {
+            row.badge.scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
+            row.badge.setImageDrawable(row.context.mixIcon(R.drawable.mix_ic_videocam, if (MixSkin.current.tiles) 0xFFE25353.toInt() else mc(C.ACCENT)))
+            row.badge.visibility = View.VISIBLE
         }
     }
 
@@ -335,16 +370,18 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
         val info = MixFolder.cached(f)
         folderText(row, f, date, info)
         folderBadge(row, f, info)
-        if (info == null && f.path.isLinuxPath) {
-            row.setTag(R.id.mix_tag, f)
-            MixFolder.load(f) {
-                if (row.getTag(R.id.mix_tag) === f && row.contentDescription == f.name) {
-                    folderText(row, f, date, it)
-                    folderBadge(row, f, it)
-                }
+        row.setTag(R.id.mix_tag, f)
+        if (MixFolder.isFresh(info) || (pauseThumbs && !f.path.isLinuxPath)) {
+            row.folderWant = null
+            return
+        }
+        val me = row.shown
+        row.folderWant = me
+        MixFolder.load(f, { row.folderWant == me }) {
+            if (row.getTag(R.id.mix_tag) === f && row.shown == me) {
+                folderText(row, f, date, it)
+                folderBadge(row, f, it)
             }
-        } else {
-            row.setTag(R.id.mix_tag, null)
         }
     }
 
@@ -370,34 +407,76 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
     }
 
     private fun folderBadge(row: MixRow, f: FileItem, info: MixFolder.Info?) {
-        if (mode == MixMode.MINIMAL) return
-        val b = row.badge
         val pkg = f.appDirectoryPackageName ?: info?.app
-        val preview = info?.preview
-        val symbol = MixFolder.symbol(f)
+        val preview = info?.preview?.takeIf { MixPrefs.showThumbs && MixPrefs.folderPreview }
         when {
+            mode == MixMode.MINIMAL -> row.plain()
             pkg != null -> {
-                b.visibility = View.VISIBLE
-                b.scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
-                b.load(AppIconPackageName(pkg))
+                row.want = null
+                if (row.pictureKey == pkg) return
+                row.plain()
+                row.pictureKey = pkg
+                row.badge.visibility = View.VISIBLE
+                row.badge.scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
+                row.badge.load(AppIconPackageName(pkg))
             }
-            preview != null && MixPrefs.showThumbs -> {
-                val path = Paths.get(preview)
-                b.visibility = View.VISIBLE
-                b.scaleType = android.widget.ImageView.ScaleType.CENTER_CROP
-                val tag = f.path
-                b.tag = tag
-                previews.execute {
-                    val item = runCatching { path.loadFileItem() }.getOrNull() ?: return@execute
-                    b.post {
-                        if (b.tag == tag && row.contentDescription == f.name) b.load(item.path to item.attributes) { size(128, 128); scale(Scale.FILL); crossfade(false) }
-                    }
-                }
+            preview != null -> cover(row, f, info, preview)
+            // not known yet: what was there stays
+            info == null && row.pictureKey != null -> {}
+            else -> {
+                row.want = null
+                row.plain()
+                sign(row, f, info)
             }
-            symbol != 0 -> {
-                b.visibility = View.VISIBLE
-                b.scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
-                b.setImageDrawable(row.context.mixIcon(symbol, if (MixSkin.current.tiles) 0xFFE25353.toInt() else mc(C.ACCENT)))
+        }
+    }
+
+    /** the little symbol at the corner: music, pictures ... */
+    private fun sign(row: MixRow, f: FileItem, info: MixFolder.Info?) {
+        val symbol = MixFolder.symbol(f, info)
+        if (symbol == 0) {
+            row.badge.visibility = View.GONE
+            return
+        }
+        row.badge.visibility = View.VISIBLE
+        row.badge.scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
+        row.badge.setImageDrawable(row.context.mixIcon(symbol, if (MixSkin.current.tiles) 0xFFE25353.toInt() else mc(C.ACCENT)))
+    }
+
+    /** A picture from inside the folder: over the whole tile in Gallery, small at the corner of the folder symbol elsewhere. */
+    private fun cover(row: MixRow, f: FileItem, info: MixFolder.Info, preview: String) {
+        val key = "$COVER$preview|${f.attributes.lastModifiedTime().toMillis()}|$px"
+        val big = mode == MixMode.GALLERY
+        val apk = preview.endsWith(".apk", true)
+        fun show(t: MixThumbs.Thumb?) {
+            if (t == null) {
+                row.plain()
+                sign(row, f, info)
+                return
+            }
+            val v = if (big) row.thumb else row.badge
+            v.scaleType = if (apk) android.widget.ImageView.ScaleType.FIT_CENTER else android.widget.ImageView.ScaleType.CENTER_CROP
+            if (row.pictureKey != key || v.drawable == null) {
+                v.dispose()
+                v.setImageBitmap(t.bitmap)
+                row.pictureKey = key
+            }
+            v.visibility = View.VISIBLE
+            if (big) {
+                row.icon.visibility = View.INVISIBLE
+                sign(row, f, info)
+            }
+        }
+        row.want = key
+        val now = MixThumbs.cached(key)
+        when {
+            now != null || MixThumbs.hasFailed(key) -> show(now)
+            else -> {
+                if (row.pictureKey == null) sign(row, f, info)
+                if (pauseThumbs) return
+                MixThumbs.load(key, px, !f.path.isLinuxPath, { row.want == key }, {
+                    MixPlace.path(preview)?.loadFileItem()?.takeIf { it.supportsThumbnail }?.let { it.path to it.attributes }
+                }) { if (row.want == key) show(it) }
             }
         }
     }
@@ -415,6 +494,9 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
 
     companion object {
         private val SELECTION = Any()
-        private val previews = java.util.concurrent.Executors.newFixedThreadPool(2)
+
+        /** payload: draw the row again, but in the same view */
+        val LOOK = Any()
+        private const val COVER = "cover|"
     }
 }
