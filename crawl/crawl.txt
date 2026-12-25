@@ -1,0 +1,235 @@
+!! crash / not responding dialog: ["Pixel Launcher isn't responding"]
+shot 001_first_run
+== step viewers (59s)
+welcome question answered
+welcome question answered
+welcome question answered
+shot 002_openwith_image_p0
+shot 003_openwith_image_p1
+shot 004_view_image
+front com.mixplorer
+shot 005_view_image_tap
+viewer image [((540, 1200), '?'), ((540, 1200), '?'), ((540, 166), '?'), ((61, 189), 'Back'), ((1018, 189), 'Menu'), ((33, 1200), 'Previous'), ((1047, 1200), 'Next')]
+shot 006_openwith_text_p0
+shot 007_openwith_text_p1
+shot 008_view_text
+front com.mixplorer
+shot 009_view_text_tap
+viewer text [((71, 193), 'Exit'), ((371, 193), '?'), ((662, 193), '?'), ((785, 193), '?'), ((908, 193), '?'), ((1025, 193), '?'), ((540, 1143), '?'), ((78, 2178), '▲UTF-8'), ((505, 2178), '▲Ln 4:1|4 Sel 0:0 Ch 82|82 2131624260'), ((909, 2178), '▲INS'), ((1021, 2178), '?'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 010_openwith_code_p0
+shot 011_openwith_code_p1
+shot 012_view_code
+front com.mixplorer
+shot 013_view_code_tap
+viewer code [((71, 193), 'Exit'), ((371, 193), '?'), ((662, 193), '?'), ((785, 193), '?'), ((908, 193), '?'), ((1025, 193), '?'), ((540, 1143), '?'), ((78, 2178), '▲UTF-8'), ((505, 2178), '▲Ln 8:1|8 Sel 0:0 Ch 116|116 2131624260'), ((909, 2178), '▲INS'), ((1021, 2178), '?'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 014_openwith_video_p0
+shot 015_openwith_video_p1
+shot 016_view_video
+front com.mixplorer
+shot 017_view_video_tap
+viewer video [((859, 655), 'Got it')]
+shot 018_openwith_audio_p0
+shot 019_openwith_audio_p1
+shot 020_view_audio
+front com.mixplorer
+shot 021_view_audio_tap
+viewer audio [((859, 655), 'Got it')]
+shot 022_openwith_html_p0
+shot 023_openwith_html_p1
+shot 024_view_html
+front com.mixplorer
+shot 025_view_html_tap
+viewer html [((71, 193), 'Exit'), ((371, 193), '?'), ((662, 193), '?'), ((785, 193), '?'), ((908, 193), '?'), ((1025, 193), '?'), ((540, 1143), '?'), ((78, 2178), '▲UTF-8'), ((505, 2178), '▲Ln 1:23|1 Sel 0:0 Ch 22|166 2131624260'), ((909, 2178), '▲INS'), ((1021, 2178), '?'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 026_view_db
+front com.mixplorer
+shot 027_view_db_tap
+viewer db [((71, 193), 'Exit'), ((433, 193), '?'), ((785, 193), '?'), ((908, 193), '?'), ((1025, 193), '?'), ((130, 306), 'id'), ((546, 306), 'name'), ((956, 306), 'age'), ((130, 405), '1'), ((546, 405), 'Person 0'), ((956, 405), '20'), ((130, 509), '2'), ((546, 509), 'Person 1'), ((956, 509), '21'), ((130, 613), '3'), ((546, 613), 'Person 2'), ((956, 613), '22'), ((130, 717), '4'), ((546, 717), 'Person 3'), ((956, 717), '23'), ((130, 821), '5'), ((546, 821), 'Person 4'), ((956, 821), '24'), ((130, 925), '6'), ((546, 925), 'Person 5'), ((956, 925), '25'), ((130, 1029), '7'), ((546, 1029), 'Person 6'), ((956, 1029), '26'), ((130, 1133), '8'), ((546, 1133), 'Person 7'), ((956, 1133), '27'), ((130, 1237), '9'), ((546, 1237), 'Person 8'), ((956, 1237), '28'), ((130, 1341), '10'), ((546, 1341), 'Person 9'), ((956, 1341), '29'), ((130, 1445), '11'), ((546, 1445), 'Person 10')]
+shot 028_view_font
+front com.mixplorer
+shot 029_view_font_tap
+viewer font [((71, 193), 'Exit'), ((1025, 193), '?'), ((540, 463), '?')]
+shot 030_openwith_pdf_p0
+shot 031_openwith_pdf_p1
+shot 032_view_pdf
+front com.mixplorer
+shot 033_view_pdf_tap
+viewer pdf [((900, 620), 'Cancel'), ((539, 757), '?'), ((539, 913), '?'), ((539, 1069), '?'), ((539, 1225), '?'), ((539, 1381), '?'), ((539, 1537), '?'), ((539, 1659), 'Do not show in recent activity'), ((539, 1748), 'Remember'), ((838, 1846), 'OPEN AS…')]
+shot 034_openwith_md_p0
+shot 035_openwith_md_p1
+shot 036_view_md
+front com.mixplorer
+shot 037_view_md_tap
+viewer md [((71, 193), 'Exit'), ((371, 193), '?'), ((662, 193), '?'), ((785, 193), '?'), ((908, 193), '?'), ((1025, 193), '?'), ((540, 1143), '?'), ((78, 2178), '▲UTF-8'), ((505, 2178), '▲Ln 7:1|7 Sel 0:0 Ch 38|38 2131624260'), ((909, 2178), '▲INS'), ((1021, 2178), '?'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 038_openwith_bin_p0
+shot 039_openwith_bin_p1
+shot 040_view_bin
+front com.mixplorer
+shot 041_view_bin_tap
+viewer bin [((900, 854), 'Cancel'), ((539, 991), '?'), ((539, 1147), '?'), ((539, 1303), '?'), ((539, 1425), 'Do not show in recent activity'), ((539, 1514), 'Remember'), ((838, 1612), 'OPEN AS…')]
+shot 042_openwith_apk_p0
+shot 043_openwith_apk_p1
+shot 044_view_apk
+front com.mixplorer
+shot 045_view_apk_tap
+viewer apk [((71, 193), 'Bookmarks'), ((549, 193), '?'), ((1018, 193), 'Menu'), ((540, 515), 'junit / Jan 1, 1981, 1:01 AM'), ((540, 659), 'kotlin / Jan 1, 1981, 1:01 AM'), ((540, 803), 'META-INF / Jan 1, 1981, 1:01 AM'), ((540, 947), 'okhttp3 / Jan 1, 1981, 1:01 AM'), ((540, 1091), 'res / Jan 1, 1981, 1:01 AM'), ((540, 1235), 'AndroidManifest.xml / 2.28 KiB / Jan 1, 1981, 1:01 AM'), ((540, 1379), 'classes2.dex / 254.45 KiB / Jan 1, 1981, 1:01 AM'), ((540, 1523), 'classes3.dex / 135.0 KiB / Jan 1, 1981, 1:01 AM'), ((540, 1667), 'classes4.dex / 3.92 KiB / Jan 1, 1981, 1:01 AM'), ((540, 1811), 'classes5.dex / 101.26 KiB / Jan 1, 1981, 1:01 AM'), ((540, 1955), 'classes6.dex / 23.42 KiB / Jan 1, 1981, 1:01 AM'), ((540, 2099), 'classes.dex / 6.5 MiB / Jan 1, 1981, 1:01 AM'), ((540, 2243), 'LICENSE-junit.txt / 11.11 KiB / Jan 1, 1981, 1:01 AM'), ((540, 2326), 'resources.arsc / 259.15 KiB / Jan 1, 1981, 1:01 AM'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((329, 306), 'sample_app.apk'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((546, 398), ' »  SAMPLE_APP.APK'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 046_view_zip
+front com.mixplorer
+shot 047_view_zip_tap
+viewer zip [((71, 193), 'Bookmarks'), ((549, 193), '?'), ((1018, 193), 'Menu'), ((540, 515), 'Docs / 10 minutes ago'), ((540, 659), 'Nested / 10 minutes ago'), ((540, 803), 'Pictures / 10 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'files.zip'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((484, 398), ' »  ARCHIVES'), ((698, 398), ' »  FILES.ZIP'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+== step tasks (460s)
+task button [((71, 193), 'Bookmarks'), ((455, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Empty'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((459, 398), ' »  EMPTY'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+welcome question answered
+shot 048_task_list
+task list [((71, 193), 'Bookmarks'), ((455, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 515), 'bars_07.jpg / 10.19 KiB / Jan 2, 3:04 AM'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Empty'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((459, 398), ' »  EMPTY'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 049_task_tap
+   (not on screen: Paste.*|Copy.*here.*|OK|Start.*|Execute.* )
+shot 050_task_done
+   (not on screen: Paste.*|OK|Start.*|Execute.* )
+shot 051_task_conflict_p0
+shot 052_task_conflict_p1
+shot 053_task_conflict_p2
+conflict [((71, 193), 'Bookmarks'), ((445, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 535), 'copy_a.jpg / 10.19 KiB / 11 minutes ago'), ((540, 719), 'note.txt / 100 B / 11 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Dup1'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((445, 398), ' »  DUP1'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 054_task_running
+shot 055_task_running2
+== step search (570s)
+shot 056_search_modes
+shot 057_search_options_p0
+shot 058_search_options_p1
+shot 059_search_options_p2
+shot 060_search_options_p3
+search options [((71, 193), 'Bookmarks'), ((387, 193), '?'), ((895, 193), 'Task list'), ((1018, 193), 'Menu'), ((540, 320), 'Dup2 / 12 minutes ago | 10.29 KiB | 2'), ((540, 453), 'Empty / Last minute | 10.19 KiB | 1'), ((540, 597), 'Many / 9 minutes ago'), ((540, 741), 'Mixed / 9 minutes ago | 0 B | 15'), ((540, 885), 'Music / 12 minutes ago | 585.21 KiB | 4'), ((540, 1029), 'Nested / 12 minutes ago | 5 B | 4'), ((540, 1173), 'Pictures / 12 minutes ago | 931.01 KiB | 10'), ((540, 1317), 'Videos / 12 minutes ago | 9.26 MiB | 3'), ((540, 1461), '.hidden_folder / 12 minutes ago | 2 B | 1'), ((540, 1605), 'big_40MB.bin / 40 MiB / 12 minutes ago'), ((540, 1786), 'sample_app.apk / 3.55 MiB / 12 minutes ago'), ((540, 1988), '.hidden_file.txt / 7 B / 12 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Test69'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((1028, 398), 'Menu'), ((61, 2145), 'Cancel'), ((178, 2145), 'Options'), ((595, 2145), 'Type to filter (Contains)'), ((1018, 2145), 'Search recursively'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 061_search_types
+== step settings (598s)
+shot 062_components_p0
+shot 063_components_p1
+shot 064_components_p2
+shot 065_components_p3
+shot 066_autotasks_p0
+shot 067_autotasks_p1
+auto tasks [((71, 193), 'Exit'), ((540, 334), 'SKINS / Default'), ((540, 486), 'LANGUAGES / English'), ((540, 638), 'ADD-ONS / Tap to see options'), ((540, 790), 'BUTTONS / Tap to see options'), ((540, 942), 'MORE SETTINGS / Tap to see options'), ((540, 1094), 'AUTO TASKS / Tap to see options'), ((540, 1246), 'COMPONENTS / Tap to see options'), ((540, 1419), 'ABOUT / Version: 6.71.15 B26090422 x64 / Author: Hootan Pars')]
+shot 068_autotask_new_p0
+shot 069_autotask_new_p1
+shot 070_autotask_new_p2
+auto task new [((71, 193), 'Exit'), ((540, 334), 'SKINS / Default'), ((540, 486), 'LANGUAGES / English'), ((540, 638), 'ADD-ONS / Tap to see options'), ((540, 790), 'BUTTONS / Tap to see options'), ((540, 942), 'MORE SETTINGS / Tap to see options'), ((540, 1094), 'AUTO TASKS / Tap to see options'), ((540, 1246), 'COMPONENTS / Tap to see options'), ((540, 1419), 'ABOUT / Version: 6.71.15 B26090422 x64 / Author: Hootan Pars')]
+shot 071_buttons_p0
+shot 072_buttons_p1
+shot 073_buttons_p2
+buttons entries ['8:03', 'Android System notification:', 'Wifi signal full.', 'Phone signal full.', 'Battery charging, 100 percent.', 'Buttons', 'Cancel', 'View', 'Select', 'Servers', 'Bookmarks', 'Settings', 'Text Editor', 'Image Viewer', 'Player', 'eBook Reader', 'HTML Viewer', 'Cloud storage', 'Checksum', 'Key bar', 'Breadcrumb', 'RESET', 'OK']
+shot 074_buttons_Mainmenu_p0
+shot 075_buttons_Mainmenu_p1
+shot 076_buttons_Mainmenu_p2
+shot 077_buttons_Mainmenu_p3
+shot 078_buttons_Navbar_p0
+shot 079_buttons_Navbar_p1
+shot 080_buttons_Tab_p0
+shot 081_buttons_Tab_p1
+shot 082_buttons_Tab_p2
+shot 083_buttons_Toolbar_p0
+shot 084_buttons_Toolbar_p1
+shot 085_buttons_Toolbar_p2
+shot 086_buttons_Actionbar_p0
+shot 087_buttons_Actionbar_p1
+shot 088_buttons_Actionmenu_p0
+shot 089_buttons_Actionmenu_p1
+shot 090_buttons_Actionmenu_p2
+shot 091_buttons_Actionmenu_p3
+shot 092_buttons_Actionmenu_p4
+shot 093_buttons_Add_p0
+shot 094_buttons_Add_p1
+shot 095_buttons_Dot_p0
+shot 096_buttons_Dot_p1
+shot 097_buttons_Sort_p0
+shot 098_buttons_Sort_p1
+shot 099_buttons_View_p0
+shot 100_buttons_View_p1
+shot 101_buttons_Select_p0
+shot 102_buttons_Select_p1
+shot 103_buttons_Servers_p0
+shot 104_buttons_Servers_p1
+shot 105_buttons_Bookmarks_p0
+shot 106_buttons_Bookmarks_p1
+shot 107_buttons_Breadcrumb_p0
+shot 108_buttons_Breadcrumb_p1
+   no buttons page Send.*
+   no buttons page Storage.*
+shot 109_reset_p0
+shot 110_reset_p1
+shot 111_more_end
+shot 112_languages
+shot 113_addons_add_p0
+shot 114_addons_add_p1
+== step skin (964s)
+shot 115_skin_editor_p0
+shot 116_skin_editor_p1
+shot 117_skin_editor_p2
+shot 118_skin_editor_p3
+shot 119_skin_editor_p4
+shot 120_skin_editor_p5
+shot 121_skin_editor_p6
+shot 122_skin_editor_p7
+shot 123_skin_editor_p8
+shot 124_skin_editor_p9
+shot 125_skin_editor_p10
+shot 126_skin_editor_p11
+shot 127_skin_editor_p12
+shot 128_skin_editor_p13
+shot 129_skin_add_p0
+shot 130_skin_add_p1
+== step servers (1022s)
+shot 131_servers
+servers [((900, 929), 'Cancel'), ((539, 1048), '?'), ((902, 1048), 'Settings'), ((539, 1167), '?'), ((902, 1167), 'Settings'), ((539, 1286), '?'), ((902, 1286), 'Settings'), ((539, 1405), '?'), ((902, 1405), 'Settings'), ((539, 1524), '?'), ((902, 1524), 'Settings')]
+shot 132_server_config_0_p0
+shot 133_server_config_0_p1
+shot 134_server_config_0_p2
+shot 135_server_config_1_p0
+shot 136_server_config_1_p1
+shot 137_server_config_2_p0
+shot 138_server_config_2_p1
+shot 139_server_config_3_p0
+shot 140_server_config_3_p1
+shot 141_server_config_4_p0
+shot 142_server_config_4_p1
+== step add (1068s)
+shot 143_add_Folder_p0
+shot 144_add_Folder_p1
+add Folder [((539, 1119), 'Enter the name'), ((396, 1264), 'Permissions'), ((784, 1264), 'Clone'), ((658, 1416), 'CANCEL'), ((863, 1416), 'ADD'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 145_add_File_p0
+shot 146_add_File_p1
+add File [((539, 1119), 'Enter the name'), ((396, 1279), 'Text'), ((784, 1264), 'Clone'), ((658, 1416), 'CANCEL'), ((863, 1416), 'ADD'), ((112, 2337), 'Back'), ((967, 2337), 'Switch input method')]
+shot 147_add_Encrypted_p0
+shot 148_add_Encrypted_p1
+add Encrypted [((71, 193), 'Bookmarks'), ((387, 193), '?'), ((1018, 193), 'Menu'), ((540, 276), 'Docs / 14 minutes ago | 830.52 KiB | 11'), ((540, 366), 'Dup1 / 10 minutes ago | 10.29 KiB | 2'), ((540, 510), 'Dup2 / 21 minutes ago | 10.29 KiB | 2'), ((540, 654), 'Empty / 10 minutes ago | 10.19 KiB | 1'), ((540, 798), 'Many / 19 minutes ago'), ((540, 942), 'Mixed / 19 minutes ago | 0 B | 15'), ((540, 1086), 'Music / 21 minutes ago | 585.21 KiB | 4'), ((540, 1230), 'Nested / 21 minutes ago | 5 B | 4'), ((540, 1374), 'Pictures / 21 minutes ago | 931.01 KiB | 10'), ((540, 1518), 'Videos / 21 minutes ago | 9.26 MiB | 3'), ((540, 1662), '.hidden_folder / 21 minutes ago | 2 B | 1'), ((540, 1806), 'big_40MB.bin / 40 MiB / 21 minutes ago'), ((540, 1950), 'sample_app.apk / 3.55 MiB / 21 minutes ago'), ((540, 2114), '.hidden_file.txt / 7 B / 21 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Test69'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+   (not on screen: GocryptFs )
+shot 149_add_gocryptfs_p0
+shot 150_add_gocryptfs_p1
+shot 151_add_KeyStore_p0
+shot 152_add_KeyStore_p1
+add KeyStore [((71, 193), 'Bookmarks'), ((387, 193), '?'), ((1018, 193), 'Menu'), ((540, 311), 'Dup1 / 10 minutes ago | 10.29 KiB | 2'), ((540, 435), 'Dup2 / 21 minutes ago | 10.29 KiB | 2'), ((540, 579), 'Empty / 11 minutes ago | 10.19 KiB | 1'), ((540, 723), 'Many / 19 minutes ago'), ((540, 867), 'Mixed / 19 minutes ago | 0 B | 15'), ((540, 1011), 'Music / 21 minutes ago | 585.21 KiB | 4'), ((540, 1155), 'Nested / 22 minutes ago | 5 B | 4'), ((540, 1299), 'Pictures / 22 minutes ago | 931.01 KiB | 10'), ((540, 1443), 'Videos / 21 minutes ago | 9.26 MiB | 3'), ((540, 1587), '.hidden_folder / 21 minutes ago | 2 B | 1'), ((540, 1731), 'big_40MB.bin / 40 MiB / 21 minutes ago'), ((540, 1912), 'sample_app.apk / 3.55 MiB / 21 minutes ago'), ((540, 2114), '.hidden_file.txt / 7 B / 22 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Test69'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 153_add_Shortcut_p0
+shot 154_add_Shortcut_p1
+add Shortcut [((71, 193), 'Bookmarks'), ((387, 193), '?'), ((1018, 193), 'Menu'), ((540, 311), 'Dup1 / 10 minutes ago | 10.29 KiB | 2'), ((540, 435), 'Dup2 / 22 minutes ago | 10.29 KiB | 2'), ((540, 579), 'Empty / 11 minutes ago | 10.19 KiB | 1'), ((540, 723), 'Many / 19 minutes ago'), ((540, 867), 'Mixed / 19 minutes ago | 0 B | 15'), ((540, 1011), 'Music / 22 minutes ago | 585.21 KiB | 4'), ((540, 1155), 'Nested / 22 minutes ago | 5 B | 4'), ((540, 1299), 'Pictures / 22 minutes ago | 931.01 KiB | 10'), ((540, 1443), 'Videos / 22 minutes ago | 9.26 MiB | 3'), ((540, 1587), '.hidden_folder / 22 minutes ago | 2 B | 1'), ((540, 1731), 'big_40MB.bin / 40 MiB / 22 minutes ago'), ((540, 1912), 'sample_app.apk / 3.55 MiB / 22 minutes ago'), ((540, 2114), '.hidden_file.txt / 7 B / 22 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Test69'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 155_add_Dot_file_p0
+shot 156_add_Dot_file_p1
+add Dot file [((900, 695), 'Cancel'), ((539, 813), '?'), ((539, 931), '?'), ((539, 1049), '?'), ((539, 1167), '?'), ((539, 1285), '?'), ((539, 1403), '?'), ((539, 1521), '?'), ((539, 1639), '?'), ((539, 1757), '?')]
+shot 157_add_Storage_p0
+shot 158_add_Storage_p1
+add Storage [((909, 398), 'Cancel'), ((539, 467), '?'), ((539, 535), '?'), ((539, 652), '?'), ((539, 769), '?'), ((539, 886), '?'), ((539, 1003), '?'), ((539, 1120), '?'), ((539, 1237), '?'), ((539, 1354), '?'), ((539, 1471), '?'), ((539, 1588), '?'), ((539, 1705), '?'), ((539, 1822), '?'), ((539, 1939), '?'), ((539, 2056), '?')]
+== step apps (1220s)
+shot 159_apps
+shot 160_app_marked
+shot 161_app_menu_p0
+shot 162_app_menu_p1
+shot 163_app_menu_p2
+shot 164_app_menu_p3
+shot 165_app_sort
+shot 166_app_sort_options
+== step more menu (1253s)
+shot 167_main_menu
+shot 168_filter
+shot 169_tools
+shot 170_dup_types
+shot 171_dup_hash
+shot 172_dup_results_p0
+shot 173_dup_results_p1
+dup results [((71, 193), 'Bookmarks'), ((387, 193), '?'), ((1018, 193), 'Menu'), ((540, 276), 'Docs / 16 minutes ago | 830.52 KiB | 11'), ((540, 366), 'Dup1 / (3) / 12 minutes ago | 10.29 KiB | 2'), ((540, 510), 'Dup2 / (2) / 23 minutes ago | 10.29 KiB | 2'), ((540, 654), 'Empty / 13 minutes ago | 10.19 KiB | 1'), ((540, 798), 'Many / (90) / 21 minutes ago'), ((540, 942), 'Mixed / 21 minutes ago | 0 B | 15'), ((540, 1086), 'Music / 23 minutes ago | 585.21 KiB | 4'), ((540, 1230), 'Nested / 23 minutes ago | 5 B | 4'), ((540, 1374), 'Pictures / 23 minutes ago | 931.01 KiB | 10'), ((540, 1518), 'Videos / 23 minutes ago | 9.26 MiB | 3'), ((540, 1662), '.hidden_folder / 23 minutes ago | 2 B | 1'), ((540, 1806), 'big_40MB.bin / 40 MiB / 23 minutes ago'), ((540, 1950), 'sample_app.apk / 3.55 MiB / 23 minutes ago'), ((540, 2114), '.hidden_file.txt / 7 B / 23 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Test69'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+done 173 screenshots
