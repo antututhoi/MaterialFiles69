@@ -1,0 +1,108 @@
+welcome question answered
+welcome question answered
+shot 001_first_run
+== step folder pictures (18s)
+shot 002_mixed_Detailed
+shot 003_mixed_Compact
+shot 004_mixed_Wrapped
+shot 005_mixed_Grid
+shot 006_mixed_Gallery
+== step columns (62s)
+shot 007_columns_window
+columns [((934, 966), 'Cancel'), ((897, 1501), 'RESET ')]
+shot 008_columns_window_detailed
+== step pinch grid (93s)
+shot 009_pinch_grid_0
+shot 010_pinch_grid_1_horizontal_out
+shot 011_pinch_grid_2_horizontal_in
+shot 012_pinch_grid_3_horizontal_in_more
+shot 013_pinch_grid_4_vertical_out
+shot 014_pinch_grid_5_vertical_in
+shot 015_pinch_grid_6_vertical_in_more
+shot 016_pinch_grid_7_two_left
+shot 017_pinch_grid_8_two_up
+== step pinch detailed (136s)
+shot 018_pinch_detailed_0
+shot 019_pinch_detailed_1_horizontal_out
+shot 020_pinch_detailed_2_horizontal_in
+shot 021_pinch_detailed_3_horizontal_in_more
+shot 022_pinch_detailed_4_vertical_out
+shot 023_pinch_detailed_5_vertical_in
+shot 024_pinch_detailed_6_vertical_in_more
+shot 025_pinch_detailed_7_two_left
+shot 026_pinch_detailed_8_two_up
+== step pinch gallery (179s)
+shot 027_pinch_gallery_0
+shot 028_pinch_gallery_1_horizontal_out
+shot 029_pinch_gallery_2_horizontal_in
+shot 030_pinch_gallery_3_horizontal_in_more
+shot 031_pinch_gallery_4_vertical_out
+shot 032_pinch_gallery_5_vertical_in
+shot 033_pinch_gallery_6_vertical_in_more
+shot 034_pinch_gallery_7_two_left
+shot 035_pinch_gallery_8_two_up
+== step pinch home (218s)
+shot 036_pinch_home_0
+shot 037_pinch_home_1_horizontal_out
+shot 038_pinch_home_2_horizontal_in
+shot 039_pinch_home_3_horizontal_in_more
+shot 040_pinch_home_4_vertical_out
+shot 041_pinch_home_5_vertical_in
+shot 042_pinch_home_6_vertical_in_more
+shot 043_pinch_home_7_two_left
+shot 044_pinch_home_8_two_up
+== step pinch live (254s)
+== step drag (284s)
+shot 045_drag_started
+shot 046_drag_near_bottom_a
+shot 047_drag_bottom_80
+shot 048_drag_bottom_84
+shot 049_drag_bottom_87
+shot 050_drag_bottom_89
+shot 051_drag_top_50
+shot 052_drag_top_20
+shot 053_drag_top_17
+shot 054_drag_top_15
+shot 055_drag_dropped
+dropped [((900, 734), 'Cancel'), ((558, 846), 'Copy'), ((558, 925), 'Move'), ((558, 1004), 'Archive'), ((558, 1083), 'Encrypt'), ((539, 1193), 'Only files'), ((558, 1364), 'folder_15'), ((558, 1443), 'Current folder'), ((558, 1522), 'New folder'), ((558, 1601), '…'), ((658, 1733), 'CANCEL'), ((863, 1733), 'OK')]
+== step drag places (347s)
+shot 056_two_tabs
+shot 057_drag_over_tab2
+shot 058_drag_over_path
+shot 059_drag_over_left_edge
+shot 060_drag_over_right_edge
+shot 061_drag_over_toolbar
+shot 062_drag_places_end
+== step multi select (388s)
+shot 063_select_first
+shot 064_slide_over_icons
+shot 065_hold_second_item
+== step swipes (415s)
+shot 066_pull_down
+shot 067_swipe_left_last_tab
+shot 068_swipe_right_1
+shot 069_swipe_right_2
+== step scroll bar (443s)
+shot 070_fast_scroll_handle
+shot 071_fast_scroll_dragging
+== step hide bars (465s)
+shot 072_bars_hidden
+shot 073_bars_back
+== step dual (499s)
+shot 074_dual_landscape
+dual landscape [((199, 128), 'Bookmarks'), ((449, 128), '?'), ((1600, 128), 'Search'), ((1723, 128), 'View'), ((1846, 128), 'Add'), ((1969, 128), 'Refresh'), ((2092, 128), 'Sort'), ((2215, 128), 'Select all'), ((2338, 128), 'Menu'), ((694, 470), 'animated_08.gif / 97.44 KiB / 10 minutes ago'), ((694, 654), 'bars_07.jpg / 10.19 KiB / Jan 2, 3:04 AM'), ((694, 838), 'cell_09.png / 24.69 KiB / 10 minutes ago'), ((694, 973), 'gradient_05.webp / 8.94 KiB / 10 minutes ago'), ((1832, 450), 'Alarms / 9 minutes ago'), ((1832, 594), 'Android / 8 minutes ago | 4 KiB | 2'), ((1832, 738), 'Audiobooks / 9 minutes ago'), ((1832, 882), 'DCIM / 9 minutes ago'), ((1832, 985), 'Documents / 9 minutes ago'), ((1264, 286), '?'), ((199, 241), 'Tab menu'), ((400, 241), 'Pictures'), ((711, 241), 'Internal storage'), ((199, 333), 'Back'), ((503, 333), '⌂    1.11 GIB / 7.73 GIB   15%'), ((2348, 333), 'Menu')]
+shot 075_dual_landscape_back_portrait
+shot 076_full_dual_portrait
+full dual portrait [((71, 193), 'Bookmarks'), ((472, 193), '?'), ((1018, 193), 'Menu'), ((268, 535), 'animated_08.gif / 97.44 KiB / 11 minutes ago'), ((268, 719), 'bars_07.jpg / 10.19 KiB / Jan 2, 3:04 AM'), ((268, 903), 'cell_09.png / 24.69 KiB / 11 minutes ago'), ((268, 1087), 'gradient_05.webp / 8.94 KiB / 11 minutes ago'), ((268, 1271), 'gradient_06.jpg / 36.09 KiB / 11 minutes ago'), ((268, 1455), 'landscape_01.jpg / 77.04 KiB / 11 minutes ago'), ((268, 1639), 'life_10.png / 63.5 KiB / 11 minutes ago'), ((268, 1823), 'mandelbrot_03.png / 530.19 KiB / 11 minutes ago'), ((268, 2007), 'portrait_02.jpg / 63.52 KiB / 11 minutes ago'), ((268, 2191), 'square_04.png / 6.23 KiB / 11 minutes ago'), ((540, 351), '?'), ((71, 306), 'Tab menu'), ((272, 306), 'Pictures'), ((71, 398), 'Back'), ((168, 398), '⌂'), ((283, 398), ' »  TEST69'), ((482, 398), ' »  PICTURES'), ((1028, 398), 'Menu'), ((90, 2271), 'Search'), ((270, 2271), 'View'), ((450, 2271), 'Add'), ((630, 2271), 'Refresh'), ((810, 2271), 'Sort'), ((990, 2271), 'Select all')]
+shot 077_full_dual_selected
+shot 078_full_dual_landscape
+full dual landscape [((199, 128), 'Bookmarks'), ((449, 128), '?'), ((1600, 128), 'Search'), ((1723, 128), 'View'), ((1846, 128), 'Add'), ((1969, 128), 'Refresh'), ((2092, 128), 'Sort'), ((2215, 128), 'Select all'), ((2338, 128), 'Menu'), ((694, 470), 'animated_08.gif / 97.44 KiB / 11 minutes ago'), ((694, 654), 'bars_07.jpg / 10.19 KiB / Jan 2, 3:04 AM'), ((694, 838), 'cell_09.png / 24.69 KiB / 11 minutes ago'), ((694, 973), 'gradient_05.webp / 8.94 KiB / 11 minutes ago'), ((1832, 450), 'Alarms / 9 minutes ago'), ((1832, 594), 'Android / 9 minutes ago | 4 KiB | 2'), ((1832, 738), 'Audiobooks / 9 minutes ago'), ((1832, 882), 'DCIM / 9 minutes ago'), ((1832, 985), 'Documents / 9 minutes ago'), ((1264, 286), '?'), ((199, 241), 'Tab menu'), ((400, 241), 'Pictures'), ((711, 241), 'Internal storage'), ((199, 333), 'Back'), ((296, 333), '⌂'), ((2348, 333), 'Menu')]
+shot 079_full_dual_dragging
+shot 080_full_dual_dropped
+shot 081_full_dual_menu
+shot 082_full_dual_end
+   cannot find Test69
+shot 083_dual_options_state
+   step failed: AttributeError("'NoneType' object has no attribute 'get'")
+shot 084_FAILED_dual
+done 84 screenshots
