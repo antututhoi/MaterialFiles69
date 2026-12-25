@@ -1,0 +1,512 @@
+## 001_first_run
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Home
+Menu
+9:38
+Android System notification:
+Wifi signal full.
+Phone three bars.
+Battery charging, 100 percent.
+
+## 002_picker
+sdk_gphone64_x86_64
+Files on sdk_gphone64_x86_64
+List view
+Show roots
+sdk_gphone64_x86_64
+New folder
+Sort by...
+More options
+Can’t use this folder
+To protect your privacy, choose another folder
+CREATE NEW FOLDER
+Alarms
+Android
+Audiobooks
+DCIM
+Documents
+Download
+Movies
+Music
+Notifications
+Pictures
+Podcasts
+Recordings
+Ringtones
+Test69
+USE THIS FOLDER
+9:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 003_picked
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Home
+9 folders
+Menu
+Internal storage
+Internal storage
+7.73 GiB,  6.73 GiB Free
+/storage/emulated/0
+Root
+Root
+834.3 MiB,  48.03 MiB Free
+Screenshots
+Screenshots
+/storage/emulated/0/Pictures/Screenshots
+All Files
+All Files
+Everything on the phone
+Recent
+Recent
+The newest files
+Recycle bin
+Recycle bin
+/storage/emulated/0/.69RecycleBin
+Bookmarks / History
+Bookmarks
+Menu
+9:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 004_bookmarks_with_document
+Tab menu
+Home (open tab)
+Home
+Back
+Home
+Breadcrumb
+STORAGE
+Internal storage
+Internal storage
+NETWORK
+Test69
+Test69
+CATEGORIES
+App
+App
+Audio
+Audio
+Document
+Document
+Image
+Image
+Recent
+Recent
+Video
+Video
+SHORTCUT
+DCIM
+DCIM
+Download
+Download
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Home
+Menu
+Internal storage
+Internal storage
+7.73 GiB,  6.66 GiB Free
+/storage/emulated/0
+Root
+Root
+834.3 MiB,  48.03 MiB Free
+Test69
+Test69
+com.android.externalstorage.documents
+Screenshots
+Screenshots
+/storage/emulated/0/Pictures/Screenshots
+All Files
+All Files
+Everything on the phone
+Recent
+Recent
+The newest files
+Recycle bin
+Recycle bin
+/storage/emulated/0/.69RecycleBin
+Bookmarks / History
+Bookmarks
+Menu
+9:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 005_document_root
+Tab menu
+Test69 (open tab)
+Test69
+Back
+Home
+Breadcrumb
+A folder with a really long name that does not fit on one line of the screen at all
+A folder with a really long name that does not fit on one line of the screen at all
+3 minutes ago
+(0)
+Archives
+Archives
+3 minutes ago
+(3)
+Docs
+Docs
+3 minutes ago
+(11)
+Dup1
+Dup1
+3 minutes ago
+(2)
+Dup2
+Dup2
+3 minutes ago
+(2)
+Empty
+Empty
+3 minutes ago
+(0)
+Many
+Many
+Just now
+(90)
+ManyPics
+ManyPics
+Just now
+(120)
+Mixed
+Mixed
+Just now
+(11)
+Music
+Music
+3 minutes ago
+(4)
+Nested
+Nested
+3 minutes ago
+(1)
+Pictures
+Pictures
+3 minutes ago
+(10)
+Videos
+Videos
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Test69
+13 folders, 2 files
+Menu
+9:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 006_document_gallery
+Tab menu
+Mixed (open tab)
+Mixed
+Back
+Home
+»
+MIXED
+Breadcrumb
+deep_1
+deep_1
+deep_2
+deep_2
+deep_3
+deep_3
+onlyapk
+onlyapk
+onlydocs
+onlydocs
+onlymusic
+onlymusic
+onlyvideo
+onlyvideo
+onlyzip
+onlyzip
+pics_1
+pics_1
+pics_2
+pics_2
+pics_3
+pics_3
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Test69/Mixed
+11 folders
+Menu
+9:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 007_document_detailed
+Tab menu
+Mixed (open tab)
+Mixed
+Back
+Home
+»
+MIXED
+Breadcrumb
+deep_1
+deep_1
+Last minute
+(1)
+deep_2
+deep_2
+Last minute
+(1)
+deep_3
+deep_3
+Last minute
+(1)
+onlyapk
+onlyapk
+Last minute
+(1)
+onlydocs
+onlydocs
+Last minute
+(1)
+onlymusic
+onlymusic
+Last minute
+(1)
+onlyvideo
+onlyvideo
+Last minute
+(1)
+onlyzip
+onlyzip
+Last minute
+(1)
+pics_1
+pics_1
+Last minute
+(1)
+pics_2
+pics_2
+Last minute
+(1)
+pics_3
+pics_3
+Last minute
+(1)
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Test69/Mixed
+11 folders
+Menu
+9:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 008_document_grid
+Tab menu
+Mixed (open tab)
+Mixed
+Back
+Home
+»
+MIXED
+Breadcrumb
+deep_1
+deep_1
+deep_2
+deep_2
+deep_3
+deep_3
+onlyapk
+onlyapk
+onlydocs
+onlydocs
+onlymusic
+onlymusic
+onlyvideo
+onlyvideo
+onlyzip
+onlyzip
+pics_1
+pics_1
+pics_2
+pics_2
+pics_3
+pics_3
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Test69/Mixed
+11 folders
+Menu
+9:39
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+
+## 009_document_after_restart
+Tab menu
+Mixed (open tab)
+Mixed
+Back
+Home
+»
+MIXED
+Breadcrumb
+deep_1
+deep_1
+deep_2
+deep_2
+deep_3
+deep_3
+onlyapk
+onlyapk
+onlydocs
+onlydocs
+onlymusic
+onlymusic
+onlyvideo
+onlyvideo
+onlyzip
+onlyzip
+pics_1
+pics_1
+pics_2
+pics_2
+pics_3
+pics_3
+Search
+View
+Add
+Refresh
+Sort
+Select all
+Servers
+Bookmarks
+Path menu
+Test69/Mixed
+11 folders
+Menu
+9:40
+Android System notification:
+Wifi signal full.
+Phone signal full.
+Battery charging, 100 percent.
+

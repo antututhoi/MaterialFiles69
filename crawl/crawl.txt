@@ -1,0 +1,13 @@
+!! crash / not responding dialog: ["Pixel Launcher isn't responding"]
+shot 001_first_run
+== step document (16s)
+menus [(1014, 2272), (603, 2272)]
+shot 002_picker
+shot 003_picked
+shot 004_bookmarks_with_document
+shot 005_document_root
+shot 006_document_gallery
+shot 007_document_detailed
+shot 008_document_grid
+shot 009_document_after_restart
+done 9 screenshots
