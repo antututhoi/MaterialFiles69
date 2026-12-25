@@ -457,6 +457,7 @@ class MixFragment : Fragment() {
             val p = panes.getOrPut(t) { MixPane(this@MixFragment, t) }
             (p.view.parent as? ViewGroup)?.removeView(p.view)
             container.addView(p.view)
+            main.post { if (view != null) dividers() }
             return p
         }
 

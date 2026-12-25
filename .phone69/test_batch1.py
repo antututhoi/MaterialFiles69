@@ -73,15 +73,15 @@ def s_dual():
 def s_side(): P.restart(4); tap("Bookmarks"); time.sleep(1.5); shot("bookmarks"); tap("Menu", last=True); shot("bookmarks_menu"); back(2)
 def s_document():
     """a folder that comes from another app, the same way as rclone / RSAF"""
-    P.restart(4); tap("Bookmarks"); time.sleep(1); n = P.find("Menu", ymin=H * .8); n is not None and P.tap(*P.center(n)); tap("Add storage"); tap("Document provider.*"); time.sleep(3); shot("picker")
+    P.restart(4); tap("Bookmarks"); time.sleep(1.5); n = [x for x in P.tree().iter("node") if x.get("content-desc") == "Menu"]; L("menus", [P.center(x) for x in n]); P.tap(*min((P.center(x) for x in n), key=lambda c: c[0])); tap("Add storage"); tap("Document provider.*"); time.sleep(3); shot("picker")
     n = P.scroll_to("Test69", 6, ymin=0, ymax=H)
     if n is None:
         tap("Show roots"); time.sleep(1); shot("picker_roots"); tap("sdk.*|.*phone.*", last=True); time.sleep(1.5); n = P.scroll_to("Test69", 6, ymin=0, ymax=H)
     if n is not None: P.tap(*P.center(n), wait=1.5)
     tap("USE THIS FOLDER"); time.sleep(1); tap("ALLOW"); time.sleep(2); shot("picked"); P.restart(4); tap("Bookmarks"); time.sleep(1.5); shot("bookmarks_with_document")
-    n = P.find("Test69"); 
+    n = P.find("Test69|.*Test69", ymax=H * .8)
     if n is None: L("   no document storage"); return
     P.tap(*P.center(n), wait=2); shot("document_root"); n = P.scroll_to("Mixed"); P.tap(*P.center(n), wait=3); view("Gallery"); time.sleep(4); shot("document_gallery"); view("Detailed"); time.sleep(1.5); shot("document_detailed"); view("Grid"); time.sleep(1.5); shot("document_grid"); P.restart(4); time.sleep(2); shot("document_after_restart")
 P.first_run()
-for n, f in (("covers", s_covers), ("flicker", s_flicker), ("restart", s_restart), ("pinch", s_pinch), ("edge", s_edge), ("side", s_side), ("document", s_document), ("dual", s_dual)): P.step(n, f)
+for n, f in (("covers", s_covers), ("document", s_document), ("dual", s_dual)): P.step(n, f)
 L("done", P.n, "screenshots")

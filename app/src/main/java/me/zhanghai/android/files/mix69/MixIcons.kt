@@ -68,10 +68,10 @@ object MixIcons {
     fun faded(color: Int, dim: Boolean): Int = if (dim) ColorUtils.blendARGB(mc(C.BG), color, .78f) else color
 
     /** Glyph on a rounded square. */
-    fun tile(context: Context, @DrawableRes icon: Int, tile: Int, glyph: Int, part: Float): Drawable {
+    fun tile(context: Context, @DrawableRes icon: Int, tile: Int, glyph: Int, part: Float, corner: Int = 7): Drawable {
         val bg = GradientDrawable().apply {
             setColor(tile)
-            cornerRadius = context.dp(7).toFloat()
+            cornerRadius = context.dp(corner).toFloat()
         }
         return object : LayerDrawable(arrayOf(bg, context.mixIcon(icon, glyph))) {
             override fun onBoundsChange(bounds: Rect) {
@@ -84,6 +84,13 @@ object MixIcons {
             override fun getIntrinsicWidth() = -1
             override fun getIntrinsicHeight() = -1
         }
+    }
+
+    /** What is inside a folder, small at its corner; on a dark square so that it can be seen on the folder, on a bright one in Gallery. */
+    fun sign(context: Context, @DrawableRes icon: Int, gallery: Boolean): Drawable = when {
+        MixSkin.current.tiles -> context.mixIcon(icon, 0xFFE25353.toInt())
+        gallery -> tile(context, icon, mc(C.ACCENT), mc(C.BG), .8f, 3)
+        else -> tile(context, icon, mc(C.BG), mc(C.ACCENT), .84f, 3)
     }
 
     /** Symbol for side panel / Home: plain or on a square. */

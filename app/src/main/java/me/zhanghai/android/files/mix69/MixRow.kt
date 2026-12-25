@@ -82,7 +82,7 @@ class MixRow(context: Context) : ViewGroup(context) {
 
     init {
         setWillNotDraw(false)
-        for (v in listOf(icon, thumb, badge, mark, flag, play, name, detail, middle, side)) addView(v)
+        for (v in listOf(icon, thumb, name, badge, mark, flag, play, detail, middle, side)) addView(v)
         background = pressed
     }
 

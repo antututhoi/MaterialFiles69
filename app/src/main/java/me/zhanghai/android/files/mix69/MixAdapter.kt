@@ -440,7 +440,7 @@ class MixAdapter(private val host: Host) : RecyclerView.Adapter<RecyclerView.Vie
         }
         row.badge.visibility = View.VISIBLE
         row.badge.scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
-        row.badge.setImageDrawable(row.context.mixIcon(symbol, if (MixSkin.current.tiles) 0xFFE25353.toInt() else mc(C.ACCENT)))
+        row.badge.setImageDrawable(MixIcons.sign(row.context, symbol, mode == MixMode.GALLERY))
     }
 
     /** A picture from inside the folder: over the whole tile in Gallery, small at the corner of the folder symbol elsewhere. */
